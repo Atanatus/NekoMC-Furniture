@@ -1,0 +1,13 @@
+name: NekoMCCarriles
+version: '1.0.0'
+main: nekomc.carriles.Carriles
+api-version: '26.4'
+depend: [WorldEdit]
+commands:
+  carril:
+    usage: /carril [comprobar|marcar norte|sur|oeste|este]
+    permission: nekomc.carril.admin
+permissions:
+  nekomc.carril.admin:
+    default: op
+
