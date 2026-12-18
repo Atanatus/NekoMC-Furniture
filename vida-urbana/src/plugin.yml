@@ -1,0 +1,14 @@
+name: NekoMCVida
+version: '1.0.0'
+main: nekomc.vida.Vida
+api-version: '26.4'
+description: Peatones controlados de NekoMC
+commands:
+  vidaurbana:
+    description: Estado y control de los peatones
+    usage: /vidaurbana [estado|on|off]
+    permission: nekomc.vida.admin
+permissions:
+  nekomc.vida.admin:
+    default: op
+
