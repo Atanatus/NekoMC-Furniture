@@ -1,0 +1,189 @@
+--- a/Furniture.java
++++ b/Furniture.java
+@@ -180,7 +180,7 @@
+             m.lore(List.of(Component.text("5 x 4 bloques | recorrido izquierdo de 5"),Component.text("Coloca desde el extremo derecho"),Component.text("Clic derecho: abrir / cerrar"),Component.text("Agachado + clic derecho: retirar")));
+         }else if(s.id().equals(VAULT)){
+             m.lore(List.of(Component.text("Almacenamiento: 54 espacios"),Component.text("Requiere 4 unidades en la mano"),Component.text("Clic derecho: colocar / abrir"),Component.text("Agachado + clic derecho: retirar vacia")));
+-        }else if(CoupeEngine.ID.equals(s.id()))m.lore(List.of(Component.text("Coupé biplaza · solo en llano"),Component.text("Clic derecho: subir | Mayús: salir"),Component.text("WASD: conducir | Espacio: freno de mano")));
++        }else if(CoupeEngine.vehicleId(s.id()))m.lore(List.of(Component.text(CoupeEngine.sportId(s.id())?"Kairo RS · JDM biplaza · solo en llano":"Coupé biplaza · solo en llano"),Component.text("Clic derecho: subir | Mayús: salir"),Component.text("WASD: conducir | Espacio: freno de mano")));
+         else if(signal(s.id()))m.lore(List.of(Component.text("Ciudad · señal luminosa"),Component.text("Clic derecho: cambiar de fase"),Component.text("Agachado + clic derecho: retirar")));
+         else if(LIGHTHOUSE.equals(s.id()))m.lore(List.of(Component.text("Ambientación · esfera luminosa 4 × 4 × 4"),Component.text("Giro continuo · una vuelta cada 6 segundos"),Component.text("Clic derecho: colocar desde una esquina"),Component.text("Agachado + clic derecho: retirar")));
+         else if(RETRACTABLE.equals(s.id()))m.lore(List.of(Component.text("Ciudad · acceso retráctil"),Component.text("Clic derecho: bajar / subir"),Component.text("Agachado + clic derecho: retirar")));
+@@ -406,7 +406,7 @@
+         FARO("faro","Faro del puerto",Material.SEA_LANTERN), VIAL("vial","Calles del puerto",Material.IRON_BARS), COUPE("coupe","Vehículos",Material.MINECART);
+         final String key,label; final Material icon;
+         Collection(String key,String label,Material icon){this.key=key;this.label=label;this.icon=icon;}
+-        boolean has(Spec spec){if(isPlant(spec))return false;return this==COUPE?CoupeEngine.ID.equals(spec.id()):this==FARO?LIGHTHOUSE.equals(spec.id()):this==VIAL?spec.id().startsWith("vial_"):spec.id().startsWith("metro_"+key+"_");}
++        boolean has(Spec spec){if(isPlant(spec))return false;return this==COUPE?CoupeEngine.vehicleId(spec.id()):this==FARO?LIGHTHOUSE.equals(spec.id()):this==VIAL?spec.id().startsWith("vial_"):spec.id().startsWith("metro_"+key+"_");}
+     }
+     private final class Menu implements InventoryHolder {
+         private final Inventory inv; private final int page,pages; private final Tab tab; private final Collection collection;
+@@ -752,10 +752,10 @@
+         if(vaultHit!=null){e.setCancelled(true);useVault(e.getPlayer(),vaultHit);return;}
+         if(protectedVaultBlock(clicked)){e.setCancelled(true);e.getPlayer().sendMessage("Acercate al centro de la boveda.");return;}
+         Spec s=spec(e.getItem());if(s==null)return;
+-        if(CoupeEngine.ID.equals(s.id())){
++        if(CoupeEngine.vehicleId(s.id())){
+             e.setCancelled(true);
+-            if(e.getBlockFace()!=BlockFace.UP){e.getPlayer().sendMessage("Coloca el coupé sobre una superficie horizontal.");return;}
+-            coupes.place(e.getPlayer(),clicked,e.getItem());return;
++            if(e.getBlockFace()!=BlockFace.UP){e.getPlayer().sendMessage("Coloca el coche sobre una superficie horizontal.");return;}
++            coupes.place(e.getPlayer(),clicked,e.getItem(),s.id());return;
+         }
+         if(HatchEngine.isId(s.id())){
+             if(e.getItem().getType()==Material.PAPER){e.setCancelled(true);hatches.upgradeHeld(e.getPlayer(),e.getItem(),s.id());}
+--- a/CoupeEngine.java
++++ b/CoupeEngine.java
+@@ -21,24 +21,28 @@
+
+ public final class CoupeEngine implements Listener {
+     static final String ID="puerto_coupe";
++    private static final Set<String> RS=Set.of("jdm_kairo_cobalto","jdm_kairo_lima","jdm_kairo_fucsia");
++    static boolean vehicleId(String id){return ID.equals(id)||sportId(id);}
++    static boolean sportId(String id){return id!=null&&RS.contains(id);}
+     private final JavaPlugin plugin;
+-    private final NamespacedKey kind,link;
++    private final NamespacedKey kind,link,variant;
+     private final Map<UUID,Car> cars=new HashMap<>();
+     private final Set<UUID> occupied=new HashSet<>();
+     private final Map<UUID,Integer> inputCooldown=new HashMap<>();
+     private int tick;
+     private static final class Car {
+         final ItemDisplay body;
++        final boolean rs;
+         Interaction hit;
+         ArmorStand driver,guest;
+         CoupeDynamics.Drive drive=CoupeDynamics.STOPPED;
+         double steering,slip;
+         int reverseHold;
+         float yaw;
+-        Car(ItemDisplay body){this.body=body;this.yaw=heading(body.getLocation().getYaw()-180);body.setTeleportDuration(3);}
++        Car(ItemDisplay body,boolean rs){this.body=body;this.rs=rs;this.yaw=heading(body.getLocation().getYaw()-180);body.setTeleportDuration(3);}
+     }
+     CoupeEngine(JavaPlugin plugin){
+-        this.plugin=plugin;kind=new NamespacedKey(plugin,"neko_coupe_role");link=new NamespacedKey(plugin,"neko_coupe_link");
++        this.plugin=plugin;kind=new NamespacedKey(plugin,"neko_coupe_role");link=new NamespacedKey(plugin,"neko_coupe_link");variant=new NamespacedKey(plugin,"neko_coupe_variant");
+     }
+     void enable(){
+         Bukkit.getPluginManager().registerEvents(this,plugin);
+@@ -51,7 +55,8 @@
+     private void tag(Entity e,String role){e.getPersistentDataContainer().set(kind,PersistentDataType.STRING,role);}
+     private UUID other(Entity e){String raw=e.getPersistentDataContainer().get(link,PersistentDataType.STRING);if(raw==null)return null;try{return UUID.fromString(raw);}catch(IllegalArgumentException ex){return null;}}
+     private void bind(Entity e,Entity peer){e.getPersistentDataContainer().set(link,PersistentDataType.STRING,peer.getUniqueId().toString());}
+-    private void register(ItemDisplay d){if("body".equals(role(d)))cars.computeIfAbsent(d.getUniqueId(),k->new Car(d));}
++    private boolean rs(ItemDisplay d){return sportId(d.getPersistentDataContainer().get(variant,PersistentDataType.STRING));}
++    private void register(ItemDisplay d){if("body".equals(role(d)))cars.computeIfAbsent(d.getUniqueId(),k->new Car(d,rs(d)));}
+     @EventHandler public void load(EntitiesLoadEvent e){for(Entity ent:e.getEntities())if(ent instanceof ItemDisplay d)register(d);}
+     @EventHandler public void unload(EntitiesUnloadEvent e){
+         for(Entity ent:e.getEntities())if(ent instanceof ItemDisplay d&&"body".equals(role(d))){
+@@ -75,16 +80,17 @@
+     private void removeSeat(ArmorStand a){if(a!=null&&a.isValid()){a.eject();a.remove();}}
+     private void clearSeats(Car c){removeSeat(c.driver);removeSeat(c.guest);c.driver=null;c.guest=null;resetMotion(c);}
+     private static void resetMotion(Car c){c.drive=CoupeDynamics.STOPPED;c.steering=0;c.slip=0;c.reverseHold=0;}
+-    void place(Player p,Block floor,ItemStack held){
+-        if(!p.hasPermission("nekomc.catalog"))return;
++    void place(Player p,Block floor,ItemStack held,String variantId){
++        if(!p.hasPermission("nekomc.catalog")||!vehicleId(variantId))return;
+         Location base=floor.getLocation().add(.5,1,.5);
+         float yaw=heading(Math.round(p.getLocation().getYaw()/90f)*90f);
+-        if(!clear(base,yaw,null)){p.sendMessage("El coupé necesita una superficie plana y un espacio libre de unos 3 × 4 bloques.");return;}
++        if(!clear(base,yaw,null)){p.sendMessage("El coche necesita suelo plano y unos 3 × 4 bloques libres.");return;}
+         ItemDisplay body=null;Interaction marker=null;
+         try{
+             Location where=base.clone();where.setYaw(yaw+180f);
+             ItemStack one=held.asOne();
+             body=base.getWorld().spawn(where,ItemDisplay.class,b->{
++                if(sportId(variantId))b.getPersistentDataContainer().set(variant,PersistentDataType.STRING,variantId);
+                 tag(b,"body");b.setItemDisplayTransform(ItemDisplay.ItemDisplayTransform.NONE);b.setItemStack(one);
+                 b.setPersistent(true);b.setTeleportDuration(3);b.setDisplayWidth(4f);b.setDisplayHeight(2f);
+                 b.setTransformation(new Transformation(new Vector3f(0,.60f,0),new Quaternionf(),new Vector3f(1.2f,1.2f,1.2f),new Quaternionf()));
+@@ -93,9 +99,9 @@
+                 tag(i,"hit");i.setPersistent(true);i.setInteractionWidth(3.30f);i.setInteractionHeight(1.68f);i.setResponsive(false);
+             });
+             bind(body,marker);bind(marker,body);
+-            Car c=new Car(body);c.hit=marker;cars.put(body.getUniqueId(),c);
++            Car c=new Car(body,sportId(variantId));c.hit=marker;cars.put(body.getUniqueId(),c);
+             if(p.getGameMode()!=GameMode.CREATIVE)held.setAmount(held.getAmount()-1);
+-        }catch(RuntimeException ex){if(body!=null)body.remove();if(marker!=null)marker.remove();plugin.getLogger().warning("Coupe placement aborted: "+ex.getClass().getSimpleName());p.sendMessage("No se pudo colocar el coupé.");}
++        }catch(RuntimeException ex){if(body!=null)body.remove();if(marker!=null)marker.remove();plugin.getLogger().warning("Coupe placement aborted: "+ex.getClass().getSimpleName());p.sendMessage("No se pudo colocar el coche.");}
+     }
+     private Interaction marker(Car c){
+         if(c.hit!=null&&c.hit.isValid())return c.hit;
+@@ -110,7 +116,7 @@
+         if(!p.hasPermission("nekomc.catalog")||p.isInsideVehicle())return;
+         UUID id=other(hit);if(id==null)return;
+         Entity root=Bukkit.getEntity(id);if(!(root instanceof ItemDisplay d)||!"body".equals(role(d)))return;
+-        Car c=cars.computeIfAbsent(id,k->new Car(d));c.hit=hit;
++        Car c=cars.computeIfAbsent(id,k->new Car(d,rs(d)));c.hit=hit;
+         Integer last=inputCooldown.put(p.getUniqueId(),tick);if(last!=null&&tick-last<3)return;
+         if(p.isSneaking()){
+             if(occupant(c.driver)!=null||occupant(c.guest)!=null){p.sendMessage("El coche tiene ocupantes.");return;}
+@@ -201,11 +207,12 @@
+             boolean left=in.isLeft(),right=in.isRight();
+             if(s&&!w&&!handbrake&&c.drive.speed()<=0)c.reverseHold=Math.min(20,c.reverseHold+1);else c.reverseHold=0;
+             boolean drifting=CoupeDynamics.drifting(handbrake,left,right,c.drive.speed(),c.slip);
+-            var next=handbrake?CoupeDynamics.handbrake(c.drive,drifting):CoupeDynamics.drive(c.drive,w,s,c.reverseHold);
++            var next=handbrake?CoupeDynamics.handbrake(c.drive,drifting,c.rs):CoupeDynamics.drive(c.drive,w,s,c.reverseHold,c.rs);
+             double distance=next.speed();
+             c.drive=next;
+             if(Math.abs(distance)<.00001){c.steering=0;c.slip=0;continue;}
+-            c.steering=drifting?CoupeDynamics.driftSteering(c.steering,distance,right):CoupeDynamics.steering(c.steering,distance,left,right);
++            double handlingSpeed=c.rs&&distance>0?distance*CoupeDynamics.MAX_FORWARD/CoupeDynamics.MAX_FORWARD_RS:distance;
++            c.steering=drifting?CoupeDynamics.driftSteering(c.steering,handlingSpeed,right):CoupeDynamics.steering(c.steering,handlingSpeed,left,right);
+             double lastSlip=c.slip;
+             c.slip=distance>0?CoupeDynamics.slide(c.slip,c.steering,drifting):0;
+             Location from=c.body.getLocation();
+--- a/CoupeDynamics.java
++++ b/CoupeDynamics.java
+@@ -8,19 +8,23 @@
+         return new XZ(right*Math.cos(a)-ahead*Math.sin(a),right*Math.sin(a)+ahead*Math.cos(a));
+     }
+     static final double MAX_FORWARD=.52, MAX_REVERSE=.17;
++    static final double MAX_FORWARD_RS=.72;
+     static final int REVERSE_DELAY=7;
+     static final double SWEEP_STEP=.18;
+     record Drive(double speed,double acceleration) {}
+     static final Drive STOPPED=new Drive(0,0);
+     static Drive drive(Drive state,boolean w,boolean s,int reverseHold) {
++        return drive(state,w,s,reverseHold,false);
++    }
++    static Drive drive(Drive state,boolean w,boolean s,int reverseHold,boolean rs) {
+         double v=state.speed();
+         boolean accelerating=w&&!s&&v>=0;
+         boolean reversing=s&&!w&&v<=0&&reverseHold>=REVERSE_DELAY;
+         double target, desired, jerk;
+         if(accelerating){
+-            target=MAX_FORWARD;
+-            desired=.004+.018*Math.min(1,(target-v)/.19);
+-            jerk=.0034;
++            target=rs?MAX_FORWARD_RS:MAX_FORWARD;
++            desired=rs?(.006+.023*Math.min(1,(target-v)/.24)):(.004+.018*Math.min(1,(target-v)/.19));
++            jerk=rs?.0048:.0034;
+         }else if(reversing){
+             target=-MAX_REVERSE;
+             desired=-.013;
+@@ -28,8 +32,8 @@
+         }else{
+             if(v==0)return STOPPED;
+             target=0;
+-            desired=-Math.copySign(w||s?.065:.013,v);
+-            jerk=w||s?.021:.008;
++            desired=-Math.copySign(w||s?(rs?.080:.065):(rs?.015:.013),v);
++            jerk=w||s?(rs?.025:.021):.008;
+         }
+         if(v==target)return new Drive(v,0);
+         double a=toward(state.acceleration(),desired,jerk);
+@@ -51,9 +55,12 @@
+         return handbrake&&left!=right&&v>=(Math.abs(slip)>=4?.105:.185);
+     }
+     static Drive handbrake(Drive state,boolean drifting){
++        return handbrake(state,drifting,false);
++    }
++    static Drive handbrake(Drive state,boolean drifting,boolean rs){
+         double v=state.speed();
+         if(v==0)return STOPPED;
+-        double strength=drifting?.019:.081;
++        double strength=drifting?(rs?.024:.019):(rs?.105:.081);
+         double desired=-Math.copySign(strength,v);
+         double a=toward(state.acceleration(),desired,.037);
+         double next=v+a;
