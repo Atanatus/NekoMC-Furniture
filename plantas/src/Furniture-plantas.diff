@@ -1,0 +1,229 @@
+--- a/Furniture.java
++++ b/Furniture.java
+@@ -198,6 +198,166 @@
+         String id=st.getItemMeta().getPersistentDataContainer().get(idKey,PersistentDataType.STRING);
+         return id==null||(st.getType()==HatchEngine.CARRIER&&!HatchEngine.isId(id))?null:specs.get(id);
+     }
++
++    private enum PlantGroup {
++        TODO("Todas",Material.COMPASS), PALMERAS("Palmeras",Material.JUNGLE_SAPLING),
++        HOTEL("Hotel y casino",Material.GOLD_INGOT), JARDIN("Jardín sin maceta",Material.FERN),
++        FLORES("Flores",Material.PEONY), MACETAS("Macetas y jardineras",Material.FLOWER_POT);
++        final String label; final Material icon;
++        PlantGroup(String label,Material icon){this.label=label;this.icon=icon;}
++    }
++    private static final Map<String,PlantGroup> PLANTS=Map.ofEntries(
++        Map.entry("jardinera_cactus",PlantGroup.MACETAS),
++        Map.entry("jardinera_suculenta",PlantGroup.MACETAS),
++        Map.entry("jardinera_arbusto",PlantGroup.MACETAS),
++        Map.entry("indoor_maceta_tela",PlantGroup.MACETAS),
++        Map.entry("indoor_maceta_cuadrada",PlantGroup.MACETAS),
++        Map.entry("jarron_1",PlantGroup.MACETAS),
++        Map.entry("jarron_2",PlantGroup.MACETAS),
++        Map.entry("jarron_3",PlantGroup.MACETAS),
++        Map.entry("metro_villa_plant",PlantGroup.HOTEL),
++        Map.entry("indoor_verde",PlantGroup.HOTEL),
++        Map.entry("indoor_cubo",PlantGroup.HOTEL),
++        Map.entry("indoor_bandeja",PlantGroup.HOTEL),
++        Map.entry("indoor_joven",PlantGroup.HOTEL),
++        Map.entry("indoor_rack_exposicion",PlantGroup.HOTEL),
++        Map.entry("indoor_cogollos",PlantGroup.HOTEL),
++        Map.entry("indoor_purpura",PlantGroup.HOTEL),
++        Map.entry("ind_royal_azalea",PlantGroup.FLORES),
++        Map.entry("ind_lavanda",PlantGroup.FLORES),
++        Map.entry("ind_tulipanes",PlantGroup.FLORES),
++        Map.entry("ind_orquideas",PlantGroup.FLORES),
++        Map.entry("bot_palma_real",PlantGroup.PALMERAS),
++        Map.entry("bot_palma_canaria",PlantGroup.PALMERAS),
++        Map.entry("bot_palma_coco",PlantGroup.PALMERAS),
++        Map.entry("bot_palma_washingtonia",PlantGroup.PALMERAS),
++        Map.entry("bot_palma_abanico",PlantGroup.PALMERAS),
++        Map.entry("bot_palma_kentia",PlantGroup.PALMERAS),
++        Map.entry("bot_palma_areca",PlantGroup.PALMERAS),
++        Map.entry("bot_platano_huerto",PlantGroup.JARDIN),
++        Map.entry("bot_platano_tropical",PlantGroup.JARDIN),
++        Map.entry("bot_platano_rojo",PlantGroup.HOTEL),
++        Map.entry("bot_olivo_patio",PlantGroup.JARDIN),
++        Map.entry("bot_helecho_jardin",PlantGroup.JARDIN),
++        Map.entry("bot_monstera_jardin",PlantGroup.JARDIN),
++        Map.entry("bot_boj_seto",PlantGroup.JARDIN),
++        Map.entry("bot_boj_diamond",PlantGroup.HOTEL),
++        Map.entry("bot_olivo_travertino",PlantGroup.HOTEL),
++        Map.entry("bot_ficus_lobby",PlantGroup.HOTEL),
++        Map.entry("bot_monstera_laton",PlantGroup.HOTEL),
++        Map.entry("bot_helecho_terra",PlantGroup.HOTEL),
++        Map.entry("bot_bonsai_recepcion",PlantGroup.HOTEL),
++        Map.entry("bot_orquidea_marfil",PlantGroup.FLORES),
++        Map.entry("bot_orquidea_magenta",PlantGroup.FLORES),
++        Map.entry("bot_rosa_vino",PlantGroup.FLORES),
++        Map.entry("bot_ave_paraiso",PlantGroup.FLORES),
++        Map.entry("bot_hortensia",PlantGroup.FLORES),
++        Map.entry("bot_lirio_blanco",PlantGroup.FLORES),
++        Map.entry("bot_lavanda_silvestre",PlantGroup.FLORES),
++        Map.entry("bot_tulipan_coral",PlantGroup.FLORES),
++        Map.entry("bot_margaritas",PlantGroup.FLORES),
++        Map.entry("bot_buganvilla",PlantGroup.FLORES),
++        Map.entry("bot_graminea",PlantGroup.JARDIN),
++        Map.entry("bot_maceta_onix",PlantGroup.MACETAS),
++        Map.entry("bot_maceta_marfil",PlantGroup.MACETAS),
++        Map.entry("bot_maceta_terra",PlantGroup.MACETAS),
++        Map.entry("bot_maceta_laton",PlantGroup.MACETAS),
++        Map.entry("bot_jardinera_hotel",PlantGroup.MACETAS)
++    );
++    private static boolean isPlant(Spec s){return PLANTS.containsKey(s.id());}
++    private record PlantSize(float scale,float width,float height){}
++    private static PlantSize plantSize(String id){
++        return switch(id){
++            case "bot_palma_real" -> new PlantSize(3.000000f,2.520153f,5.872037f);
++            case "bot_palma_canaria" -> new PlantSize(2.000000f,2.932754f,3.747037f);
++            case "bot_palma_coco" -> new PlantSize(3.000000f,3.955730f,4.934537f);
++            case "bot_palma_washingtonia" -> new PlantSize(4.000000f,2.497716f,6.934537f);
++            case "bot_palma_abanico" -> new PlantSize(1.500000f,1.792262f,2.559537f);
++            case "bot_palma_kentia" -> new PlantSize(1.500000f,1.357292f,2.747037f);
++            case "bot_palma_areca" -> new PlantSize(1.500000f,1.511627f,2.497037f);
++            case "bot_platano_huerto" -> new PlantSize(1.500000f,1.665276f,2.658187f);
++            case "bot_platano_tropical" -> new PlantSize(2.000000f,2.062565f,3.345687f);
++            case "bot_platano_rojo" -> new PlantSize(1.500000f,1.141576f,2.283187f);
++            case "bot_olivo_patio" -> new PlantSize(1.500000f,1.497106f,2.087198f);
++            case "bot_helecho_jardin" -> new PlantSize(1.000000f,1.149671f,0.759250f);
++            case "bot_monstera_jardin" -> new PlantSize(1.000000f,1.272968f,1.387313f);
++            case "bot_boj_seto" -> new PlantSize(1.000000f,0.950000f,1.062500f);
++            case "bot_boj_diamond" -> new PlantSize(1.000000f,0.812500f,1.750000f);
++            case "bot_olivo_travertino" -> new PlantSize(1.250000f,0.921296f,1.936182f);
++            case "bot_ficus_lobby" -> new PlantSize(1.250000f,0.968933f,1.895040f);
++            case "bot_monstera_laton" -> new PlantSize(1.000000f,1.075693f,1.509250f);
++            case "bot_helecho_terra" -> new PlantSize(1.000000f,1.026374f,0.884250f);
++            case "bot_orquidea_marfil" -> new PlantSize(1.000000f,1.016411f,1.311250f);
++            case "bot_orquidea_magenta" -> new PlantSize(1.000000f,1.016411f,1.311250f);
++            case "bot_rosa_vino" -> new PlantSize(1.000000f,1.016411f,1.140000f);
++            case "bot_ave_paraiso" -> new PlantSize(1.000000f,1.016411f,1.492500f);
++            case "bot_hortensia" -> new PlantSize(1.000000f,1.016411f,1.061250f);
++            case "bot_lirio_blanco" -> new PlantSize(1.000000f,1.016411f,0.748750f);
++            case "bot_lavanda_silvestre" -> new PlantSize(1.000000f,1.016411f,0.855625f);
++            case "bot_tulipan_coral" -> new PlantSize(1.000000f,1.016411f,0.827500f);
++            case "bot_margaritas" -> new PlantSize(1.000000f,1.016411f,0.748750f);
++            case "bot_buganvilla" -> new PlantSize(1.000000f,1.016411f,0.748750f);
++            case "bot_graminea" -> new PlantSize(1.000000f,1.016411f,1.105625f);
++            default -> null;
++        };
++    }
++    private final class PlantMenu implements InventoryHolder {
++        final Inventory inv; final int page,pages; final PlantGroup group;
++        PlantMenu(PlantGroup group,int wanted){
++            this.group=group;
++            List<Spec> rows=new ArrayList<>();
++            for(Spec s:specs.values()){
++                PlantGroup actual=PLANTS.get(s.id());
++                if(actual!=null&&(group==PlantGroup.TODO||group==actual))rows.add(s);
++            }
++            rows.sort(Comparator.comparing((Spec s)->!s.id().startsWith("bot_"))
++                .thenComparingInt(s->PLANTS.get(s.id()).ordinal()));
++            pages=Math.max(1,(rows.size()+PAGE-1)/PAGE);
++            page=Math.max(0,Math.min(wanted,pages-1));
++            inv=Bukkit.createInventory(this,54,Component.text("Plantas | "+group.label+" | "+(page+1)+"/"+pages));
++            for(PlantGroup choice:PlantGroup.values()){
++                ItemStack icon=named(choice.icon,choice.label);
++                ItemMeta meta=icon.getItemMeta();
++                meta.setEnchantmentGlintOverride(choice==group);icon.setItemMeta(meta);
++                inv.setItem(choice.ordinal(),icon);
++            }
++            for(int i=0;i<PAGE&&page*PAGE+i<rows.size();i++)inv.setItem(9+i,item(rows.get(page*PAGE+i)));
++            if(page>0)inv.setItem(45,named(Material.ARROW,"Anterior"));
++            inv.setItem(49,named(Material.BARRIER,"Cerrar"));
++            if(page+1<pages)inv.setItem(53,named(Material.ARROW,"Siguiente"));
++        }
++        @Override public Inventory getInventory(){return inv;}
++    }
++    private void openPlants(Player p,PlantGroup group,int page){
++        if(p.hasPermission(PERM))p.openInventory(new PlantMenu(group,page).getInventory());
++    }
++    private void clickPlants(InventoryClickEvent e,Player p,PlantMenu m){
++        int slot=e.getRawSlot();
++        if(!p.hasPermission(PERM)){e.setCancelled(true);return;}
++        if(slot<0)return;
++        if(slot>=54){
++            if(e.isShiftClick()||e.getAction()==InventoryAction.COLLECT_TO_CURSOR)e.setCancelled(true);
++            return;
++        }
++        e.setCancelled(true);
++        if(slot<PlantGroup.values().length){
++            PlantGroup next=PlantGroup.values()[slot];
++            getServer().getScheduler().runTask(this,(Runnable)()->openPlants(p,next,0));return;
++        }
++        if(slot==49){getServer().getScheduler().runTask(this,(Runnable)()->p.closeInventory());return;}
++        if(slot==45&&m.page>0||slot==53&&m.page+1<m.pages){
++            int next=slot==45?m.page-1:m.page+1;
++            getServer().getScheduler().runTask(this,(Runnable)()->openPlants(p,m.group,next));return;
++        }
++        if(slot<9||slot>=9+PAGE||(!e.isLeftClick()&&!e.isRightClick()))return;
++        ItemStack selected=e.getCurrentItem();
++        if(selected==null||selected.getType().isAir())return;
++        ItemStack copy=selected.clone();
++        if(e.isShiftClick()){copy.setAmount(copy.getMaxStackSize());p.getInventory().addItem(copy);return;}
++        if(!p.getItemOnCursor().getType().isAir())return;
++        copy.setAmount(e.isRightClick()?copy.getMaxStackSize():1);p.setItemOnCursor(copy);
++    }
++
+     private enum Tab {
+         TODO("Todo",Material.COMPASS), CIUDAD("Ciudad",Material.BRICKS),
+         INTERIORES("Interiores",Material.WHITE_BED), INDUSTRIAL("Industrial",Material.IRON_BLOCK),
+@@ -219,7 +379,7 @@
+     private List<ItemStack> allItems(Tab tab) {
+         List<ItemStack> out=new ArrayList<>();
+         if(tab==Tab.INDUSTRIAL)out.addAll(slabs.items());
+-        for(Spec s:specs.values())if(!Collection.COUPE.has(s)&&(tab==Tab.TODO||section(s)==tab))out.add(item(s));
++        for(Spec s:specs.values())if(!isPlant(s)&&!Collection.COUPE.has(s)&&(tab==Tab.TODO||section(s)==tab))out.add(item(s));
+         if(tab==Tab.TODO)out.addAll(slabs.items());
+         if(tab!=Tab.TODO&&tab!=Tab.ARCHIVO)return out;
+         Path pack=Path.of(System.getProperty("user.home"),"Downloads","NekoMC-Furniture.zip");
+@@ -246,7 +406,7 @@
+         FARO("faro","Faro del puerto",Material.SEA_LANTERN), VIAL("vial","Calles del puerto",Material.IRON_BARS), COUPE("coupe","Vehículos",Material.MINECART);
+         final String key,label; final Material icon;
+         Collection(String key,String label,Material icon){this.key=key;this.label=label;this.icon=icon;}
+-        boolean has(Spec spec){return this==COUPE?CoupeEngine.ID.equals(spec.id()):this==FARO?LIGHTHOUSE.equals(spec.id()):this==VIAL?spec.id().startsWith("vial_"):spec.id().startsWith("metro_"+key+"_");}
++        boolean has(Spec spec){if(isPlant(spec))return false;return this==COUPE?CoupeEngine.ID.equals(spec.id()):this==FARO?LIGHTHOUSE.equals(spec.id()):this==VIAL?spec.id().startsWith("vial_"):spec.id().startsWith("metro_"+key+"_");}
+     }
+     private final class Menu implements InventoryHolder {
+         private final Inventory inv; private final int page,pages; private final Tab tab; private final Collection collection;
+@@ -286,6 +446,11 @@
+         if(cmd.getName().equals("armas"))return arsenal.command(sender,args);
+         if(!(sender instanceof Player p))return true;
+         if(!p.hasPermission(PERM))return true;
++        if(cmd.getName().equals("plantas")){
++            PlantGroup group=PlantGroup.TODO;
++            if(args.length>0){try{group=PlantGroup.valueOf(args[0].toUpperCase(Locale.ROOT));}catch(IllegalArgumentException ex){p.sendMessage("Uso: /plantas [palmeras|hotel|jardin|flores|macetas]");return true;}}
++            openPlants(p,group,0);return true;
++        }
+         if(cmd.getName().equals("coches")){open(p,Tab.TODO,0,Collection.COUPE);return true;}
+         if(args.length>0&&args[0].equalsIgnoreCase("quitar")){
+             if(hatches.commandNative(p,true))return true;
+@@ -338,6 +503,7 @@
+     }
+     @EventHandler(ignoreCancelled=true) public void shortcut(PlayerSwapHandItemsEvent e){if(e.getPlayer().isSneaking()&&e.getPlayer().hasPermission(PERM)){e.setCancelled(true);open(e.getPlayer(),0);}}
+     @EventHandler public void click(InventoryClickEvent e){
++        if(e.getView().getTopInventory().getHolder() instanceof PlantMenu m&&e.getWhoClicked() instanceof Player p){clickPlants(e,p,m);return;}
+         if(!(e.getView().getTopInventory().getHolder() instanceof Menu m)||!(e.getWhoClicked() instanceof Player p))return;
+         if(!p.hasPermission(PERM)){e.setCancelled(true);return;}int slot=e.getRawSlot();if(slot<0)return;
+         if(slot>=54){if(e.isShiftClick()||e.getAction()==InventoryAction.COLLECT_TO_CURSOR)e.setCancelled(true);return;}
+@@ -362,7 +528,7 @@
+         ItemStack cursor=p.getItemOnCursor();if(cursor!=null&&!cursor.getType().isAir())return;
+         copy.setAmount(e.isRightClick()?copy.getMaxStackSize():1);p.setItemOnCursor(copy);
+     }
+-    @EventHandler public void drag(InventoryDragEvent e){if(!(e.getView().getTopInventory().getHolder() instanceof Menu))return;for(int slot:e.getRawSlots())if(slot<54){e.setCancelled(true);return;}}
++    @EventHandler public void drag(InventoryDragEvent e){if(!(e.getView().getTopInventory().getHolder() instanceof Menu)&&!(e.getView().getTopInventory().getHolder() instanceof PlantMenu))return;for(int slot:e.getRawSlots())if(slot<54){e.setCancelled(true);return;}}
+     private String rootId(Entity e){return e.getPersistentDataContainer().get(rootKey,PersistentDataType.STRING);}
+     private boolean occupied(World w,Cell c){
+         Location l=new Location(w,c.x()+.5,c.y()+.5,c.z()+.5);
+@@ -526,6 +692,12 @@
+             display.getPersistentDataContainer().set(anchorKey,PersistentDataType.STRING,anchor.getX()+","+anchor.getY()+","+anchor.getZ());
+             display.getPersistentDataContainer().set(surfaceKey,PersistentDataType.INTEGER,s.surface());
+             if(isFaro)display.setRotation(180f,0f);
++            PlantSize plant=plantSize(s.id());
++            if(plant!=null){
++                float scale=plant.scale();
++                display.setTransformation(new Transformation(new Vector3f(0,(scale-1)*.5f,0),new Quaternionf(),new Vector3f(scale,scale,scale),new Quaternionf()));
++                display.setDisplayHeight(plant.height()+1);display.setDisplayWidth(plant.width()+1);
++            }
+             if(s.id().startsWith("vial_")){
+                 display.setTransformation(new Transformation(new Vector3f(0,.5f,0),new Quaternionf(),new Vector3f(1,2,1),new Quaternionf()));
+                 display.setDisplayHeight(4.5f);display.setDisplayWidth(1.5f);
