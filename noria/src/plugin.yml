@@ -1,0 +1,11 @@
+name: NekoMCNoria
+version: '1.0.0'
+main: nekomc.noria.Noria
+api-version: '26.4'
+description: Noria Sunset para NekoMC
+commands:
+  noria:
+    description: Noria Sunset
+permissions:
+  nekomc.noria.admin:
+    default: op
