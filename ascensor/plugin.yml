@@ -1,5 +1,5 @@
 name: NekoMCAscensor
-version: '1.0.0'
+version: '1.0.1'
 main: nekomc.elevator.Elevator
 api-version: '26.4'
 description: Ascensor urbano de dos plantas

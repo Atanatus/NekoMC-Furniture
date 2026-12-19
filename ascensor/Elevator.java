@@ -28,6 +28,9 @@ public class Elevator extends JavaPlugin implements Listener {
     final Map<UUID,Lift> riders=new HashMap<>();
     final Set<UUID> internal=new HashSet<>();
     Path file;
+    static final String TEMP_GRAVITY_TAG="nekomc_ascensor_restore_gravity";
+    record Ride(double x,double z,boolean restoreGravity) {}
+
     record Ticket(UUID world,long chunk) {}
     final Map<Ticket,Integer> ticketRefs=new HashMap<>();
     enum Side {
@@ -68,7 +71,8 @@ public class Elevator extends JavaPlugin implements Listener {
         boolean ready, broken;
         BlockDisplay display;
         final List<Long> tickets=new ArrayList<>();
-        final Set<UUID> occupants=new HashSet<>();
+        final Map<UUID,Ride> occupants=new LinkedHashMap<>();
+        double feet;
         Lift(String id,UUID world,Area a,int stop){this.id=id;this.world=world;this.a=a;this.stop=stop;}
         boolean moving(){return target>=0;}
     }
@@ -156,11 +160,21 @@ public class Elevator extends JavaPlugin implements Listener {
         var problem=obstruction(w,l.a,true);
         if(problem!=null){who.sendMessage("Obstáculo en "+problem.encode()+".");return false;}
         var platformBox=new BoundingBox(l.a.x,l.a.floor(l.stop)+0.99,l.a.z,l.a.x+l.a.width(),l.a.floor(l.stop)+3,l.a.z+l.a.depth());
-        var passengers=new ArrayList<Player>();
-        for(Entity e:w.getNearbyEntities(platformBox,this::solidEntity)){
-            if(e instanceof Player p&&onPlatform(l,p.getLocation())&&!p.isInsideVehicle()){
+        // Use the world's player roster, not the nearby-entity index: the player
+        // operating the floor control must always be explicitly taken aboard.
+        var passengers=new LinkedHashSet<Player>();
+        if(who instanceof Player p&&p.getWorld().equals(w)&&onPlatform(l,p.getLocation())){
+            if(!solidEntity(p)||!boardable(p)){who.sendMessage("Ponte de pie sobre la plataforma, sin volar ni montar.");return false;}
+            passengers.add(p);
+        }
+        for(Player p:w.getPlayers()){
+            if(solidEntity(p)&&onPlatform(l,p.getLocation())){
+                if(!boardable(p)){who.sendMessage("Hay un pasajero montado o volando sobre el suelo.");return false;}
                 passengers.add(p);
-            }else{who.sendMessage("Despeja la plataforma antes de moverla.");return false;}
+            }
+        }
+        for(Entity e:w.getNearbyEntities(platformBox,this::solidEntity)){
+            if(!passengers.contains(e)){who.sendMessage("Despeja la plataforma antes de moverla.");return false;}
         }
         for(int s=0;s<2;s++)if(!w.getNearbyEntities(l.a.gateBox(s),this::solidEntity).isEmpty()){who.sendMessage("Despeja la puerta antes de mover la plataforma.");return false;}
         var trips=l.a.shaft();
@@ -170,9 +184,9 @@ public class Elevator extends JavaPlugin implements Listener {
             if(ticketRefs.merge(key,1,Integer::sum)==1)w.addPluginChunkTicket(cx(k),cz(k),this);
             l.tickets.add(k);
         }
-        l.target=stop;l.tick=0;
-        for(var p:passengers){riders.put(p.getUniqueId(),l);l.occupants.add(p.getUniqueId());}
+        l.target=stop;l.tick=0;l.feet=l.a.floor(l.stop)+1;
         try{
+            for(var p:passengers)board(l,p);
             for(int s=0;s<2;s++)l.a.gate(s,p->p.block(w).setType(GATE,false));
             l.display=w.spawn(new Location(w,l.a.x,l.a.floor(l.stop),l.a.z),BlockDisplay.class,d->{
                 d.setBlock(FLOOR.createBlockData());d.setPersistent(false);d.setGravity(false);d.setTeleportDuration(2);
@@ -192,22 +206,51 @@ public class Elevator extends JavaPlugin implements Listener {
                 continue;
             }
             double y=l.a.floor(l.stop)+(l.a.floor(l.target)-l.a.floor(l.stop))*progress((double)++l.tick/TICKS);
+            l.feet=y+1;
             if(l.display!=null) l.display.teleport(new Location(w,l.a.x,y,l.a.z));
-            for(var id:List.copyOf(l.occupants)){
-                Player p=Bukkit.getPlayer(id);if(p==null||!p.isOnline()||p.isDead()||!p.getWorld().equals(w)){forget(l,id);continue;}
-                ride(p,y+1);
+            boolean rejected=false;
+            for(var id:List.copyOf(l.occupants.keySet())){
+                Player p=Bukkit.getPlayer(id);
+                if(p==null||!p.isOnline()||p.isDead()||!p.getWorld().equals(w)){release(l,id,p);continue;}
+                if(!ride(p,l.occupants.get(id),l.feet)){
+                    p.sendMessage("Otro plugin ha impedido el movimiento del ascensor. Volviendo a la parada.");
+                    rejected=true;break;
+                }
             }
-            if(l.tick>=TICKS)finish(l,false);
+            if(rejected)finish(l,true);
+            else if(l.tick>=TICKS)finish(l,false);
         }
     }
-    void ride(Player p,double y){
-        var loc=p.getLocation();if(Math.abs(loc.getY()-y)<0.008)return;
-        loc.setY(y);
-        internal.add(p.getUniqueId());
-        try{p.teleport(loc,PlayerTeleportEvent.TeleportCause.PLUGIN);p.setFallDistance(0);p.setVelocity(new Vector(0,0,0));}
-        finally{internal.remove(p.getUniqueId());}
+    boolean boardable(Player p){return !p.isInsideVehicle()&&!p.isFlying()&&!p.isGliding()&&!p.isDead();}
+    void board(Lift l,Player p){
+        var at=p.getLocation();
+        // Keep the entire hitbox within the moving floor, even at its edges.
+        double x=Math.clamp(at.getX(),l.a.x+.31,l.a.x+l.a.width()-.31);
+        double z=Math.clamp(at.getZ(),l.a.z+.31,l.a.z+l.a.depth()-.31);
+        boolean gravity=p.hasGravity();
+        l.occupants.put(p.getUniqueId(),new Ride(x,z,gravity));
+        riders.put(p.getUniqueId(),l);
+        if(gravity){p.addScoreboardTag(TEMP_GRAVITY_TAG);p.setGravity(false);}
+        p.setFallDistance(0);p.setVelocity(new Vector(0,0,0));
     }
-    void forget(Lift l,UUID p){l.occupants.remove(p);riders.remove(p);}
+    boolean ride(Player p,Ride rider,double y){
+        var loc=p.getLocation();
+        if(Math.abs(loc.getY()-y)<0.002&&Math.abs(loc.getX()-rider.x)<0.002&&Math.abs(loc.getZ()-rider.z)<0.002)return true;
+        loc.setX(rider.x);loc.setY(y);loc.setZ(rider.z);
+        internal.add(p.getUniqueId());
+        try{
+            boolean moved=p.teleport(loc,PlayerTeleportEvent.TeleportCause.PLUGIN);
+            p.setFallDistance(0);
+            return moved&&p.getLocation().distanceSquared(loc)<0.01;
+        }finally{internal.remove(p.getUniqueId());}
+    }
+    void release(Lift l,UUID id,Player p){
+        var rider=l.occupants.remove(id);riders.remove(id,l);
+        if(rider!=null&&p!=null&&rider.restoreGravity){p.setGravity(true);p.removeScoreboardTag(TEMP_GRAVITY_TAG);}
+    }
+    void recoverGravity(Player p){if(p.getScoreboardTags().contains(TEMP_GRAVITY_TAG)){p.setGravity(true);p.removeScoreboardTag(TEMP_GRAVITY_TAG);p.setFallDistance(0);}}
+    @EventHandler public void join(PlayerJoinEvent e){recoverGravity(e.getPlayer());}
+    @EventHandler public void respawn(PlayerRespawnEvent e){recoverGravity(e.getPlayer());}
     void finish(Lift l,boolean abort){
         World w=Bukkit.getWorld(l.world);if(w==null)return;
         int previous=l.stop;
@@ -217,12 +260,14 @@ public class Elevator extends JavaPlugin implements Listener {
         if(problem==null)apply(l.a,dest,w);
         else{l.ready=false;l.broken=true;getLogger().severe("Ascensor "+l.id+" bloqueado en "+problem.encode()+"; no se han sobrescrito bloques. Ejecuta /ascensor revisar "+l.id+" tras despejarlo.");}
         if(l.display!=null){l.display.remove();l.display=null;}
-        for(var id:List.copyOf(l.occupants)){
-            Player p=Bukkit.getPlayer(id);forget(l,id);
+        for(var id:List.copyOf(l.occupants.keySet())){
+            Player p=Bukkit.getPlayer(id);
             if(p!=null&&p.isOnline()&&p.getWorld().equals(w)){
-                if(problem==null)ride(p,l.a.floor(dest)+1);
-                else p.sendMessage("Ascensor bloqueado. Sal por una de las plantas antes de reactivarlo.");
+                if(problem==null){
+                    if(!ride(p,l.occupants.get(id),l.a.floor(dest)+1))p.sendMessage("No se pudo ajustar tu posición al llegar.");
+                }else p.sendMessage("Ascensor bloqueado. Sal por una de las plantas antes de reactivarlo.");
             }
+            release(l,id,p);
         }
         l.target=-1;
         for(long k:l.tickets){var key=new Ticket(l.world,k);int left=ticketRefs.getOrDefault(key,1)-1;if(left<=0){ticketRefs.remove(key);w.removePluginChunkTicket(cx(k),cz(k),this);}else ticketRefs.put(key,left);}
@@ -236,8 +281,9 @@ public class Elevator extends JavaPlugin implements Listener {
         if(e instanceof PlayerTeleportEvent)return;
         Lift rider=riders.get(p.getUniqueId());
         if(rider!=null&&rider.moving()){
-            // Keep the rider stable inside the cabin, while allowing camera rotation.
-            e.setTo(from.clone().setDirection(to.getDirection()));return;
+            // Paper turns setTo() into an additional PLUGIN teleport. Leave
+            // input alone here: the cabin tick alone owns passenger positioning.
+            return;
         }
         for(var l:lifts.values()){
             if(!l.world.equals(p.getWorld().getUID())||!l.a.inside(to.getX(),to.getZ()))continue;
@@ -252,14 +298,19 @@ public class Elevator extends JavaPlugin implements Listener {
     }
     @EventHandler public void quit(PlayerQuitEvent e){
         var p=e.getPlayer();var l=riders.get(p.getUniqueId());
-        if(l!=null){forget(l,p.getUniqueId());finish(l,true);ride(p,l.a.floor(l.stop)+1);}
+        if(l!=null){
+            var seat=l.occupants.get(p.getUniqueId());
+            finish(l,true);
+            if(seat!=null)ride(p,seat,l.a.floor(l.stop)+1);
+            release(l,p.getUniqueId(),p);
+        }
     }
-    @EventHandler(ignoreCancelled=true)
+    @EventHandler(priority=EventPriority.MONITOR,ignoreCancelled=true)
     public void teleport(PlayerTeleportEvent e){
         if(internal.contains(e.getPlayer().getUniqueId()))return;
-        Lift l=riders.get(e.getPlayer().getUniqueId());if(l!=null)forget(l,e.getPlayer().getUniqueId());
+        Lift l=riders.get(e.getPlayer().getUniqueId());if(l!=null)release(l,e.getPlayer().getUniqueId(),e.getPlayer());
     }
-    @EventHandler(priority=EventPriority.HIGHEST,ignoreCancelled=true)
+    @EventHandler(priority=EventPriority.HIGHEST)
     public void interact(PlayerInteractEvent e){
         if(e.getHand()!=EquipmentSlot.HAND||e.getAction()!=Action.RIGHT_CLICK_BLOCK)return;
         var b=e.getClickedBlock();if(b==null)return;var p=e.getPlayer();
