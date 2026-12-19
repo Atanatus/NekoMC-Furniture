@@ -1,0 +1,50 @@
+{
+  "base": "nekomc-base-01",
+  "commit_contenido": "360ac0debceeb33aad83a7df4c95753b6e797ba9",
+  "java": "Microsoft OpenJDK 25.0.5.103",
+  "paper": "26.4-66",
+  "pack": {
+    "archivo": "NekoMC-Furniture-Seto-Podado-c5a714168521.zip",
+    "ruta": "https://raw.githubusercontent.com/Atanatus/NekoMC-Furniture/360ac0debceeb33aad83a7df4c95753b6e797ba9/seto-podado/NekoMC-Furniture-Seto-Podado-c5a714168521.zip",
+    "sha1": "c5a714168521edaabc6423a3e18a6c4963912663",
+    "sha256": "c343e881522b7931fd21e024264cc4e9b2523189bf2c06a10ba16eaa7c63ac6e",
+    "entradas": 1518
+  },
+  "config": {
+    "require-resource-pack": "true",
+    "view-distance": "6",
+    "simulation-distance": "4"
+  },
+  "jars": [
+    {
+      "archivo": "paper.jar",
+      "version": "26.4-66",
+      "sha256": "e5fc7968d3f398c7d1a14de363a4d10863156746ddf117740ee20b6587e5d480"
+    },
+    {
+      "archivo": "plugins/NekoMCAscensor.jar",
+      "version": "1.1.0",
+      "sha256": "20058ea8042ec52c5f4a87a4264cc8b347708f1edaa4a4cc6b73d6962fd20335"
+    },
+    {
+      "archivo": "plugins/NekoMCCatalog.jar",
+      "version": "3.0-beta9",
+      "sha256": "28d540e2852f63099f2005018ccacb26f78c3e6552134dd9d123b12c2747f630"
+    },
+    {
+      "archivo": "plugins/NekoMCPersiana.jar",
+      "version": "1.0.0",
+      "sha256": "87b2b874bda53c7a449664fe9e0fbe10fab0b2a714e3c8f516f05ec79606de81"
+    },
+    {
+      "archivo": "plugins/NekoMCVida.jar",
+      "version": "1.0.0",
+      "sha256": "759afb35f0d49bdc614dd5f921c271062e2ae798e2f59e8ae7610b2c18718bcd"
+    },
+    {
+      "archivo": "plugins/worldedit.jar",
+      "version": "7.4.7-beta-01+113916974",
+      "sha256": "2c93b35abf43251dc82f07cdf22fc1c9496498228359a31267b797970ad0883e"
+    }
+  ]
+}
