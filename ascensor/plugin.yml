@@ -1,8 +1,8 @@
 name: NekoMCAscensor
-version: '1.0.1'
+version: '1.1.0'
 main: nekomc.elevator.Elevator
 api-version: '26.4'
-description: Ascensor urbano de dos plantas
+description: Ascensor urbano con botonera para dos o tres plantas
 commands:
   ascensor:
     description: Controla y configura los ascensores

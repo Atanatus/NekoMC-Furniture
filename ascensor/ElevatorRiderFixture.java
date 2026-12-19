@@ -60,6 +60,47 @@ public final class ElevatorRiderFixture extends Elevator {
             checkStop(1);click(1);need(l.moving()&&l.occupants.size()==1,"down trip captures rider: "+connection.channel.pipeline()+" "+((EmbeddedChannel)connection.channel).outboundMessages().stream().filter(packet->packet instanceof net.minecraft.network.protocol.game.ClientboundSystemChatPacket).toList()+" loaded="+loaded(w,a)+" feet="+p.getLocation()+" ready="+l.ready);
             later(50,()->{
                 checkStop(0);getLogger().info("RIDER_FIXTURE_PASS right-click real-CraftPlayer up down stale-packet gravity");
+                testThird(server);
+
+            });
+        });
+    }
+    void testThird(net.minecraft.server.MinecraftServer server){
+        var a=new Area(44,100,44,Side.NORTE,3);
+        for(int cy=108;cy<=111;cy++)a.plane(cy,pos->pos.block(w).setType(Material.AIR,false));
+        a.gate(2,pos->pos.block(w).setType(Material.AIR,false));
+        var command=getCommand("ascensor");
+        var obstacle=new Pos(44,108,44);
+        obstacle.block(w).setType(Material.STONE);
+        onCommand(Bukkit.getConsoleSender(),command,"ascensor",new String[]{"ampliar","fixture","confirmar"});
+        need(l.a.stops()==2&&obstacle.block(w).getType()==Material.STONE,"extension refuses to remove obstruction");
+        obstacle.block(w).setType(Material.AIR);
+        onCommand(Bukkit.getConsoleSender(),command,"ascensor",new String[]{"ampliar","fixture"});
+        need(l.a.stops()==2&&w.getBlockAt(46,109,43).getType()==Material.AIR,"preflight is read-only");
+        onCommand(Bukkit.getConsoleSender(),command,"ascensor",new String[]{"ampliar","fixture","confirmar"});
+        need(l.a.stops()==3&&w.getBlockAt(46,109,43).getType()==GATE,"new landing closed");
+        var yml=org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(file.toFile());
+        need(yml.getInt("ascensores.fixture.plantas")==3,"migration persisted");
+        var spot=p.getLocation();spot.setPitch(90);handle.snapTo(spot.getX(),spot.getY(),spot.getZ(),0,90);
+        p.addAttachment(this,"nekomc.ascensor.admin",true);
+        onCommand(p,command,"ascensor",new String[]{"tecla","fixture","dentro","3"});
+        need(l.cabin[2]!=null&&l.visuals.containsKey(2),"command creates numeric key on platform");
+        var v=l.visuals.get(2);
+        double initial=v.plate().getY();
+        var e=new org.bukkit.event.player.PlayerInteractAtEntityEvent(p,v.hit(),new org.bukkit.util.Vector(.1,.2,.1),EquipmentSlot.HAND);
+        Bukkit.getPluginManager().callEvent(e);
+        need(e.isCancelled()&&l.target==2&&l.occupants.size()==1,"physical key starts 1 to 3");
+        later(28,()->need(v.plate().getY()>initial+1&&Math.abs(v.hit().getY()-v.plate().getY())<.2,"key rides cabin"));
+        later(77,()->{
+            checkStop(2);need(Math.abs(v.plate().getY()-initial-8)<.03,"key arrives with cabin");
+            need(w.getBlockAt(46,109,43).getType().isAir()&&w.getBlockAt(46,101,43).getType()==GATE,"correct doors at third floor");
+            onCommand(p,command,"ascensor",new String[]{"ir","2"});
+            need(l.target==1,"exact selection to middle floor");
+            later(50,()->{
+                checkStop(1);
+                var persisted=org.bukkit.configuration.file.YamlConfiguration.loadConfiguration(file.toFile());
+                need(persisted.getInt("ascensores.fixture.parada")==1&&persisted.contains("ascensores.fixture.interior2"),"stop and button persisted");
+                getLogger().info("THREE_STOP_FIXTURE_PASS obstruction preflight migration physical_key animated_key passenger 1-3-2 doors persistence");
                 server.getPlayerList().getPlayersByUUID().remove(handle.getUUID());
                 Bukkit.shutdown();
             });
