@@ -1,0 +1,135 @@
+{
+  "oldSha1": "c5a714168521edaabc6423a3e18a6c4963912663",
+  "sha1": "e2e2cabf383aa4c9ffb0abcbfc50fd28c3c77819",
+  "sha256": "78f0e4e8514b4e9aeb15fe9df23dfd926db63ff8a595f15bad7e094518fa28e4",
+  "packName": "NekoMC-Furniture-Fabrica-e2e2cabf383a.zip",
+  "mapping": [
+    {
+      "zona": "Entrada",
+      "uso": "Suelo",
+      "nombre": "Terrazo Perla",
+      "bloque": "minecraft:chiseled_cinnabar"
+    },
+    {
+      "zona": "Entrada",
+      "uso": "Pared",
+      "nombre": "Panel Roble Claro",
+      "bloque": "minecraft:cinnabar_bricks"
+    },
+    {
+      "zona": "Entrada",
+      "uso": "Techo",
+      "nombre": "Plafon Blanco Mate",
+      "bloque": "minecraft:polished_cinnabar"
+    },
+    {
+      "zona": "Fichaje",
+      "uso": "Suelo",
+      "nombre": "Gres Azul Pizarra",
+      "bloque": "minecraft:chiseled_sulfur"
+    },
+    {
+      "zona": "Fichaje",
+      "uso": "Pared",
+      "nombre": "Panel Acero Azul",
+      "bloque": "minecraft:sulfur_bricks"
+    },
+    {
+      "zona": "Fichaje",
+      "uso": "Techo",
+      "nombre": "Plafon Lineal",
+      "bloque": "minecraft:polished_sulfur"
+    },
+    {
+      "zona": "Seguridad",
+      "uso": "Suelo",
+      "nombre": "Epoxi Grafito",
+      "bloque": "minecraft:chiseled_soulshale"
+    },
+    {
+      "zona": "Seguridad",
+      "uso": "Pared",
+      "nombre": "Panel Antracita",
+      "bloque": "minecraft:chiseled_resin_bricks"
+    },
+    {
+      "zona": "Seguridad",
+      "uso": "Techo",
+      "nombre": "Techo Tecnico Grafito",
+      "bloque": "minecraft:chiseled_red_sandstone"
+    },
+    {
+      "zona": "Lavabos",
+      "uso": "Suelo",
+      "nombre": "Porcelanico Antideslizante",
+      "bloque": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "zona": "Lavabos",
+      "uso": "Pared",
+      "nombre": "Azulejo Marfil",
+      "bloque": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "zona": "Lavabos",
+      "uso": "Techo",
+      "nombre": "Techo Higienico",
+      "bloque": "minecraft:quartz_bricks"
+    },
+    {
+      "zona": "Vestuarios",
+      "uso": "Suelo",
+      "nombre": "Goma Verde Salvia",
+      "bloque": "minecraft:smooth_quartz"
+    },
+    {
+      "zona": "Vestuarios",
+      "uso": "Pared",
+      "nombre": "Panel Verde Salvia",
+      "bloque": "minecraft:magenta_concrete"
+    },
+    {
+      "zona": "Vestuarios",
+      "uso": "Techo",
+      "nombre": "Plafon Arena",
+      "bloque": "minecraft:pink_concrete"
+    },
+    {
+      "zona": "Produccion",
+      "uso": "Suelo",
+      "nombre": "Epoxi Industrial Azul",
+      "bloque": "minecraft:lime_concrete"
+    },
+    {
+      "zona": "Produccion",
+      "uso": "Pared",
+      "nombre": "Panel Sandwich Blanco",
+      "bloque": "minecraft:orange_concrete"
+    },
+    {
+      "zona": "Produccion",
+      "uso": "Techo",
+      "nombre": "Chapa Industrial",
+      "bloque": "minecraft:cyan_concrete"
+    },
+    {
+      "zona": "Almacenaje",
+      "uso": "Suelo",
+      "nombre": "Hormigon Cuarzo",
+      "bloque": "minecraft:green_concrete"
+    },
+    {
+      "zona": "Almacenaje",
+      "uso": "Pared",
+      "nombre": "Chapa Galvanizada",
+      "bloque": "minecraft:purple_concrete"
+    },
+    {
+      "zona": "Almacenaje",
+      "uso": "Techo",
+      "nombre": "Techo Nave Almacen",
+      "bloque": "minecraft:brown_concrete"
+    }
+  ],
+  "chunks": 25766
+}
