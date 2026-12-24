@@ -1,4 +1,4 @@
-# NekoMC Anime | fuente pública acumulativa · CEL TURBO v11 (arte v10)
+# NekoMC Anime | fuente pública acumulativa · CEL TURBO v11.1 (arte v10)
 
 **Proyecto de arte independiente, no oficial de Mojang ni Microsoft.** Este kit contiene únicamente la base personalizada de NekoMC, código generador, ilustraciones originales y fuentes históricas auditadas. No distribuye el cliente de Minecraft, el servidor Paper, mapas, datos de jugadores ni el ZIP generado a partir de los recursos del cliente. El juego debe estar instalado legalmente. [EULA](https://www.minecraft.net/en-us/eula) · [Directrices de uso](https://www.minecraft.net/en-us/usage-guidelines).
 
@@ -22,7 +22,7 @@ La versión de producción más avanzada siempre será la publicada en la rama `
 - Herramientas, objetos y armas ficticias de videojuego: diseño original, presentación y legibilidad; no sistemas reales de armas.
 - Coches y turbo, vehículos voladores/acuáticos, colisiones y tamaños correctos, optimización, NPC, fauna y naturaleza.
 - Sistemas de seguridad de fábricas y edificios del juego; simulaciones de casino de rol con fichas virtuales, sin dinero real ni premios canjeables.
-- Revisiones recurrentes: comparar, registrar decisiones y descartes, probar y publicar cada mejora gráfica o sistémica útil. No introducir cambios de mundo, no eliminar bloques oficiales ni exigir instalación adicional a jugadores del servidor. Consultar `v11/CHECKLIST-ARTE-ANIME.md`.
+- Revisiones recurrentes: comparar, registrar decisiones y descartes, probar y publicar cada mejora gráfica o sistémica útil. No introducir cambios de mundo, no eliminar bloques oficiales ni exigir instalación adicional a jugadores del servidor. Consultar `v11-1/CHECKLIST-ARTE-ANIME.md`.
 
 ## Verificación de reconstrucción
 En Windows con Java 26.4 y Python 3.12, la construcción completa reprodujo los 12.198 archivos internos del pack v08 instalado, idénticos byte a byte; únicamente cambia el contenedor ZIP (marcas de tiempo). La prueba de juego de v08 sigue pendiente.
@@ -37,3 +37,6 @@ Reconstrucción v10 verificada: 12.226 entradas idénticas a la versión increme
 
 ## v11: sistema turbo
 El pack gráfico permanece en CEL ARMORY v10 (12.226 recursos). El plugin original NekoMCCatalog se actualiza con el módulo v11, sin modificar modelos ni catalog.tsv. Vea v11/README.md para compilación y prueba manual. Se mantiene la instalación adicional del cliente en cero.
+
+## Corrección v11.1
+Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas. Compilación y controles en v11-1/README.md.

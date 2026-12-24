@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "original_jar_sha256": "fca4b8a0322e9b2ccf16f5478b888a01ada872ac1f12ea89ae36d16e119610d4",
+  "rebuilt_jar_sha256": "648c781b5aa6d36b97fc0c06d833726346ac297ca36aa27a55a7928468cd40c7",
+  "entries_compared": 92,
+  "differing_content_entries": 0,
+  "world_changes": 0,
+  "resource_pack_changes": 0,
+  "graphics_base": "CEL ARMORY v10",
+  "graphics_runtime_loaded": true,
+  "block_atlas_mip_levels": 4,
+  "actual_v11_1_gameplay": "PENDING"
+}

@@ -73,3 +73,10 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - BACKLOG: modelos originales de más motos deportivas, camiones y vehículos de servicios, navegación aérea/marina, colisiones y tamaños, seguridad, iluminación, fauna y sistemas de rol; conservar identidad anime y nombres propios.
 
 - VALIDADO: recompilación pública v11: 92 entradas JAR idénticas byte a byte; los timestamps ZIP difieren.
+
+## 24 dic — v11.1: control Ctrl izquierdo
+- CORRECCIÓN SOLICITADA: E abre inventario/menú; Mike elige Ctrl izquierdo. Se elimina el evento de intercambio de mano F y se utiliza la entrada de esprintar enviada por Minecraft. Verificado en configuración del cliente local que Ctrl izquierdo es sprint, E inventario, F cambio de mano y modo sprint de mantener. Se comprobó en la implementación local 26.4 que KeyboardInput transmite el estado de keySprint en Input y LocalPlayer envía cambios de Input al servidor. Sin modificar configuración del jugador.
+- VALIDADO COMPILACIÓN Y PRUEBAS PURAS: flanco de combinación Ctrl+W (ambos órdenes), mantener no repite, soltar permite nuevo pulso con cooldown, incompatibilidad con S/freno. Dinámicas y límites v11 intactos. Pendiente prueba del nuevo input en montura real. F y E no interceptados por el módulo.
+- PRUEBA REAL V11 / arte v10: Paper activó plugin 19:48:34, jugador conectó y abrió /menu 19:50:33. Cliente cargó pack SHA1 ef7d3883f1029f9b402fc7d8d76200a10ece0a32 19:49:11, Vulkan, atlas bloques 16384x8192x4 a 19:49:14; corrección de mipmaps v08 confirmada en juego. Los cuatro avisos de modelo de atrezzo se produjeron al cargar únicamente el pack local antiguo antes y después de la conexión, no durante la carga del pack del servidor. Prueba específica de turbo Ctrl y aspecto de armaduras pendiente.
+
+- VALIDADO: recompilación pública v11.1: 92 entradas JAR idénticas byte a byte; los timestamps ZIP difieren.
