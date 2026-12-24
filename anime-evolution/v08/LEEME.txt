@@ -1,0 +1,9 @@
+NEKOMC CEL RELIC v08
+Parche acumulativo sobre CEL CINEMA v07. Requiere el pack v07 local ya validado.
+- 36 iconos originales: espada, pico, hacha, azada, pala en siete materiales y tijeras.
+- Restaura dimensiones compatibles con mipmap 4 del atlas (vending 148×112 -> 160×112).
+- El resto del pack, modelos, IDs, animaciones, mundo y mecanismos se conservan byte a byte.
+- Incluye checklist persistente de arte y descartes. No incluye bytes de Minecraft ni el pack base.
+- El instalador solo crea pack y lanzador versionados, no toca Paper ni Minecraft.
+PowerShell: Instalar-Cel-Relic.ps1 -Comprobar (requiere Python 3.12, Pillow, NumPy)
+Luego: Iniciar-NekoMC-Relic-v08-balanced.ps1

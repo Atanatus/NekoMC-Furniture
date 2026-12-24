@@ -1,0 +1,39 @@
+# NekoMC · checklist acumulativo de dirección artística
+
+Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evidencia o cambio de dirección explícito. Registrar fecha, estado, prueba, motivo y criterio de reconsideración.
+
+## Decisiones consolidadas / descartes
+
+| Fecha | Elemento | Estado | Motivo / evidencia | Reconsiderar solo si... |
+|---|---|---|---|---|
+| 22–24 dic 2026 | Mapas procedurales tipo San Andreas | DESCARTADO | la dirección del proyecto prefiere mundo 100% normal y construcción manual; reconstrucción procedural dificultó edición. | la dirección del proyecto solicita un mundo separado de nuevo. |
+| 22–24 dic 2026 | Eliminar o reasignar bloques nativos a bloques propios | DESCARTADO | Preservar todos los IDs, comportamiento y construcciones. | Nunca dentro del alcance actual. |
+| 24 dic | Grano, rugosidad, aberración cromática y temblor analógico | DESCARTADO | El usuario pidió anime moderno limpio. Orbitals usa imperfecciones retro, pero no encaja con la preferencia. | Se desea un perfil retro opcional y separado. |
+| 24 dic | Contorno negro uniforme y saturación global exagerada | DESCARTADO | Produce ruido y confunde lectura de superficies; se escogió silueta selectiva y colores cálido/frío. | Una prueba comparativa muestra mejor claridad sin deteriorar legibilidad. |
+| 24 dic | Obligar a instalar un cliente modificado | DESCARTADO | El pack debe llegar por el servidor sin instalaciones adicionales de jugadores. | la dirección del proyecto modifica explícitamente ese requisito. |
+| 24 dic | Renombrar elementos con nombres GTA o de franquicias anime | DESCARTADO | Identidad original, comercial, nombres descriptivos propios. | Nunca dentro del alcance actual. |
+| 24 dic | Tres planos de color anime, sombras frías y luces cálidas | ACEPTADO / v07 | Referencias GDC Guilty Gear, Orbitals, Genshin; render sintético OpenGL/Vulkan y carga real de v07 sin errores de shader. | Recalibrar por comparación real de escenas. |
+| 24 dic | Fauna, flora, bloques nativos, materiales pintados | ACEPTADO / v06–v07 | 1322 bloque PNG y 444 criaturas compiladas localmente; sin cambio de ID, mundo ni modelos. | Probar cada familia en el mundo Debug y escena normal a igualdad de cámara. |
+| 24 dic | 148×112 vending_shelves_2x2 limita mips de todo el atlas | VALIDADO EN PACK LOCAL v08, pendiente juego | Log cliente: atlas baja de mip 4 a 2; 1 única textura de bloque no múltiplo de 16. Resample a 160×112, modelos intactos. | Verificar log posterior y ausencia de pérdida de nitidez. |
+| 24 dic | Herramientas y armas ficticias vanilla con icono anime | VALIDADO EN PACK LOCAL v08, pendiente juego | Seis ilustraciones originales; 35 herramientas de siete materiales más tijeras, sin modificar mecánicas. | Validar inventario, mano derecha/izquierda, colores y legibilidad. |
+
+## Cola de mejoras pendientes
+
+- [ ] UI /menu: navegación fija y contenido variable, estilo Japanese tech futurista, tipografía clara, priorizar ergonomía, no sobrecarga; no romper inventarios vanilla.
+- [ ] Iconos nativos restantes: arco y estados de tensión, cañas, armaduras, alimentos, minerales, mapas, pociones, objetos, partículas; conservar animaciones y estados.
+- [ ] Iconos y presentación personalizada: 95 PNG de ítems detectados; revisar familias, vehículos/mobiliario/objetos, no rediseñar mecánicas ni identidad sin comparar.
+- [ ] Cielo y clima: medir resultado real de las texturas existentes, sol/luna/lluvia/nieve y nubes; no añadir planos 2D falsos al mundo.
+- [ ] Agua: más lectura cristalina y reflejos ilustrados; preservar alfa y animación, distinguir shader de iluminación real.
+- [ ] Fauna: verificar variantes y expresividad de ojos y siluetas; no modificar la IA ni reemplazar modelos nativos sin necesidad.
+- [ ] Rendimiento: comparar FPS y mips con mismo perfil/cámara; watchdog de Paper se investigará por separado; no atribuirlo a shaders sin evidencia.
+- [ ] Calidad artística global: tomar inspiración del anime clásico (Inuyasha, Yu Yu Hakusho, Slam Dunk, Naruto, coleccionismo japonés) con acabado actual, consistente, sin reproducir personajes o marcas. Referencias de dirección artística, no assets copiados.
+
+## Reglas de QA por iteración
+- [ ] Revisar el checklist y el último pack comprobado antes de editar.
+- [ ] Usar ilustración original y contrastar con una escena de referencia y la versión anterior.
+- [ ] Validar ZIP, IDs, modelos, referencias, dimensiones, alfa, metadatos/animación; documentar excepciones de sprites.
+- [ ] Validar los shaders si cambian y comparar FPS solo cuando haya medida real.
+- [ ] Conservar versión anterior y no cambiar el mundo; no reiniciar Paper/Minecraft remotamente.
+- [ ] Publicar solo arte propio/código seguro, nunca mundos, credenciales ni assets nativos del juego; distinguir QA sintético de prueba real.
+
+- 24 dic v08: QA real del ensamblado correcto: 36 iconos a 64×64, vending 160×112, modelos/IDs intactos; pack activado en archivos del laboratorio detenido, prueba de imagen y mipmaps en juego pendiente.

@@ -1,0 +1,10 @@
+{
+  "strict_synthetic_zip": "PASS",
+  "36_tool_icons": "PASS",
+  "mip_dimension_compatibility": "PASS",
+  "preserve_other_bytes": "PASS",
+  "idempotent": "PASS",
+  "actual_minecraft": "PENDING",
+  "local_build": "PASS",
+  "actual_pack_sha256": "72ebcc5b84948b469690fe7f961beb05590cb6264b455c1251da8fa917b8055d"
+}
