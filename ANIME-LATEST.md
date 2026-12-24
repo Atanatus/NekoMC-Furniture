@@ -1,10 +1,10 @@
 # Última versión pública · NekoMC anime
 
-- **CEL ARMORY v10, fuente completa y parche:** https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v10
-- [Ilustración original de las armaduras](anime-evolution/v10/Armor-Master-v10.png)
+- **CEL TURBO v11, fuente acumulativa, módulo y JAR:** https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v11
+- [Instrucciones del turbo](anime-evolution/v11/README.md)
 - [Checklist acumulativo](anime-evolution/CHECKLIST-ARTE-ANIME.md)
+- [QA de recompilación](anime-evolution/v11/BUILD-QA.json): 92 entradas JAR idénticas; prueba visual en juego pendiente.
+- Base gráfica CEL ARMORY v10, 12.226 recursos reconstruidos: [release de arte](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v10)
 - [Instrucciones y dirección artística](anime-evolution/README.md)
-- [QA de reconstrucción](anime-evolution/v10-full/BUILD-QA.json): 12.226 entradas idénticas a v10 local; prueba visual en juego pendiente.
-- [Versión anterior v09](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v09)
 
-Evolución gráfica y sistémica en rama anime-art-evolution. Los kits históricos siguen disponibles en las releases anteriores y el paquete acumulativo. El generador requiere una instalación legal de Java 26.4; no contiene el cliente ni mundos.
+Evolución gráfica y sistémica en rama anime-art-evolution. Las versiones anteriores siguen archivadas. El generador requiere una instalación legal de Java 26.4; el módulo de servidor utiliza Paper 26.4 local. No contiene cliente, Paper ni mundos.

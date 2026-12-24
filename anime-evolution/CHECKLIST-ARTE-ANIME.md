@@ -64,3 +64,12 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - Revisión 19:26: registros de laboratorio y cliente no muestran sesiones nuevas de v08/v09; no afirmar prueba real ni FPS/TPS.
 
 - VALIDADO: reconstrucción completa v10, 12.226 entradas idénticas byte a byte; únicamente timestamps del ZIP difieren.
+
+## 24 dic — CEL TURBO v11 (sistema, dirección visual anime)
+- VALIDADO COMPILACIÓN Y PRUEBAS PURAS / v11: turbo arcade en Centella MX (24.8 bloques/s vs 11.8 normal), Vórtice X (23.6), Kairo RS (22.4) y Trueno GT (20.4). F con W, 3 s de impulso y 5 s de recarga; liberación de W, freno, impacto y desmontaje cancelan el impulso. Máximo 7 subdivisiones de barrido por tick, reutiliza colisiones existentes y comprobación de chunks cargados. HUD de velocidad/recarga y estela de partículas cian/blancas limitada a tres cada cuatro ticks mientras el turbo está activo. Mantiene IDs, dimensiones, catálogo y mecánicas de los vehículos no deportivos. Prueba real de montaje/teclado/colisiones pendiente; no se inició el juego.
+- Fuentes: [Paper PlayerSwapHandItemsEvent 26.4](https://jd.papermc.io/paper/26.4/org/bukkit/event/player/PlayerSwapHandItemsEvent.html) (evento cancelable de cambio de mano); [Input de Paper](https://jd.papermc.io/paper/26.4/org/bukkit/class-use/Input.html); [controles de Minecraft Java](https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition).
+- DESCARTADO: interceptar la E de abrir inventario como tecla personalizada desde un servidor vanilla. F es el atajo existente de cambiar mano, interceptado únicamente cuando conduce una pieza compatible; fuera de ella se mantiene normal. Permite reasignar manualmente teclas en Minecraft, no obliga a modificar cliente. Reconsiderar E independiente solo si cambia el requisito de cliente vanilla.
+- PENDIENTE: test real de motor de moto y deportivos en carretera plana, freno delante de pared, cambio manual F, subida/bajada de asiento y distancias; ajustar experiencia con pruebas reales y medir TPS, sin prometer resultado de servidor no ensayado.
+- BACKLOG: modelos originales de más motos deportivas, camiones y vehículos de servicios, navegación aérea/marina, colisiones y tamaños, seguridad, iluminación, fauna y sistemas de rol; conservar identidad anime y nombres propios.
+
+- VALIDADO: recompilación pública v11: 92 entradas JAR idénticas byte a byte; los timestamps ZIP difieren.

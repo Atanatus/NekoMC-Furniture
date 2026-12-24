@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "foundation_sha256": "d88c2201fb7d68b43786b193dd110dadedfed67c239c82a6b4e82d2079f629b4",
+  "jar_sha256": "2549e1c3026a9390a06e92440521a94f685f8b12dce4d7d9691507e8a4badfe3",
+  "classes_replaced_or_added": [
+    "nekomc/furniture/CoupeEngine$Car.class",
+    "nekomc/furniture/CoupeEngine.class",
+    "nekomc/furniture/TurboDrive$Pulse.class",
+    "nekomc/furniture/TurboDrive.class",
+    "nekomc/furniture/VehicleProfiles$Profile.class",
+    "nekomc/furniture/VehicleProfiles.class"
+  ],
+  "base_entries_unchanged": 85,
+  "catalog_unchanged": true,
+  "world_changes": 0,
+  "resource_pack_changes": 0,
+  "tests": {
+    "ProbeTransport": [
+      "PASS transporte_muscle_trueno 12.4 blocks/s; ramp 2.10s; seats 2; reverse true; clearance 3",
+      "PASS transporte_servicio_patrulla 11.6 blocks/s; ramp 1.85s; seats 2; reverse true; clearance 3",
+      "PASS transporte_clasico_aurora 10.2 blocks/s; ramp 2.00s; seats 2; reverse true; clearance 3",
+      "PASS transporte_servicio_interceptor 10.4 blocks/s; ramp 1.95s; seats 2; reverse true; clearance 3",
+      "PASS transporte_todoterreno_cumbre 8.4 blocks/s; ramp 1.70s; seats 2; reverse true; clearance 3",
+      "PASS transporte_sedan_vega 10.6 blocks/s; ramp 1.85s; seats 2; reverse true; clearance 3",
+      "PASS transporte_furgoneta_prisma 8.4 blocks/s; ramp 1.95s; seats 2; reverse true; clearance 3",
+      "PASS transporte_bicicleta_brisa 5.2 blocks/s; ramp 1.05s; seats 1; reverse false; clearance 3",
+      "PASS transporte_moto_centella 11.8 blocks/s; ramp 1.75s; seats 1; reverse false; clearance 3",
+      "PASS transporte_super_vortex 16.4 blocks/s; ramp 2.20s; seats 2; reverse true; clearance 3",
+      "PASS transporte_compacto_miga 8.0 blocks/s; ramp 1.35s; seats 2; reverse true; clearance 3",
+      "PASS transporte_suv_atlas 9.6 blocks/s; ramp 2.05s; seats 2; reverse true; clearance 3",
+      "PASS: 13 families, placement/movement envelopes, braking, input controls, legacy compatibility. Visual collision and real mounts still require a game test."
+    ],
+    "ProbeTurbo": [
+      "PASS transporte_muscle_trueno normal 12.4 blocks/s -> TURBO 20.4 blocks/s; ramp 0.55s; max 6 sweep steps",
+      "PASS transporte_super_vortex normal 16.4 blocks/s -> TURBO 23.6 blocks/s; ramp 0.50s; max 7 sweep steps",
+      "PASS transporte_moto_centella normal 11.8 blocks/s -> TURBO 24.8 blocks/s; ramp 0.75s; max 7 sweep steps",
+      "PASS jdm_kairo normal 14.4 blocks/s -> TURBO 22.4 blocks/s; ramp 0.55s; max 7 sweep steps",
+      "PASS: baseline, bounded pulse, cooldown, brake, handbrake, reverse rejection, cancellation, collision sweep."
+    ]
+  },
+  "runtime_validation": "pending in Minecraft with actual mounted rider; tested pure dynamics and compiled Paper event integration"
+}
