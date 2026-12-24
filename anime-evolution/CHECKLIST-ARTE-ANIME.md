@@ -92,3 +92,12 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - Descartado: NPC masivos/aleatorios o rutas que cruzan calzadas; recuperar Ãºnicamente con mediciones de carga y navegaciÃ³n verificable.
 - Pendiente: ejecutar plano en Minecraft, revisar que la segunda comprobaciÃ³n devuelve cero pendientes, geometrÃ­a visual y TPS; comprobar las rutas tras cambios nuevos.
 - Pendiente prÃ³xima revisiÃ³n grÃ¡fica: mantener CEL ARMORY v10, revisar materiales/equipamiento aÃºn no actualizados y calidad cel japonesa limpia. No aceptar una simple capa global de rugosidad, no copiar GTA/cyberpunk visual ni distribuir archivos vanilla.
+
+
+## 24/12/2026 · Vida Urbana 2.1
+# Vida Urbana v2.1 — 24/12/2026
+- Aceptado: personalidad diferenciada por rol, reaccion solo ante agresion directa, retorno a recorrido seguro.
+- Aceptado: espada de Minecraft original del pack ya instalado, display temporal.
+- Conservado: cap 10, rutas y CityWorks v12, pack de servidor automatico, Ctrl+W.
+- Validado offline: 38 checks de rutas + 40 de personalidad y limites, compilacion Paper 26.4.
+- Pendiente: golpe real, animaciones, huida por esquina, limpieza de display y TPS.

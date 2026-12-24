@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "plugin_version": "2.1.0",
+  "paper": "26.4",
+  "java": "25",
+  "route_checks": 38,
+  "reaction_checks": 40,
+  "global_cap": 10,
+  "peasant_profiles_percent": {
+    "flee": 60,
+    "defend": 30,
+    "armed": 10
+  },
+  "max_attacks_per_reaction": 4,
+  "runtime": "PENDING manual in-game validation",
+  "world_mutations": 0,
+  "pack_changes": 0,
+  "sha256": {
+    "Vida.java": "d1423f5c5ac5eb1ca1c13d797189a581caf7f47ab1c68a00f4e089307d789f22",
+    "ReactionPlan.java": "e7a0ea17eaf024347b03c09b5bdb64257d466d24728389a824cac57bf0641a97",
+    "RoutePlan.java": "459cfc75e8165ea03a48f74ed9a4d92dc4bbd4057601935ff6bcc32b5d2d2a94",
+    "ProbeRoutes.java": "a183408f703bde140faae2bab2001f68e0eb7a8403f984b82a198ccd7f31ff97",
+    "ProbeReactions.java": "bd6d90d3958d4fdce74fd1b9a99b4c192f0a51d3a6d62d31d7f9b2e8f2bb7153",
+    "Construir-Vida.ps1": "0546996d55a2d95c1395dde664f25e03e0d7c34066a99323a12a982a0aedfa4f",
+    "README.md": "ff0816224ae5e4f53580a293b19d95bf7cafdff51396967311776a1495c7ca61",
+    "plugin.yml": "c8093bd03ad405c411785c2844a598042675a35f439c9261404d930f640c3b54",
+    "routes.csv": "d85286d5dd047053cc96e39c8689102bb4a02cba6051008890f0350c2c2052b6",
+    "NekoMCVida-2.1.0.jar": "fad5fe858bae295e99c2c7cb0415c6de7898eaca3e1f4a63afbaec2d6afedca2"
+  }
+}
