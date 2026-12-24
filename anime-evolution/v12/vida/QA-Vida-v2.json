@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "paper": "26.4",
+  "java": 25,
+  "pure_checks": 38,
+  "validated_private_parse_checks": 40,
+  "global_cap": 10,
+  "spawn_period_seconds": 2,
+  "force_chunks": false,
+  "world_changes": 0,
+  "catalog_changes": 0,
+  "private_coordinates_in_public_artifact": false,
+  "runtime": "Not tested; no server started/restared",
+  "sha256": {
+    "RoutePlan.java": "459cfc75e8165ea03a48f74ed9a4d92dc4bbd4057601935ff6bcc32b5d2d2a94",
+    "Vida.java": "e05bde0e0b5185e5e911cd8d08164ee9bad1a53bc11d59fd89b657d12206fb40",
+    "ProbeRoutes.java": "a183408f703bde140faae2bab2001f68e0eb7a8403f984b82a198ccd7f31ff97",
+    "plugin.yml": "5e5e0b4fed3e2e8e0176562a96e80ec4fa1c07baa8da37727e6d1f9fc5e5536f",
+    "routes.csv": "d85286d5dd047053cc96e39c8689102bb4a02cba6051008890f0350c2c2052b6",
+    "README.md": "95702caa8e0e7b7341d44e100b5b1d1637338cda8167507dabb2da250bb92f80",
+    "Construir-Vida.ps1": "80b456fa94d89603b7bfb0bc3fbe302ef2660de0d40839a166788aaedc05f140",
+    "NekoMCVida-2.0.0.jar": "c4f6351d444af368baf4070cf0deec451f1d6782c20083dd4ab7649686c1ce2f"
+  }
+}

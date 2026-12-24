@@ -1,0 +1,25 @@
+    private CityWorks cityWorks;
+    private boolean cityCommand(Player p,String[] args){
+        if(cityWorks==null)cityWorks=new CityWorks(this);
+        return cityWorks.command(p,args,new CityWorks.Access(){
+            private Spec allowed(String id){
+                Spec s=specs.get(id);
+                if(s==null||(!"floor".equals(s.mode())&&!"ceiling".equals(s.mode()))||VAULT.equals(id)||SlidingDoor.isId(id)||BathroomDetector.accepts(id)||HatchEngine.isId(id)||SecurityAccess.isDevice(id)||CoupeEngine.vehicleId(id)||AirMarineEngine.vehicleId(id)||LIGHTHOUSE.equals(id)||RETRACTABLE.equals(id)||signal(id)||Collection.UTILERIA.has(s))return null;
+                return s;
+            }
+            public List<CityWorksPlan.Pos> cells(CityWorksPlan.Piece piece,World w){
+                Spec s=allowed(piece.id());if(s==null)return null;
+                var q=piece.at();List<Cell> base=footprint(s,w.getBlockAt(q.x(),q.y(),q.z()),piece.rotation(),0);
+                return base.stream().map(c->new CityWorksPlan.Pos(c.x(),c.y(),c.z())).toList();
+            }
+            public boolean ceiling(CityWorksPlan.Piece piece){Spec s=allowed(piece.id());return s!=null&&"ceiling".equals(s.mode());}
+            public boolean present(CityWorksPlan.Piece piece,World w){
+                var q=piece.at();if(!w.isChunkLoaded(Math.floorDiv(q.x(),16),Math.floorDiv(q.z(),16)))return false;
+                Location l=new Location(w,q.x()+.5,q.y()+.5,q.z()+.5);
+                for(Entity e:w.getNearbyEntities(l,.75,.75,.75))if(e instanceof ItemDisplay d&&piece.id().equals(d.getPersistentDataContainer().get(idKey,PersistentDataType.STRING))&&(q.x()+","+q.y()+","+q.z()).equals(d.getPersistentDataContainer().get(anchorKey,PersistentDataType.STRING))&&Math.floorMod(Math.round((d.getLocation().getYaw()-180f)/90f),4)==piece.rotation())return true;
+                return false;
+            }
+            public boolean occupied(CityWorksPlan.Pos at,World w){return Furniture.this.occupied(w,new Cell(at.x(),at.y(),at.z()));}
+            public boolean place(CityWorksPlan.Piece piece,Player p){Spec s=allowed(piece.id());if(s==null)return false;var q=piece.at();return Furniture.this.place(p,s,p.getWorld().getBlockAt(q.x(),q.y(),q.z()),piece.rotation(),0);}
+        });
+    }

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "catalog_v12_sha256": "b3b0564f09054149335cbe0542bfa5fc705e66342212a7bb8c6623832fa38fb0",
+  "vida_v2_sha256": "c4f6351d444af368baf4070cf0deec451f1d6782c20083dd4ab7649686c1ce2f",
+  "catalog_baseline_sha256": "fca4b8a0322e9b2ccf16f5478b888a01ada872ac1f12ea89ae36d16e119610d4",
+  "catalog_resource_entries_preserved": 75,
+  "original_model_catalog_unchanged": true,
+  "graphics_pack": "CEL ARMORY v10",
+  "native_state_validation": {
+    "plans": 10,
+    "block_edits": 2968,
+    "pieces": 234,
+    "distinct_states": 32,
+    "result": "PASS"
+  },
+  "npc_route_validation": {
+    "routes": 20,
+    "adjusted_after_interiors": 3,
+    "checks": 40,
+    "cap": 10
+  },
+  "world_mutations": 0,
+  "runtime": "pending manual validation"
+}

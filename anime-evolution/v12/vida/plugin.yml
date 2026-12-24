@@ -1,0 +1,13 @@
+name: NekoMCVida
+version: '2.0.0'
+main: nekomc.vida.Vida
+api-version: '26.4'
+description: Rutas peatonales y puestos urbanos limitados
+commands:
+  vidaurbana:
+    description: Control y edicion de la vida urbana
+    usage: /vidaurbana estado
+    permission: nekomc.vida.admin
+permissions:
+  nekomc.vida.admin:
+    default: op
