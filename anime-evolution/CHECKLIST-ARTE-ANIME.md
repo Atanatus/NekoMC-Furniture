@@ -37,3 +37,11 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [ ] Publicar solo arte propio/código seguro, nunca mundos, credenciales ni assets nativos del juego; distinguir QA sintético de prueba real.
 
 - 24 dic v08: QA real del ensamblado correcto: 36 iconos a 64×64, vending 160×112, modelos/IDs intactos; pack activado en archivos del laboratorio detenido, prueba de imagen y mipmaps en juego pendiente.
+
+## Roadmap ampliado / 24 dic 2026
+- [ ] Interfaz japonesa futurista, navegación fija y legible; más 3D y menos píxel dentro de las posibilidades del cliente, sin perder el dibujo anime.
+- [ ] Vehículos terrestres con turbo, aeronaves variadas, navegación marina y colisiones generales de elementos del mundo; verificar escala y control.
+- [ ] Seguridad de edificios y fábricas, panel de entrada y salida, registro y operaciones dentro del videojuego.
+- [ ] Casino de rol: tragaperras, ruleta y póker con fichas virtuales, sin dinero real ni premios canjeables.
+- [ ] GTA y Cyberpunk solo como referentes de sistemas urbanos; no estilos gráficos, nombres o assets. Fortnite temporada Simpsons como referencia técnica de coherencia visual, siempre con dirección anime propia.
+- [x] Reconstrucción pública v08: 12198 entradas reproducidas byte a byte de la instalación verificada, sin distribuir el cliente Minecraft. Incluye historial de kits v03–v07 y fuente v02/v08.

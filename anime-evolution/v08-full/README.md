@@ -1,0 +1,28 @@
+# NekoMC Anime | fuente pública acumulativa · CEL RELIC v08
+
+**Proyecto de arte independiente, no oficial de Mojang ni Microsoft.** Este kit contiene únicamente la base personalizada de NekoMC, código generador, ilustraciones originales y fuentes históricas auditadas. No distribuye el cliente de Minecraft, el servidor Paper, mapas, datos de jugadores ni el ZIP generado a partir de los recursos del cliente. El juego debe estar instalado legalmente. [EULA](https://www.minecraft.net/en-us/eula) · [Directrices de uso](https://www.minecraft.net/en-us/usage-guidelines).
+
+## Construcción completa
+
+1. Instalar Java Edition 26.4 por el lanzador autorizado y Python 3.12.
+2. En la carpeta descomprimida, instalar dependencias de Python (`python -m pip install -r requirements.txt`).
+3. Ejecutar `python Construir-Anime.py --minecraft-jar "RUTA/A/26.4.jar" --profile balanced` (o `quality`). En Windows, sin `--minecraft-jar` se busca el cliente estándar local. Se crea un ZIP de recursos y QA bajo `output/`. Usa una carpeta de salida nueva para cada compilación. No se toca el juego ni los mundos.
+4. Para cliente Java, activar únicamente el ZIP generado como pack de recursos. En NekoMC para servidor, configurar su SHA-1 y alojamiento según el servidor propio; los objetos personalizados requieren el plugin compatible de `foundation/`. El plugin es original del laboratorio y no contiene Paper. No mezclar con una ciudad existente sin copia y migración verificada.
+
+## Versiones
+- v02: fuentes de arte Costa y Anime Total + generador de criaturas (se ejecutan localmente).
+- v03 CINE, v04 INK MASTER, v05 CEL CLEAN, v06 CEL WORLD y v07 CEL CINEMA: kits originales históricos en `history/`; v07 es base acumulativa que incluye las mejoras visuales de v05.
+- v08 CEL RELIC: 36 iconos originales y corrección de atlas mipmap; fuente y checklist en `v08/`. Se construye de forma autónoma a partir de los recursos locales.
+
+La versión de producción más avanzada siempre será la publicada en la rama `anime-art-evolution`. Los ZIP generados a partir de los recursos del cliente no se distribuyen; el generador recrea los materiales en el PC del jugador. La compilación puede tener SHA distinto por marcas de tiempo ZIP o versiones de librerías. No se promete equivalencia visual ni rendimiento en vivo sin probarlo.
+
+## Roadmap
+- Dirección visual: anime japonés contemporáneo, acabado cel y modelos 3D limpios, menos aspecto píxel dentro de límites técnicos. Inspiración por la coherencia visual de mundos estilizados como la temporada Simpsons de Fortnite, sin copiar sus recursos. GTA y Cyberpunk solo como referentes de sistemas urbanos, jamás como dirección gráfica ni nombres.
+- UI futurista japonesa con navegación fija y contenido organizado; no sobrecargar información.
+- Herramientas, objetos y armas ficticias de videojuego: diseño original, presentación y legibilidad; no sistemas reales de armas.
+- Coches y turbo, vehículos voladores/acuáticos, colisiones y tamaños correctos, optimización, NPC, fauna y naturaleza.
+- Sistemas de seguridad de fábricas y edificios del juego; simulaciones de casino de rol con fichas virtuales, sin dinero real ni premios canjeables.
+- Revisiones recurrentes: comparar, registrar decisiones y descartes, probar y publicar cada mejora gráfica o sistémica útil. No introducir cambios de mundo, no eliminar bloques oficiales ni exigir instalación adicional a jugadores del servidor. Consultar `v08/CHECKLIST-ARTE-ANIME.md`.
+
+## Verificación de reconstrucción
+En Windows con Java 26.4 y Python 3.12, la construcción completa reprodujo los 12.198 archivos internos del pack v08 instalado, idénticos byte a byte; únicamente cambia el contenedor ZIP (marcas de tiempo). La prueba de juego de v08 sigue pendiente.
