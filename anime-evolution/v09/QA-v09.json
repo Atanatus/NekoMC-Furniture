@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "pack_sha1": "c817df7f8c3af8147d4980f343f9be50091dbc2f",
+  "pack_sha256": "5adfeeac7b2712c0f69c0b335c640d5cc8795f31c51983788136232991267960",
+  "source_pack_sha256": "72ebcc5b84948b469690fe7f961beb05590cb6264b455c1251da8fa917b8055d",
+  "menu_routes": 45,
+  "menu_icons": 90,
+  "changed_entries": 91,
+  "total_entries": 12198,
+  "native_model_changes": 0,
+  "native_blockstate_changes": 0,
+  "world_changes": 0,
+  "runtime_validation": "pending Minecraft; existing 54-slot layout and plugin unchanged"
+}
