@@ -1,0 +1,48 @@
+# -*- coding: utf-8 -*-
+"""Build the complete NekoMC anime v10 resource pack from original source art and a local, legally installed Java 26.4 client. Never changes the game or world."""
+from pathlib import Path
+import argparse, hashlib, json, os, shutil, subprocess, sys, tempfile, zipfile
+ROOT=Path(__file__).resolve().parent
+FOUNDATION=ROOT/'foundation'
+FOUNDATION_SHA='0502496e7ceb695e1457bb6542d7d494d709aa264dc7ce5abac472abc58e79e4'
+PLUGIN_SHA='d88c2201fb7d68b43786b193dd110dadedfed67c239c82a6b4e82d2079f629b4'
+def digest(path):
+ h=hashlib.sha256()
+ with path.open('rb') as f:
+  for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
+ return h.hexdigest()
+def main():
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--minecraft-jar',type=Path,default=Path.home()/'AppData/Roaming/.minecraft/versions/26.4/26.4.jar');p.add_argument('--profile',choices=('balanced','quality'),default='balanced');p.add_argument('--output-dir',type=Path,default=ROOT/'output');args=p.parse_args()
+ native=args.minecraft_jar.resolve(strict=True); outdir=args.output_dir.resolve();outdir.mkdir(parents=True,exist_ok=True)
+ out=outdir/f'NekoMC-Anime-Armory-v10-{args.profile}.zip';qa=outdir/f'anime-armory-v10-{args.profile}-qa.json'
+ if out.exists() or qa.exists():raise FileExistsError('Choose an empty output directory; no existing pack is overwritten.')
+ assert digest(FOUNDATION/'NekoMC-CleanFoundation-LAB.zip')==FOUNDATION_SHA
+ assert digest(FOUNDATION/'NekoMCCatalog-CleanFoundation-LAB.jar')==PLUGIN_SHA
+ with zipfile.ZipFile(native) as j:
+  native_blocks=[n for n in j.namelist() if n.startswith('assets/minecraft/textures/block/') and n.endswith('.png')];assert len(native_blocks)==1322, 'Expected Java 26.4 official client assets'
+  assert all(n in j.namelist() for n in ('assets/minecraft/textures/item/copper_sword.png','assets/minecraft/textures/item/netherite_sword.png'))
+ env=os.environ.copy();env['NEKOMC_FOUNDATION']=str(FOUNDATION);env['NEKOMC_NATIVE']=str(native);env['PYTHONDONTWRITEBYTECODE']='1'
+ with tempfile.TemporaryDirectory(prefix='nekomc-anime-build-',dir=outdir) as t:
+  tmp=Path(t);shutil.copytree(ROOT/'v02',tmp/'v02');basework=tmp/'v02'
+  for script in ('build_anime_v02.py','build_anime_total_v02.py','build_creatures.py'):
+   print('Building',script,flush=True);subprocess.run([sys.executable,'-B',str(basework/script)],cwd=basework,env=env,check=True)
+  b=basework/'NekoMC-Anime-Total-v02.zip';m=basework/'NekoMC-Anime-Creatures-Overlay.zip';q0=json.loads((basework/'anime-total-qa.json').read_text(encoding='utf-8'));qm=json.loads((basework/'creatures-qa.json').read_text(encoding='utf-8'))
+  assert q0['status']=='PASS' and q0['native_block_png']==1322 and q0['pack_sha256']==digest(b)
+  assert qm['status']=='PASS' and qm['mob_textures']==426 and qm['alpha_exact'] and qm['zip_sha256']==digest(m)
+  sys.path.insert(0,str(ROOT/'v07'));import build_ink
+  build_ink.MOB_SHA=digest(m)
+  v07=tmp/f'v07-{args.profile}.zip';q7=build_ink.build(b,native,m,v07,args.profile,expected_base=digest(b),expected_count=1322,strict=True)
+  assert q7['status']=='PASS' and q7['creature_textures']==444 and q7['pack_sha256']==digest(v07)
+  sys.path.insert(0,str(ROOT/'v08'));import build_v08
+  v08=tmp/'v08.zip';q8=build_v08.patch(v07,v08,expected_sha=digest(v07),strict=True);q0.update(q7);q0.update(q8)
+  assert q8['tool_icons']==36 and q8['pack_sha256']==digest(v08)
+  sys.path.insert(0,str(ROOT/'v09'));import build_v09
+  v09=tmp/'v09.zip';q9=build_v09.patch(v08,v09,expected_sha=digest(v08));q0.update(q9)
+  assert q9['menu_icons']==90 and q9['pack_sha256']==digest(v09)
+  sys.path.insert(0,str(ROOT/'v10'));import build_v10
+  q10=build_v10.apply(v09,native,out,expected_sha=digest(v09));q0.update(q10)
+  assert q10['armor_icons']==24 and q10['equipment_layers']==28 and q10['pack_sha256']==digest(out)
+  q0['builder']='public source bundle';q0['profile']=args.profile;q0['runtime_validation']='pending Minecraft; build checked'
+  qa.write_text(json.dumps(q0,indent=2),encoding='utf-8')
+ print('PASS:',out,'SHA256',digest(out),flush=True)
+if __name__=='__main__':main()

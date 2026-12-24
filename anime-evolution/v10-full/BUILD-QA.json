@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "native_block_png": 1322,
+  "creature_textures": 444,
+  "tool_icons": 36,
+  "menu_icons": 90,
+  "armor_icons": 24,
+  "equipment_layers": 28,
+  "changed_entries_from_v09": 53,
+  "original_pack_sha256": "0764e086adfa841021a59e5316d68985fa74643a04c32df3a3c830406b58ad9e",
+  "rebuilt_pack_sha256": "f7162986b736404eaea47457d605eac3f81a36e6ab1c650744ce32e330fdbd5f",
+  "entries_compared": 12226,
+  "missing_entries": 0,
+  "extra_entries": 0,
+  "differing_content_entries": 0,
+  "world_changes": 0,
+  "actual_v10_gameplay": "PENDING"
+}

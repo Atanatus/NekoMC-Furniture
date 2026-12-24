@@ -1,4 +1,4 @@
-# NekoMC Anime | fuente pública acumulativa · CEL INTERFACE v09
+# NekoMC Anime | fuente pública acumulativa · CEL ARMORY v10
 
 **Proyecto de arte independiente, no oficial de Mojang ni Microsoft.** Este kit contiene únicamente la base personalizada de NekoMC, código generador, ilustraciones originales y fuentes históricas auditadas. No distribuye el cliente de Minecraft, el servidor Paper, mapas, datos de jugadores ni el ZIP generado a partir de los recursos del cliente. El juego debe estar instalado legalmente. [EULA](https://www.minecraft.net/en-us/eula) · [Directrices de uso](https://www.minecraft.net/en-us/usage-guidelines).
 
@@ -22,7 +22,7 @@ La versión de producción más avanzada siempre será la publicada en la rama `
 - Herramientas, objetos y armas ficticias de videojuego: diseño original, presentación y legibilidad; no sistemas reales de armas.
 - Coches y turbo, vehículos voladores/acuáticos, colisiones y tamaños correctos, optimización, NPC, fauna y naturaleza.
 - Sistemas de seguridad de fábricas y edificios del juego; simulaciones de casino de rol con fichas virtuales, sin dinero real ni premios canjeables.
-- Revisiones recurrentes: comparar, registrar decisiones y descartes, probar y publicar cada mejora gráfica o sistémica útil. No introducir cambios de mundo, no eliminar bloques oficiales ni exigir instalación adicional a jugadores del servidor. Consultar `v09/CHECKLIST-ARTE-ANIME.md`.
+- Revisiones recurrentes: comparar, registrar decisiones y descartes, probar y publicar cada mejora gráfica o sistémica útil. No introducir cambios de mundo, no eliminar bloques oficiales ni exigir instalación adicional a jugadores del servidor. Consultar `v10/CHECKLIST-ARTE-ANIME.md`.
 
 ## Verificación de reconstrucción
 En Windows con Java 26.4 y Python 3.12, la construcción completa reprodujo los 12.198 archivos internos del pack v08 instalado, idénticos byte a byte; únicamente cambia el contenedor ZIP (marcas de tiempo). La prueba de juego de v08 sigue pendiente.
@@ -30,3 +30,7 @@ En Windows con Java 26.4 y Python 3.12, la construcción completa reprodujo los 
 - v09 CEL INTERFACE: 90 iconos originales 64×64 para 45 rutas, sin alterar los modelos ni el plugin. Vista esquemática: v09/Vista-Menu-v09.png. Validación en juego pendiente.
 
 Reconstrucción v09 verificada: 12.198 entradas idénticas a la versión incremental; 90 iconos y 45 rutas. Ver BUILD-QA.json.
+
+- v10 CEL ARMORY: 24 iconos originales y 28 capas de equipamiento, alfa UV exacta, trims y tintes intactos.
+
+Reconstrucción v10 verificada: 12.226 entradas idénticas a la versión incremental; 24 iconos y 28 capas. Ver BUILD-QA.json.

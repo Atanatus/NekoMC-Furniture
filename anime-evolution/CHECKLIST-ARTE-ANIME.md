@@ -54,3 +54,13 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - Observación del cliente: el log de 17:20 registra cuatro errores de atlas combinado en modelos de atrezzo del pack local antiguo NekoMC-Furniture-con-Losas.zip, NO en el v08 de laboratorio. No aplicar parche sin reproducir en la base activa.
 
 - VALIDADO: reconstrucción completa v09, 12.198 entradas idénticas byte a byte; únicamente timestamps del ZIP difieren. Navegación Java: 43 rutas funcionales, 15 familias, límites y paginación.
+
+## 24 dic — CEL ARMORY v10
+- VALIDADO EN PACK / v10: 24 iconos de armadura a 64x64 para seis familias (hierro, oro, cobre, diamante, netherita y cota de malla), con ilustración original y anillos diferenciados en la malla. 28 capas de equipamiento humanoide/adulto, bebé, piernas, caballo y nautilus con paleta cel coherente, dimensiones UV y alfa exactas. Conserva silueta lógica de iconos para soporte de trims; modelos, adornos, tintes, mecánicas, mundo y shaders intactos. Inventario y UV antes/después en vista esquemática; prueba real pendiente.
+- Fuentes: [Tales of Arise, dirección de color y sombreado cel](https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise); [Minecraft Java 1.21.2, capas de equipo](https://www.minecraft.net/it-it/article/minecraft-java-edition-1-21-2), [Minecraft 1.21.11, atlas y tintes](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-11). Verificado con definiciones y PNG del cliente 26.4 instalado; no se distribuyen esos recursos nativos.
+- DESCARTADO: aplicar las ilustraciones de placa sin máscara ni respetar trims; prueba muestra 20–26% del área de los adornos quedaría parcialmente fuera de silueta. Se conserva alfa lógico. Reconsiderar solo con rediseño completo de modelos/adornos y QA real.
+- DESCARTADO: reutilizar icono de placa para cota de malla; se implementó motivo original de anillos.
+- PENDIENTE: cuero teñible y overlays, casco de tortuga y otros accesorios, trims y apariencia equipada real; no aplicar transformaciones a tintes sin validar.
+- Revisión 19:26: registros de laboratorio y cliente no muestran sesiones nuevas de v08/v09; no afirmar prueba real ni FPS/TPS.
+
+- VALIDADO: reconstrucción completa v10, 12.226 entradas idénticas byte a byte; únicamente timestamps del ZIP difieren.

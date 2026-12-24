@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "pack_sha1": "ef7d3883f1029f9b402fc7d8d76200a10ece0a32",
+  "pack_sha256": "0764e086adfa841021a59e5316d68985fa74643a04c32df3a3c830406b58ad9e",
+  "source_pack_sha256": "5adfeeac7b2712c0f69c0b335c640d5cc8795f31c51983788136232991267960",
+  "armor_icons": 24,
+  "equipment_layers": 28,
+  "changed_entries": 53,
+  "total_entries": 12226,
+  "trim_models_unchanged": true,
+  "exact_equipment_alpha": true,
+  "item_logical_alpha_unchanged": true,
+  "native_model_changes": 0,
+  "native_blockstate_changes": 0,
+  "world_changes": 0,
+  "runtime_validation": "pending Minecraft; leather dyes, turtle and all trims unchanged"
+}
