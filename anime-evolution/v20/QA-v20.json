@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "baseline": {
+    "size": 5430570,
+    "sha256": "0502496e7ceb695e1457bb6542d7d494d709aa264dc7ce5abac472abc58e79e4",
+    "sha1": "c395396f1220daf5e4beb8b288d1a3fe6db7e18e",
+    "entries": 9048,
+    "raw_bytes": 32941901,
+    "format": 104
+  },
+  "candidate": {
+    "size": 36092906,
+    "sha256": "d64376621d68cc8ec3fb4bffede15f2ef5de94800adba91e337d889fbe55d7da",
+    "sha1": "eda4f6c1759c507db6c0f595e8317671a2598bef",
+    "entries": 12237,
+    "raw_bytes": 63063686,
+    "format": 104
+  },
+  "cli_results": [
+    "PASS",
+    "READY",
+    "FAIL",
+    "INSTALLED",
+    "PASS",
+    "RESTORED",
+    "INSTALLED",
+    "PASS"
+  ],
+  "world_changes": 0,
+  "paper_started": false,
+  "probe_local_only": true,
+  "synthetic_tests": 43,
+  "platform": "Linux",
+  "windows": "pending",
+  "runtime_minecraft": "pending",
+  "graphics_pack": "CEL BREEZE v19 unchanged",
+  "cli_expected_failures": 1,
+  "source_sha256": {
+    "PackDelivery.py": "5f6ffe9e1a9cd2097c6f2a764b613399029b2cb79a13d8e15df1ad7e4d83bc66",
+    "test_pack_delivery.py": "68bf2f895f939f821200081be5cca9781e96ac92a9a3be75b7de6d97ffb89e87",
+    "probe_delivery.py": "3a6ab14ba130dcb18c18393d109a31f3910bdccfaa736b1c4d868d1ffa5e0222"
+  }
+}
