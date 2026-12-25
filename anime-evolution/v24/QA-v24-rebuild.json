@@ -1,0 +1,415 @@
+{
+  "status": "PASS",
+  "original_textures": 28,
+  "water_animated_frames": 64,
+  "water_frame_count_preserved": true,
+  "water_tint_neutral": true,
+  "overlay_alpha_exact": true,
+  "moon_phases": 8,
+  "corrected_phase_orientation_count": 6,
+  "particle_textures": 14,
+  "weather_textures": 2,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "entries_changed": 29,
+  "total_entries": 12238,
+  "road_binding_preserved": true,
+  "world_changes": 0,
+  "pack_sha256": "202caa615b030b0dfb2ee407c9df0d95def93ded6cbaa3b592d8ba997281cca9",
+  "pack_sha1": "964cf90b28d5cb50c81cee1b0cc2302b9f03e7ce",
+  "runtime_validation": "pending client",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/environment/celestial/sun.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/block/water_still.png",
+      "old_size": [
+        64,
+        2048
+      ],
+      "new_size": [
+        64,
+        2048
+      ],
+      "alpha_min": 72,
+      "alpha_max": 170,
+      "alpha_mean": 79.02
+    },
+    {
+      "name": "assets/minecraft/textures/block/water_flow.png",
+      "old_size": [
+        64,
+        2048
+      ],
+      "new_size": [
+        64,
+        2048
+      ],
+      "alpha_min": 72,
+      "alpha_max": 170,
+      "alpha_mean": 79.04
+    },
+    {
+      "name": "assets/minecraft/textures/block/water_overlay.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_min": 180,
+      "alpha_max": 180,
+      "alpha_mean": 180.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/rain.png",
+      "old_size": [
+        64,
+        256
+      ],
+      "new_size": [
+        64,
+        256
+      ],
+      "alpha_min": 0,
+      "alpha_max": 123,
+      "alpha_mean": 1.95
+    },
+    {
+      "name": "assets/minecraft/textures/environment/snow.png",
+      "old_size": [
+        64,
+        256
+      ],
+      "new_size": [
+        64,
+        256
+      ],
+      "alpha_min": 0,
+      "alpha_max": 164,
+      "alpha_mean": 0.72
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/new_moon.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/waxing_crescent.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/first_quarter.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/waxing_gibbous.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/full_moon.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/waning_gibbous.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/third_quarter.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/environment/celestial/moon/waning_crescent.png",
+      "old_size": [
+        128,
+        128
+      ],
+      "new_size": [
+        128,
+        128
+      ],
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "alpha_mean": 255.0
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 22.24
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble_white.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 21.55
+    },
+    {
+      "name": "assets/minecraft/textures/particle/splash_0.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 10.73
+    },
+    {
+      "name": "assets/minecraft/textures/particle/splash_1.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 6.91
+    },
+    {
+      "name": "assets/minecraft/textures/particle/splash_2.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 3.06
+    },
+    {
+      "name": "assets/minecraft/textures/particle/splash_3.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 2.51
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble_pop_0.png",
+      "old_size": [
+        32,
+        32
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 7.11
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble_pop_1.png",
+      "old_size": [
+        32,
+        32
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 244,
+      "alpha_mean": 5.93
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble_pop_2.png",
+      "old_size": [
+        32,
+        32
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 191,
+      "alpha_mean": 3.0
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble_pop_3.png",
+      "old_size": [
+        32,
+        32
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 152,
+      "alpha_mean": 2.85
+    },
+    {
+      "name": "assets/minecraft/textures/particle/bubble_pop_4.png",
+      "old_size": [
+        32,
+        32
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 112,
+      "alpha_mean": 1.67
+    },
+    {
+      "name": "assets/minecraft/textures/particle/drip_hang.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 16.36
+    },
+    {
+      "name": "assets/minecraft/textures/particle/drip_fall.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "alpha_mean": 18.22
+    },
+    {
+      "name": "assets/minecraft/textures/particle/drip_land.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        32,
+        32
+      ],
+      "alpha_min": 0,
+      "alpha_max": 239,
+      "alpha_mean": 7.41
+    }
+  ]
+}

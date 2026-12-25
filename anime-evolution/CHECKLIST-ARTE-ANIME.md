@@ -175,3 +175,10 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [x] v23 independent application to two verified v22 bases, zero differing entries. Full fresh cumulative build not rerun this cycle.
 - [x] PackDelivery raw ZIP-name checks; 42 Windows tests passed, two privileged symlink tests skipped; eight actual-pack CLI fixture results.
 - [ ] Verify actual client art, runtime and performance. Continue coherent anime treatment of remaining environment and characters.
+
+## v24 - CEL ATMOS
+- [x] 28 original atmospheric textures: 64 animated water frames, Sun and Moon, 14 particle sprites, rain and snow.
+- [x] Corrected six moon-phase orientations relative to native semantics. Water tint neutral, overlay alpha exact. Spatial/temporal periodicity, frame cadence and definitions preserved.
+- [x] 12,238 entries preserved; 29 changed; independent incremental builds identical on every entry. PackDelivery v23 local CLI fixture passed.
+- [x] CEL CITY v23 loaded in actual client and visual direction approved by user; preserve it.
+- [ ] Verify v24 water/sky/weather in client. No claim of dynamic reflections or global shader.

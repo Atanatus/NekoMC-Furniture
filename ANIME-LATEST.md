@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL ATMOS v24**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v24
+- [Guide](anime-evolution/v24/README.md) | [Original art](anime-evolution/v24/Vista-Atmos-v24.png) | [QA](anime-evolution/v24/BUILD-QA.json): 28 original water, sky, particle and weather textures; phase orientation, tint and timing verified.
+
 - **CEL CITY v23**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v23
 - [Guide](anime-evolution/v23/README.md) | [Original art](anime-evolution/v23/Vista-City-v23.png) | [QA](anime-evolution/v23/BUILD-QA.json): 36 original city materials, trees and hedge textures; PackDelivery raw ZIP-name checks and local CLI fixture verified.
 
