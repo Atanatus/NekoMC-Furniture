@@ -1,0 +1,3 @@
+# NekoMC Vida 2.0: id,world,role,WALK|POST,yaw,x:y:z|...
+# El servidor no genera NPCs sin rutas explicitas y verificadas.
+# Define tus propias rutas por /vidaurbana ruta, punto y guardar.

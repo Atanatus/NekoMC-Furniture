@@ -1,0 +1,5 @@
+# Vida Urbana 2.2 - v15
+El punto de aparicion se selecciona entre todas las celdas de una ruta explicitamente autorizada, en lugar de exigir su punto medio. Prioriza distancia de 12 bloques con minimo de 3 y maximo de 44, y separacion de 7 bloques de otros NPC en el mismo mundo. Los puestos siguen fijos. Primero geometria pura, luego validacion de la ruta completa en chunks ya cargados, limite global 10 y por rol, hasta 8 rutas verificadas y maximo una aparicion cada dos segundos. No hay cargas de chunks forzadas. Persiste la reaccion de v2.1, sin cambios de mapa ni de interfaz.
+Construir: powershell -File Construir-Vida.ps1 -PaperRoot RUTA_PAPER -PythonExe python
+El archivo routes.csv de ejemplo no incluye ninguna ruta particular. Conserva el archivo del servidor. Sustituye el JAR solo con Paper detenido, guarda copia previa y arranca manualmente. El pack grafico v14 se mantiene con descarga automatica.
+QA: ProbeRoutes 38, ProbeReactions 40, ProbeSpawn 2731 comprobaciones; compilacion local Paper 26.4 Java 25. Pendiente prueba en un cliente real y medir TPS.

@@ -110,3 +110,9 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - PENDIENTE: contraste de tintes en juego, capa equipada y alas; UI titulo/pie, colisiones y fauna. No cambiar shaders por defectos graficos no reproducidos. Pack servidor v10 activo; v14 preparado aparte.
 
 - VALIDADO: reconstruccion completa 12237 entradas identicas byte a byte; solo difieren marcas de tiempo ZIP.
+
+## 25 dic - Vida Urbana 2.2 v15
+- VALIDADO OFFLINE: el punto medio exclusivo descartaba rutas cuyos extremos estaban cerca. Selector geometrico en todas las celdas de rutas autorizadas, 12 bloques preferidos, 3-44 limites, 7 de separacion, puestos fijos y mundos distintos aislados. Carga de chunks no forzada, limite global y por rol conservados. 2731 comprobaciones de seleccion y regresiones 38+40, compilacion Paper 26.4 Java 25.
+- Fuentes: https://docs.papermc.io/paper/dev/entity-pathfinder/ ; https://jd.papermc.io/paper/26.4/com/destroystokyo/paper/entity/Pathfinder.html ; API local. No alterar shaders ni equipo v14.
+- DESCARTADO: aumentar cap de NPC o crear rutas aleatorias para solucionar despoblacion; reconsiderar solo con perfil TPS y rutas certificadas.
+- PENDIENTE: confirmar apariciones y distancias en juego, reacciones, carga v14 y TPS. En siguiente revision priorizar un salto grafico de ambiente/materiales o colisiones con evidencia.

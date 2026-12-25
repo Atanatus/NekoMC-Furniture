@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "plugin_version": "2.2.0",
+  "paper": "26.4",
+  "java": "25",
+  "route_checks": 38,
+  "reaction_checks": 40,
+  "spawn_checks": 2731,
+  "global_cap": 10,
+  "preferred_spawn_distance": 12,
+  "min_spawn_distance": 3,
+  "max_spawn_distance": 44,
+  "npc_separation": 7,
+  "compiled_entries": 19,
+  "jar_sha256": "49c27c1269f62ac71432cf1bd808b7467517d99b4a964c3ec57748036b653397",
+  "rebuild_identical": true,
+  "pack_changes": 0,
+  "world_changes": 0,
+  "runtime": "pending client"
+}
