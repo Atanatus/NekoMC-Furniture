@@ -1,0 +1,10 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "version": "v29",
+  "synthetic_test_methods": 19,
+  "synthetic_failures": 0,
+  "existing_worlds_read": false,
+  "server_or_prior_project_modified": false,
+  "runtime_review_required": true,
+  "schematic_input_only": true
+}

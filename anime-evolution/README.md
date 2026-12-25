@@ -48,3 +48,6 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL ARCHITECTURE v28
 24 original wood, brick, tile and stone surfaces; [guide](v28/README.md), [art](v28/Vista-Cel-Architecture-v28.png), [QA](v28/BUILD-QA.json), [Verificar Obra](v28/verificar-obra/README.md). Full v27 fresh build confirmed. See latest release for full reproducible source.
+
+## CEL HARVEST v29
+22 original agricultural item and crop-stage textures; [guide](v29/README.md), [art](v29/Vista-Cel-Harvest-v29.png), [QA](v29/BUILD-QA.json), [Verificar Circulacion](v29/circulacion/README.md). Full v28 fresh build confirmed. See latest release for reproducible source.

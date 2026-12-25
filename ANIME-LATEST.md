@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL HARVEST v29**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v29
+- [Guide](anime-evolution/v29/README.md) | [Original art](anime-evolution/v29/Vista-Cel-Harvest-v29.png) | [QA](anime-evolution/v29/BUILD-QA.json) | [Verificar Circulacion](anime-evolution/v29/circulacion/README.md): 22 original seed, farm item and crop-stage textures, 12,492 entries verified across independent incremental builds, 19 synthetic path connectivity tests. Full fresh v28 Linux build validated; v29 runtime pending.
+
 - **CEL ARCHITECTURE v28**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v28
 - [Guide](anime-evolution/v28/README.md) | [Original art](anime-evolution/v28/Vista-Cel-Architecture-v28.png) | [QA](anime-evolution/v28/BUILD-QA.json) | [Verificar Obra](anime-evolution/v28/verificar-obra/README.md): 24 original coordinated architectural textures, 12,492 entries verified across incremental builds and offline plan guard with 17 tests. Full fresh v27 Linux build validated; v28 runtime pending.
 

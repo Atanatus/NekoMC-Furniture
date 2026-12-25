@@ -1,0 +1,488 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 29,
+  "harvest_textures": 22,
+  "item_icons": 11,
+  "crop_stages": 11,
+  "preserved_native_crop_age_map": true,
+  "preserved_native_crop_height": 11,
+  "binary_alpha": 22,
+  "crop_art_new_alpha_mask": true,
+  "native_uv_preserved": true,
+  "native_tint_preserved": true,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "atlas_changed": 0,
+  "total_entries": 12492,
+  "changed_entries": 23,
+  "other_entries_unchanged": 12469,
+  "world_changes": 0,
+  "source_sha256": "62e0c2bd451cdacee02b67bf405dd940209c7eb6c3046b16a72aab1935cfe319",
+  "pack_sha256": "e5eea818026bfa67e45668342c1f09c3e8f97b460f66b19a39e889538579d51d",
+  "pack_sha1": "30a7aef76efecfc4f71624e63e684260b03c9c2c",
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/item/wheat_seeds.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 724,
+      "bbox": [
+        11,
+        11,
+        53,
+        51
+      ],
+      "sha256": "fb0a4331eea36e25051948bf3bab43f318f1c5432a52b9d9ee49d893e8978c93",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/beetroot_seeds.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 959,
+      "bbox": [
+        8,
+        10,
+        52,
+        53
+      ],
+      "sha256": "d83d2d106d91647e6cfcdcfc9265eb6a19edc951197bf86a96c18bd665e3c0ba",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/melon_seeds.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 760,
+      "bbox": [
+        10,
+        10,
+        53,
+        54
+      ],
+      "sha256": "6fef1afdc5686e1b96dbb50a91e7615c774793616950e47c99c63124cf521b9b",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/pumpkin_seeds.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 963,
+      "bbox": [
+        10,
+        12,
+        54,
+        54
+      ],
+      "sha256": "daa3221fc5fe7c7240c04658f721fd5e89afb9843d1e60700d3f3cc55009679c",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/torchflower_seeds.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 849,
+      "bbox": [
+        10,
+        11,
+        54,
+        53
+      ],
+      "sha256": "7df633ae86049bac5c6082a5490661f87210d2b94fdbe34cb469cfa41d91303c",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/pitcher_pod.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1161,
+      "bbox": [
+        14,
+        12,
+        51,
+        54
+      ],
+      "sha256": "9b9da53d877424ba9edf4b312221e8e3be98e450350df8b639c845e41a1050e0",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/wheat.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1631,
+      "bbox": [
+        3,
+        3,
+        60,
+        58
+      ],
+      "sha256": "c52e9c5337f082959b3f2dc1a0bb8fa2b6115ce6850c0defbdf594625c5a0d78",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/cocoa_beans.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1422,
+      "bbox": [
+        6,
+        9,
+        55,
+        58
+      ],
+      "sha256": "c3458b72e1831b7425a667f3b7df0915777bc73f3c16a8799f029aa49d52a3a0",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/sugar_cane.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1376,
+      "bbox": [
+        5,
+        4,
+        54,
+        59
+      ],
+      "sha256": "d600f53fbf9a3fe3f870ebbbc1b737c5320f1dac23b43c1858a60a6631b6b294",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/nether_wart.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1464,
+      "bbox": [
+        5,
+        7,
+        55,
+        57
+      ],
+      "sha256": "5ae67318a0d060575448411cccbd34d2dc780fd232575bf4115ac02bf743a133",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/item/poisonous_potato.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1856,
+      "bbox": [
+        6,
+        8,
+        59,
+        57
+      ],
+      "sha256": "e9acab43183a7329c2945bc5b8f274eaf5f2a75277aa1112a705a24d0e2266b9",
+      "model": "item/generated",
+      "item_margins": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage0.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 211,
+      "bbox": [
+        8,
+        52,
+        53,
+        64
+      ],
+      "sha256": "fb67c2d7ed3c17581dccf289c1cd1d0180c6c4cf0eef4ec9b6c58fdd2de89df1",
+      "model": "block/crop",
+      "age_texture": 0,
+      "height_px": 12,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage1.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 379,
+      "bbox": [
+        7,
+        44,
+        54,
+        64
+      ],
+      "sha256": "fbba2c782f0b9f8b65aecdb1503b5d65c848b0fb432c18ad370b62f9e351f9eb",
+      "model": "block/crop",
+      "age_texture": 1,
+      "height_px": 20,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage2.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 533,
+      "bbox": [
+        6,
+        36,
+        55,
+        64
+      ],
+      "sha256": "e806d0b3ae73e3d2402a62e528e27e3f11355716a53cbe1df4d6512107745d10",
+      "model": "block/crop",
+      "age_texture": 2,
+      "height_px": 28,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage3.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1301,
+      "bbox": [
+        1,
+        28,
+        63,
+        64
+      ],
+      "sha256": "91dd02935347791be9597f2f5054023886db9b122bf6180d85f25229c8728375",
+      "model": "block/crop",
+      "age_texture": 3,
+      "height_px": 36,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage4.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1751,
+      "bbox": [
+        1,
+        16,
+        63,
+        64
+      ],
+      "sha256": "c7aa51a388c637460cf0120b5d531a1b85752026575d3172115306f719bda525",
+      "model": "block/crop",
+      "age_texture": 4,
+      "height_px": 48,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage5.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2121,
+      "bbox": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "sha256": "79c26a3424a2af2eb925a933495310a9fc27e84449c2f28c9bf31a5974b8e628",
+      "model": "block/crop",
+      "age_texture": 5,
+      "height_px": 60,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage6.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2243,
+      "bbox": [
+        1,
+        4,
+        64,
+        64
+      ],
+      "sha256": "c3e50be61730b02b2ba08318065e668d47b952fa250d9d46fad16b51ac8a21c3",
+      "model": "block/crop",
+      "age_texture": 6,
+      "height_px": 60,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/wheat_stage7.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2564,
+      "bbox": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "sha256": "70571efc06e64924be702e2851365ab85ff5e7c52c8184c48ce6069427738643",
+      "model": "block/crop",
+      "age_texture": 7,
+      "height_px": 64,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/nether_wart_stage0.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 367,
+      "bbox": [
+        6,
+        40,
+        56,
+        64
+      ],
+      "sha256": "999ce16e60c4af9fbec9f10a94c806edcb94392f59a03692277ae5be1ee371a7",
+      "model": "block/crop",
+      "age_texture": 0,
+      "height_px": 24,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/nether_wart_stage1.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1815,
+      "bbox": [
+        0,
+        20,
+        64,
+        64
+      ],
+      "sha256": "35d1bb5a37cb517f0bcbe475b3f120ba4c4e299b5230de830439b2baf784f6f3",
+      "model": "block/crop",
+      "age_texture": 1,
+      "height_px": 44,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    },
+    {
+      "name": "assets/minecraft/textures/block/nether_wart_stage2.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2584,
+      "bbox": [
+        0,
+        8,
+        64,
+        64
+      ],
+      "sha256": "39d98fb73f57716e6046632c3f48c0138fa293bb2e69e798d73b82f90ea1d824",
+      "model": "block/crop",
+      "age_texture": 2,
+      "height_px": 56,
+      "native_height_preserved": true,
+      "rooted_at_bottom": true,
+      "native_uv_full": true,
+      "tint": false
+    }
+  ]
+}
