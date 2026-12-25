@@ -194,3 +194,12 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [x] All 54 source PNGs preserved and copied byte-for-byte; only 26 model texture mappings changed, plus pack description. 3,614 direct references checked.
 - [x] 12,492 entries compared across independent v26 results; no content differences. No plugin, native art, or world changes.
 - [ ] Full v02-v26 rebuild, actual Minecraft client rendering, visuals, gameplay and remote pack delivery pending.
+
+
+## v27 - CEL MINERAL + selective parcel removal (25 Dec)
+- [x] 24 original 64 px resource/mineral icons, binary alpha, native generated model definitions preserved. Checked light/dark and 16 px. 25 modified entries including metadata, 12,467 untouched, 12,492 compared across two verified v26 bases with zero differences.
+- [x] v26 actual client reload: cache SHA1 verified, no new complex missing-texture warnings after reload. v27 runtime pending.
+- [x] Generic parcel removal 0.1.1: same catalogue SHA, one supervised preview/apply of 137/137 roots, structures and inventories preserved; no proxies in tested parcel. 48 new synthetic assertions and seven exact recompiled class bytes. Private plan excluded.
+- [x] Sources: https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals ; https://docs.papermc.io/paper/dev/pdc/ ; https://docs.papermc.io/adventure/resource-pack/ . Native item definitions verified locally, originals never redistributed.
+- [ ] Verify v27 inventory, third-person, dropped items and runtime; full cumulative rebuild in separate environment underway. Do not copy native art, alter shader/model semantics, or activate dynamic pieces without guarded placement.
+- [ ] Preserve the new architectural workflow; do not make further world changes without the operator.

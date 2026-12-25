@@ -1,0 +1,82 @@
+# -*- coding: utf-8 -*-
+"""Build the complete NekoMC anime v27 resource pack from original source art and a local, legally installed Java 26.4 client. Never changes the game or world."""
+from pathlib import Path
+import argparse, hashlib, json, os, shutil, subprocess, sys, tempfile, zipfile
+ROOT=Path(__file__).resolve().parent
+FOUNDATION=ROOT/'foundation'
+FOUNDATION_SHA='0502496e7ceb695e1457bb6542d7d494d709aa264dc7ce5abac472abc58e79e4'
+PLUGIN_SHA='d88c2201fb7d68b43786b193dd110dadedfed67c239c82a6b4e82d2079f629b4'
+def digest(path):
+ h=hashlib.sha256()
+ with path.open('rb') as f:
+  for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
+ return h.hexdigest()
+def main():
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--minecraft-jar',type=Path,default=Path.home()/'AppData/Roaming/.minecraft/versions/26.4/26.4.jar');p.add_argument('--profile',choices=('balanced','quality'),default='balanced');p.add_argument('--output-dir',type=Path,default=ROOT/'output');args=p.parse_args()
+ native=args.minecraft_jar.resolve(strict=True); outdir=args.output_dir.resolve();outdir.mkdir(parents=True,exist_ok=True)
+ out=outdir/f'NekoMC-Cel-Mineral-v27-{args.profile}.zip';qa=outdir/f'anime-mineral-v27-{args.profile}-qa.json'
+ if out.exists() or qa.exists():raise FileExistsError('Choose an empty output directory; no existing pack is overwritten.')
+ assert digest(FOUNDATION/'NekoMC-CleanFoundation-LAB.zip')==FOUNDATION_SHA
+ assert digest(FOUNDATION/'NekoMCCatalog-CleanFoundation-LAB.jar')==PLUGIN_SHA
+ with zipfile.ZipFile(native) as j:
+  native_blocks=[n for n in j.namelist() if n.startswith('assets/minecraft/textures/block/') and n.endswith('.png')];assert len(native_blocks)==1322, 'Expected Java 26.4 official client assets'
+  assert all(n in j.namelist() for n in ('assets/minecraft/textures/item/copper_sword.png','assets/minecraft/textures/item/netherite_sword.png'))
+ env=os.environ.copy();env['NEKOMC_FOUNDATION']=str(FOUNDATION);env['NEKOMC_NATIVE']=str(native);env['PYTHONDONTWRITEBYTECODE']='1'
+ with tempfile.TemporaryDirectory(prefix='nekomc-anime-build-',dir=outdir) as t:
+  tmp=Path(t);shutil.copytree(ROOT/'v02',tmp/'v02');basework=tmp/'v02'
+  for script in ('build_anime_v02.py','build_anime_total_v02.py','build_creatures.py'):
+   print('Building',script,flush=True);subprocess.run([sys.executable,'-B',str(basework/script)],cwd=basework,env=env,check=True)
+  b=basework/'NekoMC-Anime-Total-v02.zip';m=basework/'NekoMC-Anime-Creatures-Overlay.zip';q0=json.loads((basework/'anime-total-qa.json').read_text(encoding='utf-8'));qm=json.loads((basework/'creatures-qa.json').read_text(encoding='utf-8'))
+  assert q0['status']=='PASS' and q0['native_block_png']==1322 and q0['pack_sha256']==digest(b)
+  assert qm['status']=='PASS' and qm['mob_textures']==426 and qm['alpha_exact'] and qm['zip_sha256']==digest(m)
+  sys.path.insert(0,str(ROOT/'v07'));import build_ink
+  build_ink.MOB_SHA=digest(m)
+  v07=tmp/f'v07-{args.profile}.zip';q7=build_ink.build(b,native,m,v07,args.profile,expected_base=digest(b),expected_count=1322,strict=True)
+  assert q7['status']=='PASS' and q7['creature_textures']==444 and q7['pack_sha256']==digest(v07)
+  sys.path.insert(0,str(ROOT/'v08'));import build_v08
+  v08=tmp/'v08.zip';q8=build_v08.patch(v07,v08,expected_sha=digest(v07),strict=True);q0.update(q7);q0.update(q8)
+  assert q8['tool_icons']==36 and q8['pack_sha256']==digest(v08)
+  sys.path.insert(0,str(ROOT/'v09'));import build_v09
+  v09=tmp/'v09.zip';q9=build_v09.patch(v08,v09,expected_sha=digest(v08));q0.update(q9)
+  assert q9['menu_icons']==90 and q9['pack_sha256']==digest(v09)
+  sys.path.insert(0,str(ROOT/'v10'));import build_v10
+  v10=tmp/'v10.zip';q10=build_v10.apply(v09,native,v10,expected_sha=digest(v09));q0.update(q10)
+  assert q10['armor_icons']==24 and q10['equipment_layers']==28 and q10['pack_sha256']==digest(v10)
+  sys.path.insert(0,str(ROOT/'v14'));import build_v14
+  v14=tmp/'v14.zip';q14=build_v14.apply(v10,native,v14,expected_sha=digest(v10));q0.update(q14)
+  assert q14['gear_icons']==12 and q14['equipment_layers']==11 and q14['pack_sha256']==digest(v14)
+  sys.path.insert(0,str(ROOT/'v16'));import build_v16
+  v16=tmp/'v16.zip';q16=build_v16.apply(v14,native,v16,expected_sha=digest(v14));q0.update(q16)
+  assert q16['food_icons']==17 and q16['pack_sha256']==digest(v16)
+  sys.path.insert(0,str(ROOT/'v18'));import build_v18
+  v18=tmp/'v18.zip';q18=build_v18.apply(v16,native,v18,expected_sha=digest(v16));q0.update(q18)
+  assert q18['bistro_icons']==22 and q18['pack_sha256']==digest(v18)
+  sys.path.insert(0,str(ROOT/'v19'));import build_v19
+  v19=tmp/'v19.zip';q19=build_v19.apply(v18,native,v19,expected_sha=digest(v18));q0.update(q19)
+  assert q19['ambient_leaf_sprites']==48 and q19['particle_families']==6 and q19['pack_sha256']==digest(v19)
+  sys.path.insert(0,str(ROOT/'v21'));import build_v21
+  v21=tmp/'v21.zip';q21=build_v21.apply(v19,native,v21,expected_sha=digest(v19));q0.update(q21)
+  assert q21['corrected_axes']==7 and q21['corrected_hoes']==7 and q21['binary_alpha_tools']==36 and q21['pack_sha256']==digest(v21)
+  sys.path.insert(0,str(ROOT/'v22'));import build_v22
+  v22=tmp/'v22.zip';q22=build_v22.apply(v21,native,v22,expected_sha=digest(v21));q0.update(q22)
+  assert q22['native_slab_states_preserved']==5 and q22['native_blockstate_overrides_added']==1 and q22['pack_sha256']==digest(v22)
+  sys.path.insert(0,str(ROOT/'v23'));import build_v23
+  v23=tmp/'v23.zip';q23=build_v23.apply(v22,native,v23,expected_sha=digest(v22));q0.update(q23)
+  assert q23['original_textures']==36 and q23['road_binding_preserved'] and q23['glass_alpha_exact'] and q23['pack_sha256']==digest(v23)
+  sys.path.insert(0,str(ROOT/'v24'));import build_v24
+  v24=tmp/'v24.zip';q24=build_v24.apply(v23,native,v24,expected_sha=digest(v23));q0.update(q24)
+  assert q24['original_textures']==28 and q24['water_animated_frames']==64 and q24['overlay_alpha_exact'] and q24['pack_sha256']==digest(v24)
+  sys.path.insert(0,str(ROOT/'v25'));import build_v25
+  v25=tmp/'v25.zip';q25=build_v25.apply(v24,ROOT/'v25/mobiliario/Complejo-Mobiliario-Overlay.zip',ROOT/'v25/vestuario/NekoMC-Vestuario-v01-Assets.zip',v25,expected_sha=digest(v24));q0.update(q25)
+  assert q25['original_additions']==200 and q25['native_changes']==0 and q25['pack_sha256']==digest(v25)
+  sys.path.insert(0,str(ROOT/'v26'));import build_v26
+  v26=tmp/'v26.zip';q26=build_v26.apply(v25,native,v26);q0.update(q26)
+  assert q26['reference_audit_after']['missing_or_outside_atlas']==0 and q26['candidate_sha256']==digest(v26)
+  sys.path.insert(0,str(ROOT/'v27'));import build_v27
+  q27=build_v27.apply(v26,native,out,expected_sha=digest(v26));q0.update(q27)
+  assert q27['mineral_icons']==24 and q27['changed_entries']==25 and q27['pack_sha256']==digest(out)
+  q0['pack_sha256']=q27['pack_sha256'];q0['pack_sha1']=q27['pack_sha1']
+  q0['builder']='public source bundle';q0['profile']=args.profile;q0['runtime_validation']='pending Minecraft; build checked'
+  qa.write_text(json.dumps(q0,indent=2),encoding='utf-8')
+ print('PASS:',out,'SHA256',digest(out),flush=True)
+if __name__=='__main__':main()

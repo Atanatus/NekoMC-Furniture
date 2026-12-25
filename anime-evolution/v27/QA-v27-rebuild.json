@@ -1,0 +1,313 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 27,
+  "mineral_icons": 24,
+  "png_size": [
+    64,
+    64
+  ],
+  "original_generated_shapes": true,
+  "binary_alpha": 24,
+  "native_generated_models_verified": 24,
+  "entries_preserved": 12492,
+  "changed_entries": 25,
+  "other_entries_unchanged": 12467,
+  "models_changed": 0,
+  "states_changed": 0,
+  "atlas_changed": 0,
+  "world_changes": 0,
+  "source_sha256": "e7b2301ee769fb3db6193ac8b585c08e4a99f33652f29074433b16a42a578e1e",
+  "pack_sha256": "bc4ebdcb5d3a411be4045cff24f54b4a6f345f5f32796b1fdbaca922d812f96d",
+  "pack_sha1": "c4e5b3e670e7dc52cafdf315784fc747e8a61048",
+  "icon_stats": {
+    "coal": {
+      "bbox": [
+        6,
+        8,
+        59,
+        56
+      ],
+      "opaque_pixels": 1859,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "f7445ebb2fe037144ea80830a290d867a03616a6c3775c7f5b4ea057f77f062f"
+    },
+    "charcoal": {
+      "bbox": [
+        8,
+        8,
+        57,
+        58
+      ],
+      "opaque_pixels": 1873,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "f6efd273a97a921189e3bdcaa8c2fba0c3c1285d4c040317241a22e0911230a3"
+    },
+    "raw_iron": {
+      "bbox": [
+        5,
+        9,
+        59,
+        58
+      ],
+      "opaque_pixels": 1941,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "11ab2e35914540c0afac6284c2ca0272547ac117e6906ce5f912894950636b1c"
+    },
+    "raw_copper": {
+      "bbox": [
+        5,
+        9,
+        59,
+        58
+      ],
+      "opaque_pixels": 1941,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "e07ae0321a9781ae8667005afbe7ef86e95df12189aac7a479985ce3284e4b1b"
+    },
+    "raw_gold": {
+      "bbox": [
+        5,
+        9,
+        59,
+        58
+      ],
+      "opaque_pixels": 1941,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "c2a1abfe9fe09d39cda5ae74cd8777794bdf11c711d0bb29d998d19660046982"
+    },
+    "iron_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "2d5e164745066326a569342f79d6d9d3c35bbdbee04b732f6d63e3038784f034"
+    },
+    "copper_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "5b055d00007651dd61fdf24c2aafa254f5923c0e0ace1d30804ded7c7816d116"
+    },
+    "gold_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "5a1dfa18b1f37b02c8550ca790460dd3371eae744a31a3b0da4db612620ebfbf"
+    },
+    "netherite_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "9ed28699256808831cfe7ed64b885ebe8dc3b1e923188924f123e223aeee7bac"
+    },
+    "iron_nugget": {
+      "bbox": [
+        8,
+        11,
+        56,
+        54
+      ],
+      "opaque_pixels": 1423,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "c08ed141483e2a85f6b93821549330e9715732117ac089af8f420cb99de8f4fd"
+    },
+    "gold_nugget": {
+      "bbox": [
+        8,
+        9,
+        54,
+        56
+      ],
+      "opaque_pixels": 1535,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "7d0d564e04ff9d414da4fbc31a876212ffd71fe02f30ba5455b28216b7628cbc"
+    },
+    "copper_nugget": {
+      "bbox": [
+        8,
+        9,
+        56,
+        55
+      ],
+      "opaque_pixels": 1563,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "cd2a3fb43818eb461afb892117bed9455e6790cccee89d856f07d58e34a22715"
+    },
+    "diamond": {
+      "bbox": [
+        7,
+        11,
+        58,
+        58
+      ],
+      "opaque_pixels": 1439,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "42d715b84a7b14f75ab79cbbda66ae75b616e37380051f65ca091cf76fe82888"
+    },
+    "emerald": {
+      "bbox": [
+        9,
+        6,
+        56,
+        58
+      ],
+      "opaque_pixels": 2193,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "a521e6ae4edc6075119f26daca641551e9eaf6e3d13b44eb4c3b018c9836781b"
+    },
+    "lapis_lazuli": {
+      "bbox": [
+        6,
+        6,
+        60,
+        56
+      ],
+      "opaque_pixels": 1918,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "b7844e4ba36d3d10eb9ce3c5341937487540febafc7ea066e299916f8a80b5f0"
+    },
+    "redstone": {
+      "bbox": [
+        6,
+        10,
+        59,
+        56
+      ],
+      "opaque_pixels": 1691,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "2b466a88063a9fb4423170cdf8bb8b78562a59531c151768436f9e9f8846eaac"
+    },
+    "quartz": {
+      "bbox": [
+        10,
+        5,
+        55,
+        59
+      ],
+      "opaque_pixels": 1638,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "c1c9b611c7df44fd7a05f90ead1a93b072d5c501c91da5848cf9f126fdfc5267"
+    },
+    "amethyst_shard": {
+      "bbox": [
+        8,
+        5,
+        57,
+        60
+      ],
+      "opaque_pixels": 1678,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "75e5ae5317060a2137d4f46949b44835fc8645e9e346f6ccda2cdf281269f222"
+    },
+    "netherite_scrap": {
+      "bbox": [
+        7,
+        8,
+        57,
+        55
+      ],
+      "opaque_pixels": 1665,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "17b933484754a78780f75063a815e9bd950c8af7fc2e401990d3e7c30d9e97f0"
+    },
+    "glowstone_dust": {
+      "bbox": [
+        6,
+        10,
+        59,
+        56
+      ],
+      "opaque_pixels": 1684,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "0fdc5d68d45c4f19f0715664dc77b9d091f65c714587ad1b42af0a67fa86b7b9"
+    },
+    "prismarine_shard": {
+      "bbox": [
+        7,
+        4,
+        55,
+        60
+      ],
+      "opaque_pixels": 1534,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "60af210c756604b2cd7dbb4ac2e444a6594070adb9659b26415bdfc3d67f5879"
+    },
+    "prismarine_crystals": {
+      "bbox": [
+        6,
+        5,
+        59,
+        58
+      ],
+      "opaque_pixels": 1914,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "410e7485f90436d1771c300bab3d6ef5c9f788ced1526d5780a7f7f9b483534a"
+    },
+    "flint": {
+      "bbox": [
+        7,
+        6,
+        56,
+        59
+      ],
+      "opaque_pixels": 1539,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "8b78ae806d1cc6135bd4ba900643ea623ee4e03e4c6a33cf3edf0e0b7c5e6fc2"
+    },
+    "echo_shard": {
+      "bbox": [
+        7,
+        6,
+        56,
+        58
+      ],
+      "opaque_pixels": 1404,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "5f9cd4601a90d43ffa2adc8bbfa3257422298e98ccdacb86b07f34c0f1ef63be"
+    }
+  },
+  "runtime_validation": "pending Minecraft"
+}

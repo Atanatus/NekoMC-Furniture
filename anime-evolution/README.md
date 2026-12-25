@@ -40,3 +40,7 @@ El pack gráfico permanece en CEL ARMORY v10 (12.226 recursos). El plugin origin
 
 ## Corrección v11.1
 Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas. Compilación y controles en v11-1/README.md.
+
+
+## CEL MINERAL v27
+24 original mineral/resource icons and generic selective-removal source; [guide](v27/README.md), [QA](v27/BUILD-QA.json), [art](v27/Vista-Cel-Mineral-v27.png). See latest release for full reproducible source.

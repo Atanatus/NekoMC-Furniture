@@ -1,7 +1,10 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL MINERAL v27**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v27
+- [Guide](anime-evolution/v27/README.md) | [Original art](anime-evolution/v27/Vista-Cel-Mineral-v27.png) | [QA](anime-evolution/v27/BUILD-QA.json) | [Selective parcel removal](anime-evolution/v27/retirada/README.md): 24 original mineral icons, 12,492 entries verified across incremental builds; 137/137 roots removed in one live guarded operation. Client v27 pending.
+
 - **CEL ATLAS v26**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v26
-- [Guide](anime-evolution/v26/README.md) | [QA](anime-evolution/v26/BUILD-QA.json): exact atlas path repair of 26 original furniture models, 54 unchanged PNGs copied, all prior assets preserved; runtime client confirmation pending.
+- [Guide](anime-evolution/v26/README.md) | [QA](anime-evolution/v26/BUILD-QA.json): exact atlas path repair of 26 original furniture models, 54 unchanged PNGs copied, all prior assets preserved; actual client reload verified, zero new complex model missing-texture warnings.
 
 - **CEL COMPLEX v25**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v25
 - [Guide](anime-evolution/v25/README.md) | [QA](anime-evolution/v25/BUILD-QA.json): 200 original assets and isolated server systems, validated offline; optional cinema client probe is experimental.

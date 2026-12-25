@@ -1,0 +1,14 @@
+name: NekoMCParcelaRetirada
+version: 0.1.1
+main: nekomc.retirada.Retirada
+api-version: '26.4'
+depend: [NekoMCCatalog]
+commands:
+  retirarparcela:
+    description: Retirada exacta de mobiliario de una parcela
+    usage: /retirarparcela <preview|apply> <plan> [token]
+    permission: nekomc.retirada.admin
+permissions:
+  nekomc.retirada.admin:
+    default: op
+
