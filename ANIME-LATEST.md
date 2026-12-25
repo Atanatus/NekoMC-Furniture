@@ -1,5 +1,7 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL GRIP v21**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v21
+- [Guia](anime-evolution/v21/README.md) | [Vista original](anime-evolution/v21/Vista-Grip-v21.png) | [QA](anime-evolution/v21/BUILD-QA.json): 14 herramientas corregidas, 36 siluetas limpias; reconstruccion integral Windows con 12.237 entradas identicas; entrega CLI local probada. Falta prueba visual en juego.
 - **PackDelivery v20**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v20
 - [Guía](anime-evolution/v20/README.md) | [QA](anime-evolution/v20/QA-v20.json): 43 pruebas, CLI con pack v19 real, entrega reversible y GET de bytes. Windows pendiente.
 - CEL BREEZE v19: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v19

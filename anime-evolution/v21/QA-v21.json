@@ -1,0 +1,307 @@
+{
+  "status": "PASS",
+  "reviewed_tools": 36,
+  "corrected_axes": 7,
+  "corrected_hoes": 7,
+  "binary_alpha_tools": 36,
+  "native_model_changes": 0,
+  "native_item_definition_changes": 0,
+  "native_reference_orientation_verified": true,
+  "other_weapon_state_assets_unchanged": 21,
+  "total_entries": 12237,
+  "entries_changed": 37,
+  "pack_sha256": "8fe56e187473bd64663ae9b46bf5a11fe2b1a3334db641b05235d7b4aeaa2c88",
+  "pack_sha1": "8946dc9f7589b15bc7a910d3b733e19d55e112e0",
+  "world_changes": 0,
+  "runtime_validation": "pending in Minecraft first/third person and offhand",
+  "items": [
+    {
+      "item": "wooden_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "wooden_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "wooden_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "wooden_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "wooden_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "stone_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "stone_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "stone_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "stone_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "stone_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "copper_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "copper_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "copper_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "copper_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "copper_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "iron_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "iron_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "iron_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "iron_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "iron_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "golden_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "golden_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "golden_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "golden_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "golden_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "diamond_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "diamond_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "diamond_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "diamond_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "diamond_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "netherite_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "netherite_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "netherite_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "netherite_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "netherite_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "shears",
+      "reflected": false,
+      "before_head_offset": -7.77,
+      "after_head_offset": -7.77,
+      "native_head_offset": -0.0,
+      "partial_alpha_removed": 538
+    }
+  ]
+}

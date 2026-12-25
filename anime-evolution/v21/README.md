@@ -1,0 +1,5 @@
+# CEL GRIP v21
+
+Corrects 7 axe and 7 hoe textures whose blade diverged from the native tool orientation. The original source art is reflected across the diagonal grip, not replaced with Mojang pixels. All 36 custom handheld tool icons are normalized to binary alpha for clean item extrusion, while preserving size, palette and model/item definitions. The independent bow, crossbow, trident, mace and other item states are untouched. No world or plugin changes. Build requires the locally installed Java 26.4 client for assertions against the reference orientation; no native assets distributed by this patch.
+
+Validated by comparing blade-side offsets relative to the grip axis across all seven material tiers, exact ZIP-entry comparison and transparency checks. First-person, offhand and third-person runtime appearance must still be checked in Minecraft. Rebuild the cumulative pack with root Construir-Anime.py or run build_v21.py against a verified v19 pack. The v20 PackDelivery module remains available and is unchanged.

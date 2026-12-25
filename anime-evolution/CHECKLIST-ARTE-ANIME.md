@@ -156,3 +156,9 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - PENDIENTE: Windows, puesta en marcha manual, descarga y aplicación real cliente; no afirmar disponibilidad remota ni FPS/TPS. Mantener el lanzamiento existente hasta QA local. Una interrupción abrupta entre sustituciones exige revisión de lock y recuperación explícita; no borrar bloqueos ni restaurar cambios ajenos automáticamente.
 
 - VALIDADO: prueba CLI completa sobre copia desechable del pack base original (9048 entradas) y v19 reconstruido (12237 entradas, 36092906 bytes); 8 pasos, incluida negativa sin confirmación, rollback y GET exacto. Sin Paper, Minecraft ni cambios de mundo.
+
+## v21 · CEL GRIP
+- [x] 7 axes, 7 hoes corrected relative to native grip-axis blade orientation.
+- [x] 36 original tool icons binary alpha; 21 unrelated weapon-state assets unchanged.
+- [x] All 12,237 entries preserved; 37 changed including metadata. No model or world changes.
+- [ ] Verify first-person, third-person and offhand in actual game.
