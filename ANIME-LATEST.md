@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL ARCHIVE v30**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v30
+- [Guide](anime-evolution/v30/README.md) | [Original art](anime-evolution/v30/Vista-Cel-Archive-v30.png) | [QA](anime-evolution/v30/BUILD-QA.json) | [Sponge circulation adapter](anime-evolution/v30/circulacion/README.md): 17 original books, stationery, binding and gallery icons, 12,492 entries verified across independent incremental builds, 20 synthetic/integration checks on conservative schematic grid export. Full fresh v29 Linux build validated; v30 runtime pending.
+
 - **CEL HARVEST v29**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v29
 - [Guide](anime-evolution/v29/README.md) | [Original art](anime-evolution/v29/Vista-Cel-Harvest-v29.png) | [QA](anime-evolution/v29/BUILD-QA.json) | [Verificar Circulacion](anime-evolution/v29/circulacion/README.md): 22 original seed, farm item and crop-stage textures, 12,492 entries verified across independent incremental builds, 19 synthetic path connectivity tests. Full fresh v28 Linux build validated; v29 runtime pending.
 

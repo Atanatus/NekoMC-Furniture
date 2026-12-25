@@ -51,3 +51,6 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL HARVEST v29
 22 original agricultural item and crop-stage textures; [guide](v29/README.md), [art](v29/Vista-Cel-Harvest-v29.png), [QA](v29/BUILD-QA.json), [Verificar Circulacion](v29/circulacion/README.md). Full v28 fresh build confirmed. See latest release for reproducible source.
+
+## CEL ARCHIVE v30
+17 original stationery, books, binding and gallery item icons; [guide](v30/README.md), [art](v30/Vista-Cel-Archive-v30.png), [QA](v30/BUILD-QA.json), [Sponge circulation adapter](v30/circulacion/README.md). Full v29 fresh build confirmed. See latest release for reproducible source.

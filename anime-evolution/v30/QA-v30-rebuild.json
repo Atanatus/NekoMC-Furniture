@@ -1,0 +1,366 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 30,
+  "archive_icons": 17,
+  "book_icons": 5,
+  "stationery_and_binding_icons": 9,
+  "gallery_icons": 3,
+  "binary_alpha": 17,
+  "native_generated_models_verified": 17,
+  "custom_model_texture_references": 0,
+  "feather_head_transform_preserved": true,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "atlas_changed": 0,
+  "dynamic_map_renderers_changed": 0,
+  "total_entries": 12492,
+  "changed_entries": 18,
+  "other_entries_unchanged": 12474,
+  "world_changes": 0,
+  "source_sha256": "e5eea818026bfa67e45668342c1f09c3e8f97b460f66b19a39e889538579d51d",
+  "pack_sha256": "1d532a6e85e858b06eda0721c7ec96cff0a9955ebb466fe0e13034842fab4e2a",
+  "pack_sha1": "d0c4af0020b057ae9cc5d8eb02d37b9017b17fff",
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/item/book.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2189,
+      "bbox": [
+        8,
+        4,
+        56,
+        60
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "1558bd87a9f4b63deab7e985f260b23734be2e3099c123904be150b61a12da83"
+    },
+    {
+      "name": "assets/minecraft/textures/item/writable_book.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2204,
+      "bbox": [
+        8,
+        4,
+        59,
+        60
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "baaff4932763faece595acb7bfb1357cf0250fded4453af7cab5bfb493def5b2"
+    },
+    {
+      "name": "assets/minecraft/textures/item/written_book.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2189,
+      "bbox": [
+        8,
+        4,
+        56,
+        60
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "352189cc2bad2cd892f9fd7bd188fbc6239c57583361738b9ea53674e1d1a46d"
+    },
+    {
+      "name": "assets/minecraft/textures/item/enchanted_book.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2189,
+      "bbox": [
+        8,
+        4,
+        56,
+        60
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "c8ef8086eb072499a9d929a9dd83015aebdb74303f70b84bb28cf488c00244e4"
+    },
+    {
+      "name": "assets/minecraft/textures/item/knowledge_book.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2189,
+      "bbox": [
+        8,
+        4,
+        56,
+        60
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "04eb3f93dc7568a1255c796dd33ce078b6382d0d70ff4ceb64c4f9e53ec8d6ca"
+    },
+    {
+      "name": "assets/minecraft/textures/item/paper.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1903,
+      "bbox": [
+        7,
+        6,
+        59,
+        55
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "1726f00c84ea119877f3a4d00afef3635d87598ac8c0d821fa32b6c09c62383c"
+    },
+    {
+      "name": "assets/minecraft/textures/item/map.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2212,
+      "bbox": [
+        6,
+        6,
+        58,
+        58
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "70d90710db7578e8a27ccb2093ea60188f7c5bc7c65dc51932999ccb8e6d0329"
+    },
+    {
+      "name": "assets/minecraft/textures/item/filled_map.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2212,
+      "bbox": [
+        6,
+        6,
+        58,
+        58
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "b83f9f2b13dddc97713a965cfb55cf30a21ac341007eb11244160f728a1f2a79"
+    },
+    {
+      "name": "assets/minecraft/textures/item/name_tag.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1349,
+      "bbox": [
+        9,
+        4,
+        56,
+        56
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "bd5d92f72fbf0fbd11c58f89799f1a4c5b10ac6ff7489b9360ab512f4d4ca010"
+    },
+    {
+      "name": "assets/minecraft/textures/item/feather.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1045,
+      "bbox": [
+        8,
+        6,
+        58,
+        58
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "f4d52d1784715bc150148bfa699bbbe2705f82a4b81fc4f1996cd6bc4a2eb4dc"
+    },
+    {
+      "name": "assets/minecraft/textures/item/ink_sac.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1599,
+      "bbox": [
+        7,
+        8,
+        57,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "14e884fb94a9e46c56735faa90a9be50270649d178a44d2e103ff889d0cf2fc0"
+    },
+    {
+      "name": "assets/minecraft/textures/item/glow_ink_sac.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1599,
+      "bbox": [
+        7,
+        8,
+        57,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "6aae4e39f906e94d10336988309c50488eb1aefc396c8a28321858b24724fa3c"
+    },
+    {
+      "name": "assets/minecraft/textures/item/leather.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1984,
+      "bbox": [
+        6,
+        6,
+        58,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "f6ff80bc7fd23bcadec018ff2271556fb7f22e68674de6bd535223569c098e61"
+    },
+    {
+      "name": "assets/minecraft/textures/item/rabbit_hide.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 1984,
+      "bbox": [
+        6,
+        6,
+        58,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "61721097d0d0038fd457fe04fe1cc9604677ca47485b4d024066398ab1fa5ee8"
+    },
+    {
+      "name": "assets/minecraft/textures/item/item_frame.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2522,
+      "bbox": [
+        6,
+        6,
+        59,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "f24b36029454063a8696b0e60f58ed2537049c37e99fcb05da14a7b8107959d4"
+    },
+    {
+      "name": "assets/minecraft/textures/item/glow_item_frame.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2522,
+      "bbox": [
+        6,
+        6,
+        59,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "4b27e28f11df66650e4c2fa4fe96aebd56c2d09163d04d383a0e395622c3591a"
+    },
+    {
+      "name": "assets/minecraft/textures/item/painting.png",
+      "size": [
+        64,
+        64
+      ],
+      "alpha_binary": true,
+      "opaque_pixels": 2522,
+      "bbox": [
+        6,
+        6,
+        59,
+        59
+      ],
+      "model": "item/generated",
+      "single_layer": true,
+      "tint": false,
+      "native_display_preserved": true,
+      "sha256": "6d6d07d9705aa6f4c90d72aa7654f72e6c2e63b7a33f49171581c66fe7748c89"
+    }
+  ]
+}

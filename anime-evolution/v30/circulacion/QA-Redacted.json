@@ -1,0 +1,12 @@
+{
+  "status": "PASS_SYNTHETIC_AND_V29_INTEGRATION",
+  "version": "v30",
+  "synthetic_tests": 18,
+  "v29_integration_tests": 2,
+  "failed": 0,
+  "existing_worlds_read": false,
+  "prior_project_or_server_modified": false,
+  "runtime_review_required": true,
+  "known_whitelist_only": true,
+  "unknown_blocked": true
+}
