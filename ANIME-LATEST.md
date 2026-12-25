@@ -1,11 +1,12 @@
 # Ultima version publica - NekoMC anime
 
-- **CEL PANTRY v16**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v16
-- [17 ilustraciones originales de alimentos](anime-evolution/v16/Vista-Pantry-v16.png)
-- [Guia y QA](anime-evolution/v16/README.md): 64x64, modelos e IDs nativos intactos.
-- [Vida Urbana 2.2 v15](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v15): selector de aparicion en tramo, conservado.
+- **Colisiones auxiliares v17**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v17
+- [Guia del registro y retiro de colisiones](anime-evolution/v17/README.md)
+- [QA](anime-evolution/v17/QA-v17.json): 801 comprobaciones, JAR reproducible, 99 entradas ajenas intactas.
+- [CEL PANTRY v16](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v16): 17 iconos originales y arte mas avanzado, intacto.
+- [Vida Urbana 2.2 v15](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v15): selector de aparicion en tramo.
 - [CEL GEAR v14](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v14): equipamiento y tintes conservados.
 - [CityWorks v12](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v12) y [CEL TURBO v11.1](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v11.1): conservados.
 - [Checklist acumulativo](anime-evolution/CHECKLIST-ARTE-ANIME.md)
 
-La fuente completa esta en el release, no incluye mapas ni el cliente Minecraft. Requiere Java 26.4 local para reconstruir el pack. Los usuarios del servidor reciben el pack automaticamente; prueba visual real pendiente.
+La fuente completa esta en el release, no incluye mapas, rutas privadas ni el cliente Minecraft. Requiere Java 26.4 local para reconstruir el pack. Los usuarios del servidor reciben el pack automaticamente. Pruebas visuales y colisiones en juego pendientes.

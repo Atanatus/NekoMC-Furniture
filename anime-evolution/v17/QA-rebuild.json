@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "baseline_content_sha256": "563617254c993d46ea46a278f89ea6392d8cd43536e81e71e12311f0111def6b",
+  "jar_sha256": "68c59d4299a2488946a495e5fa54adb95c56f4d40e83b55f3da383cd7983a551",
+  "journal_probe": "PASS 801 collision journal checks",
+  "entries": 104,
+  "unrelated_entries_unchanged": 99,
+  "catalog_unchanged": true,
+  "collision_profiles_unchanged": true,
+  "automatic_collisions_default": false,
+  "world_changes": 0,
+  "resource_pack_changes": 0,
+  "runtime_in_game": "pending"
+}

@@ -124,3 +124,11 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - PENDIENTE: inventario y extruido en mano, FPS/TPS, carga v14/v15/v16 real; restantes items y entorno, colisiones.
 
 - VALIDADO: 12237 entradas de reconstruccion identicas byte a byte; los contenedores ZIP difieren por marcas de tiempo.
+
+## 25 dic - Colisiones auxiliares v17
+- VALIDADO OFFLINE: registro vigente independiente de entidades cargadas, retiro explicito persistente de UUID de proxy + propietario, limpieza de sobrantes cuando propietario cargado no los reconoce; epoch reset conserva muebles. Opt-in, cap original y perfiles intactos. 801 pruebas de registro, compilacion Paper 26.4, 99 entradas ajenas identicas.
+- Fuentes: https://docs.papermc.io/paper/dev/pdc/ ; https://jd.papermc.io/paper/26.4/org/bukkit/event/world/EntitiesLoadEvent.html ; https://jd.papermc.io/paper/26.4/org/bukkit/Bukkit.html . API local y analisis de CollisionEngine.
+- DESCARTADO: interpretar ausencia de propietario como borrado; puede estar descargado. No aplicar colision masiva ni activar automaticas sin prueba real. Tampoco tocar shaders por error sin reproducir.
+- PENDIENTE: colision fisica y carga/descarga reales en laboratorio; comprobar pack y FPS/TPS, continuar arte de objetos/ambiente.
+
+- VALIDADO: recompilacion de la fuente publica produce JAR byte a byte identico.
