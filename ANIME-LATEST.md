@@ -1,6 +1,9 @@
 # Ultima version publica - NekoMC anime
 
-- **Colisiones auxiliares v17**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v17
+- **CEL BISTRO v18**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v18
+- [Vista original](anime-evolution/v18/Vista-Bistro-v18.png) y [guia](anime-evolution/v18/README.md): 22 iconos culinarios nuevos, 39 acumulados.
+- [QA de reconstruccion](anime-evolution/v18/BUILD-QA.json): 12237 entradas identicas; modelos intactos.
+- Colisiones auxiliares v17: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v17
 - [Guia del registro y retiro de colisiones](anime-evolution/v17/README.md)
 - [QA](anime-evolution/v17/QA-v17.json): 801 comprobaciones, JAR reproducible, 99 entradas ajenas intactas.
 - [CEL PANTRY v16](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v16): 17 iconos originales y arte mas avanzado, intacto.

@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "bistro_icons": 22,
+  "original_art": true,
+  "models_unchanged": true,
+  "native_ids_preserved": true,
+  "entries_changed": 23,
+  "total_entries": 12237,
+  "pack_sha256": "e4a449f7dd9471f64235f197dd5455f7b245e1a2933ed94aa4a3bfbaa8a2b9b4",
+  "pack_sha1": "530357e90428a8076aada96afa54a3fee953e504",
+  "world_changes": 0,
+  "runtime_validation": "pending client",
+  "icons": [
+    {
+      "id": "cod",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.366
+    },
+    {
+      "id": "cooked_cod",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.363
+    },
+    {
+      "id": "salmon",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.366
+    },
+    {
+      "id": "cooked_salmon",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.363
+    },
+    {
+      "id": "tropical_fish",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.366
+    },
+    {
+      "id": "pufferfish",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "chicken",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.358
+    },
+    {
+      "id": "cooked_chicken",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.358
+    },
+    {
+      "id": "rabbit",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.365
+    },
+    {
+      "id": "cooked_rabbit",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.365
+    },
+    {
+      "id": "mutton",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.397
+    },
+    {
+      "id": "cooked_mutton",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.397
+    },
+    {
+      "id": "egg",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "brown_egg",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "blue_egg",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "bowl",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "mushroom_stew",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "beetroot_soup",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "rabbit_stew",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "suspicious_stew",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "honey_bottle",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.407
+    },
+    {
+      "id": "dried_kelp",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.513
+    }
+  ]
+}

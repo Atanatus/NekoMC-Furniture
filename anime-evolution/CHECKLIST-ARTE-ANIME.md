@@ -132,3 +132,11 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - PENDIENTE: colision fisica y carga/descarga reales en laboratorio; comprobar pack y FPS/TPS, continuar arte de objetos/ambiente.
 
 - VALIDADO: recompilacion de la fuente publica produce JAR byte a byte identico.
+
+## 25 dic - CEL BISTRO v18
+- VALIDADO EN PACK: 22 iconos originales mas (pescado, pollo, conejo, cordero, huevos en tres variantes, cuencos/guisos, miel, alga). 39 iconos culinarios junto a v16. Contorno selectivo y tres valores, prueba de silueta 16px. 23 entradas cambiadas, 12237 total; resto byte a byte intacto. Definiciones y modelos item/generated de Java 26.4 intactos, incluido display de cabeza del bacalao.
+- Fuentes: https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-5 (huevos marron y azul, con variantes propias); https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals (capas de cel y contraste); inspeccion local de modelos 26.4.
+- DESCARTADO: convertir huevos de tres variantes en un unico icono o modificar modelos especiales para acomodar arte; reconsiderar solo con compatibilidad demostrada.
+- PENDIENTE: inventario/mano en juego, comprobar carga v18 y colisiones v17, no repetir familias culinarias; priorizar cielo/ambiente o materiales, efectos no invasivos, sin cambios de mundo. Logs sin actividad de juego nueva.
+
+- VALIDADO: 12237 entradas de reconstruccion identicas byte a byte; los contenedores ZIP difieren por marcas de tiempo.
