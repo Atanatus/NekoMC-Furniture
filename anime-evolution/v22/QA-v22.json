@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "carrier": "minecraft:petrified_oak_slab[type=double,waterlogged=false]",
+  "native_slab_states_checked": 6,
+  "native_slab_states_preserved": 5,
+  "asphalt_model_preserved": true,
+  "texture_alpha_opaque": true,
+  "native_textures_changed": 0,
+  "native_models_changed": 0,
+  "native_blockstate_overrides_added": 1,
+  "entries_added": 1,
+  "entries_changed": 1,
+  "total_entries": 12238,
+  "pack_sha256": "70b8b1d2ac3a098d4fa2690e3b523a26193b71ffb4737186a2a1d211139bb82b",
+  "pack_sha1": "f4d200efddec00f1aa36b3af5bac94949a77974e",
+  "world_changes": 0,
+  "runtime_validation": "pending client; no world migration needed",
+  "variants": [
+    {
+      "type": "bottom",
+      "waterlogged": false,
+      "model": "minecraft:block/petrified_oak_slab",
+      "changed": false
+    },
+    {
+      "type": "bottom",
+      "waterlogged": true,
+      "model": "minecraft:block/petrified_oak_slab",
+      "changed": false
+    },
+    {
+      "type": "top",
+      "waterlogged": false,
+      "model": "minecraft:block/petrified_oak_slab_top",
+      "changed": false
+    },
+    {
+      "type": "top",
+      "waterlogged": true,
+      "model": "minecraft:block/petrified_oak_slab_top",
+      "changed": false
+    },
+    {
+      "type": "double",
+      "waterlogged": false,
+      "model": "nekomc:block/asfalto_portuario",
+      "changed": true
+    },
+    {
+      "type": "double",
+      "waterlogged": true,
+      "model": "minecraft:block/oak_planks",
+      "changed": false
+    }
+  ]
+}

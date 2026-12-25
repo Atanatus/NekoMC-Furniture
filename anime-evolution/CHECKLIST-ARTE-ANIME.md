@@ -162,3 +162,9 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [x] 36 original tool icons binary alpha; 21 unrelated weapon-state assets unchanged.
 - [x] All 12,237 entries preserved; 37 changed including metadata. No model or world changes.
 - [ ] Verify first-person, third-person and offhand in actual game.
+
+## v22 - CEL ROAD
+- [x] Restaurado exclusivamente el enlace de losa petrificada doble seca al modelo original de asfalto.
+- [x] Seis estados auditados; cinco intactos; ninguna textura o modelo nativo modificado.
+- [x] 12.238 entradas identicas al aplicar sobre ambas bases v21 reconstruidas y entrega CLI PASS.
+- [ ] Verificar aspecto en cliente tras arranque manual.

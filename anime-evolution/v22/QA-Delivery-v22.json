@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "baseline": {
+    "size": 35892485,
+    "sha256": "8fe56e187473bd64663ae9b46bf5a11fe2b1a3334db641b05235d7b4aeaa2c88",
+    "sha1": "8946dc9f7589b15bc7a910d3b733e19d55e112e0",
+    "entries": 12237,
+    "raw_bytes": 62856088,
+    "format": 104
+  },
+  "candidate": {
+    "size": 35892811,
+    "sha256": "70b8b1d2ac3a098d4fa2690e3b523a26193b71ffb4737186a2a1d211139bb82b",
+    "sha1": "f4d200efddec00f1aa36b3af5bac94949a77974e",
+    "entries": 12238,
+    "raw_bytes": 62856440,
+    "format": 104
+  },
+  "cli_results": [
+    "PASS",
+    "READY",
+    "FAIL",
+    "INSTALLED",
+    "PASS",
+    "RESTORED",
+    "INSTALLED",
+    "PASS"
+  ],
+  "world_changes": 0,
+  "paper_started": false,
+  "probe_local_only": true
+}

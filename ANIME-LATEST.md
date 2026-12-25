@@ -1,5 +1,7 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL ROAD v22**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v22
+- [Guia](anime-evolution/v22/README.md) | [QA](anime-evolution/v22/BUILD-QA.json): asfalto restablecido, solo un estado de losa cambia de modelo, otros cinco intactos, 12.238 entradas verificadas. Sin cambios de mundo; entrega local CLI comprobada.
 - **CEL GRIP v21**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v21
 - [Guia](anime-evolution/v21/README.md) | [Vista original](anime-evolution/v21/Vista-Grip-v21.png) | [QA](anime-evolution/v21/BUILD-QA.json): 14 herramientas corregidas, 36 siluetas limpias; reconstruccion integral Windows con 12.237 entradas identicas; entrega CLI local probada. Falta prueba visual en juego.
 - **PackDelivery v20**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v20

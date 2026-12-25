@@ -1,0 +1,170 @@
+# NekoMC · checklist acumulativo de dirección artística
+
+Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evidencia o cambio de dirección explícito. Registrar fecha, estado, prueba, motivo y criterio de reconsideración.
+
+## Decisiones consolidadas / descartes
+
+| Fecha | Elemento | Estado | Motivo / evidencia | Reconsiderar solo si... |
+|---|---|---|---|---|
+| 22–24 dic 2026 | Mapas procedurales tipo San Andreas | DESCARTADO | la dirección del proyecto prefiere mundo 100% normal y construcción manual; reconstrucción procedural dificultó edición. | la dirección del proyecto solicita un mundo separado de nuevo. |
+| 22–24 dic 2026 | Eliminar o reasignar bloques nativos a bloques propios | DESCARTADO | Preservar todos los IDs, comportamiento y construcciones. | Nunca dentro del alcance actual. |
+| 24 dic | Grano, rugosidad, aberración cromática y temblor analógico | DESCARTADO | El usuario pidió anime moderno limpio. Orbitals usa imperfecciones retro, pero no encaja con la preferencia. | Se desea un perfil retro opcional y separado. |
+| 24 dic | Contorno negro uniforme y saturación global exagerada | DESCARTADO | Produce ruido y confunde lectura de superficies; se escogió silueta selectiva y colores cálido/frío. | Una prueba comparativa muestra mejor claridad sin deteriorar legibilidad. |
+| 24 dic | Obligar a instalar un cliente modificado | DESCARTADO | El pack debe llegar por el servidor sin instalaciones adicionales de jugadores. | la dirección del proyecto modifica explícitamente ese requisito. |
+| 24 dic | Renombrar elementos con nombres GTA o de franquicias anime | DESCARTADO | Identidad original, comercial, nombres descriptivos propios. | Nunca dentro del alcance actual. |
+| 24 dic | Tres planos de color anime, sombras frías y luces cálidas | ACEPTADO / v07 | Referencias GDC Guilty Gear, Orbitals, Genshin; render sintético OpenGL/Vulkan y carga real de v07 sin errores de shader. | Recalibrar por comparación real de escenas. |
+| 24 dic | Fauna, flora, bloques nativos, materiales pintados | ACEPTADO / v06–v07 | 1322 bloque PNG y 444 criaturas compiladas localmente; sin cambio de ID, mundo ni modelos. | Probar cada familia en el mundo Debug y escena normal a igualdad de cámara. |
+| 24 dic | 148×112 vending_shelves_2x2 limita mips de todo el atlas | VALIDADO EN PACK LOCAL v08, pendiente juego | Log cliente: atlas baja de mip 4 a 2; 1 única textura de bloque no múltiplo de 16. Resample a 160×112, modelos intactos. | Verificar log posterior y ausencia de pérdida de nitidez. |
+| 24 dic | Herramientas y armas ficticias vanilla con icono anime | VALIDADO EN PACK LOCAL v08, pendiente juego | Seis ilustraciones originales; 35 herramientas de siete materiales más tijeras, sin modificar mecánicas. | Validar inventario, mano derecha/izquierda, colores y legibilidad. |
+
+## Cola de mejoras pendientes
+
+- [ ] UI /menu: navegación fija y contenido variable, estilo Japanese tech futurista, tipografía clara, priorizar ergonomía, no sobrecarga; no romper inventarios vanilla.
+- [ ] Iconos nativos restantes: arco y estados de tensión, cañas, armaduras, alimentos, minerales, mapas, pociones, objetos, partículas; conservar animaciones y estados.
+- [ ] Iconos y presentación personalizada: 95 PNG de ítems detectados; revisar familias, vehículos/mobiliario/objetos, no rediseñar mecánicas ni identidad sin comparar.
+- [ ] Cielo y clima: medir resultado real de las texturas existentes, sol/luna/lluvia/nieve y nubes; no añadir planos 2D falsos al mundo.
+- [ ] Agua: más lectura cristalina y reflejos ilustrados; preservar alfa y animación, distinguir shader de iluminación real.
+- [ ] Fauna: verificar variantes y expresividad de ojos y siluetas; no modificar la IA ni reemplazar modelos nativos sin necesidad.
+- [ ] Rendimiento: comparar FPS y mips con mismo perfil/cámara; watchdog de Paper se investigará por separado; no atribuirlo a shaders sin evidencia.
+- [ ] Calidad artística global: tomar inspiración del anime clásico (Inuyasha, Yu Yu Hakusho, Slam Dunk, Naruto, coleccionismo japonés) con acabado actual, consistente, sin reproducir personajes o marcas. Referencias de dirección artística, no assets copiados.
+
+## Reglas de QA por iteración
+- [ ] Revisar el checklist y el último pack comprobado antes de editar.
+- [ ] Usar ilustración original y contrastar con una escena de referencia y la versión anterior.
+- [ ] Validar ZIP, IDs, modelos, referencias, dimensiones, alfa, metadatos/animación; documentar excepciones de sprites.
+- [ ] Validar los shaders si cambian y comparar FPS solo cuando haya medida real.
+- [ ] Conservar versión anterior y no cambiar el mundo; no reiniciar Paper/Minecraft remotamente.
+- [ ] Publicar solo arte propio/código seguro, nunca mundos, credenciales ni assets nativos del juego; distinguir QA sintético de prueba real.
+
+- 24 dic v08: QA real del ensamblado correcto: 36 iconos a 64×64, vending 160×112, modelos/IDs intactos; pack activado en archivos del laboratorio detenido, prueba de imagen y mipmaps en juego pendiente.
+
+## Roadmap ampliado / 24 dic 2026
+- [ ] Interfaz japonesa futurista, navegación fija y legible; más 3D y menos píxel dentro de las posibilidades del cliente, sin perder el dibujo anime.
+- [ ] Vehículos terrestres con turbo, aeronaves variadas, navegación marina y colisiones generales de elementos del mundo; verificar escala y control.
+- [ ] Seguridad de edificios y fábricas, panel de entrada y salida, registro y operaciones dentro del videojuego.
+- [ ] Casino de rol: tragaperras, ruleta y póker con fichas virtuales, sin dinero real ni premios canjeables.
+- [ ] GTA y Cyberpunk solo como referentes de sistemas urbanos; no estilos gráficos, nombres o assets. Fortnite temporada Simpsons como referencia técnica de coherencia visual, siempre con dirección anime propia.
+- [x] Reconstrucción pública v08: 12198 entradas reproducidas byte a byte de la instalación verificada, sin distribuir el cliente Minecraft. Incluye historial de kits v03–v07 y fuente v02/v08.
+
+## 24 dic — CEL INTERFACE v09
+- VALIDADO EN PACK / v09: 45 rutas, 90 pictogramas originales (normal/activo), 64x64. Marcos tech recortados y planos duotonales, color por familia, estado activo oro y etiqueta fija de 3 letras. Contraste visual comprobado en atlas al tamaño lógico de 16 px y 64 px. Tooltip, navegación superior fija, 27 resultados y flechas conservados. Solo 90 PNG propios y descripción del pack cambiados: los 12.107 restantes permanecen idénticos. No hay modificación de plugin, modelos, shaders, GUI nativa ni mundo. Prueba real del cliente pendiente.
+- Fuentes: [Orbitals, Unreal Engine](https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals), [Tales of Arise, Unreal Engine](https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise), [Fortnite, coherencia cel-shaded](https://www.fortnite.com/news/fortnite-simpsons-drop-into-springfield-in-br-and-delulu?lang=es-ES), [Paper: componentes](https://docs.papermc.io/paper/dev/data-component-api/). Referencias de técnica, no assets copiados.
+- DESCARTADO: cambiar la textura de contenedores vanilla para personalizar /menu: afectaría también cofres y otros inventarios. Reconsiderar solo con una implementación de título/font específica y prueba de escala/compatibilidad. El paso actual usa los item_model namespaced existentes, no exige cliente modificado.
+- PENDIENTE: título y pie de página propios, lectura en distintas escalas de GUI y estado seleccionado, previsualización 3D de objetos sin alterar inventarios nativos. 
+- Observación del cliente: el log de 17:20 registra cuatro errores de atlas combinado en modelos de atrezzo del pack local antiguo NekoMC-Furniture-con-Losas.zip, NO en el v08 de laboratorio. No aplicar parche sin reproducir en la base activa.
+
+- VALIDADO: reconstrucción completa v09, 12.198 entradas idénticas byte a byte; únicamente timestamps del ZIP difieren. Navegación Java: 43 rutas funcionales, 15 familias, límites y paginación.
+
+## 24 dic — CEL ARMORY v10
+- VALIDADO EN PACK / v10: 24 iconos de armadura a 64x64 para seis familias (hierro, oro, cobre, diamante, netherita y cota de malla), con ilustración original y anillos diferenciados en la malla. 28 capas de equipamiento humanoide/adulto, bebé, piernas, caballo y nautilus con paleta cel coherente, dimensiones UV y alfa exactas. Conserva silueta lógica de iconos para soporte de trims; modelos, adornos, tintes, mecánicas, mundo y shaders intactos. Inventario y UV antes/después en vista esquemática; prueba real pendiente.
+- Fuentes: [Tales of Arise, dirección de color y sombreado cel](https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise); [Minecraft Java 1.21.2, capas de equipo](https://www.minecraft.net/it-it/article/minecraft-java-edition-1-21-2), [Minecraft 1.21.11, atlas y tintes](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-11). Verificado con definiciones y PNG del cliente 26.4 instalado; no se distribuyen esos recursos nativos.
+- DESCARTADO: aplicar las ilustraciones de placa sin máscara ni respetar trims; prueba muestra 20–26% del área de los adornos quedaría parcialmente fuera de silueta. Se conserva alfa lógico. Reconsiderar solo con rediseño completo de modelos/adornos y QA real.
+- DESCARTADO: reutilizar icono de placa para cota de malla; se implementó motivo original de anillos.
+- PENDIENTE: cuero teñible y overlays, casco de tortuga y otros accesorios, trims y apariencia equipada real; no aplicar transformaciones a tintes sin validar.
+- Revisión 19:26: registros de laboratorio y cliente no muestran sesiones nuevas de v08/v09; no afirmar prueba real ni FPS/TPS.
+
+- VALIDADO: reconstrucción completa v10, 12.226 entradas idénticas byte a byte; únicamente timestamps del ZIP difieren.
+
+## 24 dic — CEL TURBO v11 (sistema, dirección visual anime)
+- VALIDADO COMPILACIÓN Y PRUEBAS PURAS / v11: turbo arcade en Centella MX (24.8 bloques/s vs 11.8 normal), Vórtice X (23.6), Kairo RS (22.4) y Trueno GT (20.4). F con W, 3 s de impulso y 5 s de recarga; liberación de W, freno, impacto y desmontaje cancelan el impulso. Máximo 7 subdivisiones de barrido por tick, reutiliza colisiones existentes y comprobación de chunks cargados. HUD de velocidad/recarga y estela de partículas cian/blancas limitada a tres cada cuatro ticks mientras el turbo está activo. Mantiene IDs, dimensiones, catálogo y mecánicas de los vehículos no deportivos. Prueba real de montaje/teclado/colisiones pendiente; no se inició el juego.
+- Fuentes: [Paper PlayerSwapHandItemsEvent 26.4](https://jd.papermc.io/paper/26.4/org/bukkit/event/player/PlayerSwapHandItemsEvent.html) (evento cancelable de cambio de mano); [Input de Paper](https://jd.papermc.io/paper/26.4/org/bukkit/class-use/Input.html); [controles de Minecraft Java](https://help.minecraft.net/hc/es-mx/articles/360059148111-Hotkeys-in-Minecraft-Java-Edition).
+- DESCARTADO: interceptar la E de abrir inventario como tecla personalizada desde un servidor vanilla. F es el atajo existente de cambiar mano, interceptado únicamente cuando conduce una pieza compatible; fuera de ella se mantiene normal. Permite reasignar manualmente teclas en Minecraft, no obliga a modificar cliente. Reconsiderar E independiente solo si cambia el requisito de cliente vanilla.
+- PENDIENTE: test real de motor de moto y deportivos en carretera plana, freno delante de pared, cambio manual F, subida/bajada de asiento y distancias; ajustar experiencia con pruebas reales y medir TPS, sin prometer resultado de servidor no ensayado.
+- BACKLOG: modelos originales de más motos deportivas, camiones y vehículos de servicios, navegación aérea/marina, colisiones y tamaños, seguridad, iluminación, fauna y sistemas de rol; conservar identidad anime y nombres propios.
+
+- VALIDADO: recompilación pública v11: 92 entradas JAR idénticas byte a byte; los timestamps ZIP difieren.
+
+## 24 dic — v11.1: control Ctrl izquierdo
+- CORRECCIÓN SOLICITADA: E abre inventario/menú; Mike elige Ctrl izquierdo. Se elimina el evento de intercambio de mano F y se utiliza la entrada de esprintar enviada por Minecraft. Verificado en configuración del cliente local que Ctrl izquierdo es sprint, E inventario, F cambio de mano y modo sprint de mantener. Se comprobó en la implementación local 26.4 que KeyboardInput transmite el estado de keySprint en Input y LocalPlayer envía cambios de Input al servidor. Sin modificar configuración del jugador.
+- VALIDADO COMPILACIÓN Y PRUEBAS PURAS: flanco de combinación Ctrl+W (ambos órdenes), mantener no repite, soltar permite nuevo pulso con cooldown, incompatibilidad con S/freno. Dinámicas y límites v11 intactos. Pendiente prueba del nuevo input en montura real. F y E no interceptados por el módulo.
+- PRUEBA REAL V11 / arte v10: Paper activó plugin 19:48:34, jugador conectó y abrió /menu 19:50:33. Cliente cargó pack SHA1 ef7d3883f1029f9b402fc7d8d76200a10ece0a32 19:49:11, Vulkan, atlas bloques 16384x8192x4 a 19:49:14; corrección de mipmaps v08 confirmada en juego. Los cuatro avisos de modelo de atrezzo se produjeron al cargar únicamente el pack local antiguo antes y después de la conexión, no durante la carga del pack del servidor. Prueba específica de turbo Ctrl y aspecto de armaduras pendiente.
+
+- VALIDADO: recompilación pública v11.1: 92 entradas JAR idénticas byte a byte; los timestamps ZIP difieren.
+
+
+## 24/12/2026 · CityWorks v12
+# Checklist de evoluciÃ³n anime Â· v12
+
+- Aceptado: urbanismo por planos, comprobaciÃ³n de bloque anterior y lÃ­mites; nunca pega encima de toda una parcela si existen cambios del jugador.
+- Aceptado: escalera estructural continua, mobiliario propio colocado por el motor original, lÃ¡mparas funcionales, entrada y rutas interiores accesibles; QA de registro de bloques real.
+- Aceptado: Vida Urbana 2.0 con puestos y rutas explÃ­citas, mÃ¡ximo 10 NPCs, sin carga forzada permanente de chunks; sin comercios reales.
+- Descartado: inventar modelos/replicar bloques vanilla y simular muebles con entidades sin su ciclo de vida; reconsiderar Ãºnicamente si el motor real aporta prueba equivalente.
+- Descartado: NPC masivos/aleatorios o rutas que cruzan calzadas; recuperar Ãºnicamente con mediciones de carga y navegaciÃ³n verificable.
+- Pendiente: ejecutar plano en Minecraft, revisar que la segunda comprobaciÃ³n devuelve cero pendientes, geometrÃ­a visual y TPS; comprobar las rutas tras cambios nuevos.
+- Pendiente prÃ³xima revisiÃ³n grÃ¡fica: mantener CEL ARMORY v10, revisar materiales/equipamiento aÃºn no actualizados y calidad cel japonesa limpia. No aceptar una simple capa global de rugosidad, no copiar GTA/cyberpunk visual ni distribuir archivos vanilla.
+
+
+## 24/12/2026 · Vida Urbana 2.1
+# Vida Urbana v2.1 — 24/12/2026
+- Aceptado: personalidad diferenciada por rol, reaccion solo ante agresion directa, retorno a recorrido seguro.
+- Aceptado: espada de Minecraft original del pack ya instalado, display temporal.
+- Conservado: cap 10, rutas y CityWorks v12, pack de servidor automatico, Ctrl+W.
+- Validado offline: 38 checks de rutas + 40 de personalidad y limites, compilacion Paper 26.4.
+- Pendiente: golpe real, animaciones, huida por esquina, limpieza de display y TPS.
+
+
+## 25 dic - CEL GEAR v14
+- VALIDADO EN PACK: 12 iconos de equipo a 64x64, 11 capas equipadas de cuero, caballo, caparazon y alas; color multiplicativo neutral y mascara logica exacta, UV intacto. 24 entradas cambiadas; 12237 total. Overlay vacio de pechera de cuero preservado (confirmado fuente nativa 26.4).
+- Fuentes: https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-11 ; https://www.minecraft.net/es-mx/article/minecraft-java-edition-1-21-2 ; https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise . Definiciones de tinte verificadas de cliente 26.4 local. No distribuir texturas derivadas del cliente; solo algoritmo original.
+- DESCARTADO: modificar modelos/mascaras o rellenar overlay intencionalmente vacio; se reconsideraria con pruebas de trims y tintes reales.
+- PENDIENTE: contraste de tintes en juego, capa equipada y alas; UI titulo/pie, colisiones y fauna. No cambiar shaders por defectos graficos no reproducidos. Pack servidor v10 activo; v14 preparado aparte.
+
+- VALIDADO: reconstruccion completa 12237 entradas identicas byte a byte; solo difieren marcas de tiempo ZIP.
+
+## 25 dic - Vida Urbana 2.2 v15
+- VALIDADO OFFLINE: el punto medio exclusivo descartaba rutas cuyos extremos estaban cerca. Selector geometrico en todas las celdas de rutas autorizadas, 12 bloques preferidos, 3-44 limites, 7 de separacion, puestos fijos y mundos distintos aislados. Carga de chunks no forzada, limite global y por rol conservados. 2731 comprobaciones de seleccion y regresiones 38+40, compilacion Paper 26.4 Java 25.
+- Fuentes: https://docs.papermc.io/paper/dev/entity-pathfinder/ ; https://jd.papermc.io/paper/26.4/com/destroystokyo/paper/entity/Pathfinder.html ; API local. No alterar shaders ni equipo v14.
+- DESCARTADO: aumentar cap de NPC o crear rutas aleatorias para solucionar despoblacion; reconsiderar solo con perfil TPS y rutas certificadas.
+- PENDIENTE: confirmar apariciones y distancias en juego, reacciones, carga v14 y TPS. En siguiente revision priorizar un salto grafico de ambiente/materiales o colisiones con evidencia.
+
+## 25 dic - CEL PANTRY v16
+- VALIDADO EN PACK: 17 ilustraciones originales a 64x64 de alimentos; contorno y dos planos de sombra, prueba visual de 16px, siluetas reconocibles, modelos item/generated nativos intactos; manzana encantada comparte manzana dorada y conserva glint. 18 entradas cambiadas, 12237 total. No se cambian shaders, modelos, atlas ni IDs.
+- Fuentes: https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-11 ; https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals ; https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise . Definiciones de items verificadas del cliente local Java 26.4.
+- DESCARTADO: aplicar el estilo via un filtro global de ruido; arte original por familia con detalle que sigue legible a 16px.
+- PENDIENTE: inventario y extruido en mano, FPS/TPS, carga v14/v15/v16 real; restantes items y entorno, colisiones.
+
+- VALIDADO: 12237 entradas de reconstruccion identicas byte a byte; los contenedores ZIP difieren por marcas de tiempo.
+
+## 25 dic - Colisiones auxiliares v17
+- VALIDADO OFFLINE: registro vigente independiente de entidades cargadas, retiro explicito persistente de UUID de proxy + propietario, limpieza de sobrantes cuando propietario cargado no los reconoce; epoch reset conserva muebles. Opt-in, cap original y perfiles intactos. 801 pruebas de registro, compilacion Paper 26.4, 99 entradas ajenas identicas.
+- Fuentes: https://docs.papermc.io/paper/dev/pdc/ ; https://jd.papermc.io/paper/26.4/org/bukkit/event/world/EntitiesLoadEvent.html ; https://jd.papermc.io/paper/26.4/org/bukkit/Bukkit.html . API local y analisis de CollisionEngine.
+- DESCARTADO: interpretar ausencia de propietario como borrado; puede estar descargado. No aplicar colision masiva ni activar automaticas sin prueba real. Tampoco tocar shaders por error sin reproducir.
+- PENDIENTE: colision fisica y carga/descarga reales en laboratorio; comprobar pack y FPS/TPS, continuar arte de objetos/ambiente.
+
+- VALIDADO: recompilacion de la fuente publica produce JAR byte a byte identico.
+
+## 25 dic - CEL BISTRO v18
+- VALIDADO EN PACK: 22 iconos originales mas (pescado, pollo, conejo, cordero, huevos en tres variantes, cuencos/guisos, miel, alga). 39 iconos culinarios junto a v16. Contorno selectivo y tres valores, prueba de silueta 16px. 23 entradas cambiadas, 12237 total; resto byte a byte intacto. Definiciones y modelos item/generated de Java 26.4 intactos, incluido display de cabeza del bacalao.
+- Fuentes: https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-5 (huevos marron y azul, con variantes propias); https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals (capas de cel y contraste); inspeccion local de modelos 26.4.
+- DESCARTADO: convertir huevos de tres variantes en un unico icono o modificar modelos especiales para acomodar arte; reconsiderar solo con compatibilidad demostrada.
+- PENDIENTE: inventario/mano en juego, comprobar carga v18 y colisiones v17, no repetir familias culinarias; priorizar cielo/ambiente o materiales, efectos no invasivos, sin cambios de mundo. Logs sin actividad de juego nueva.
+
+- VALIDADO: 12237 entradas de reconstruccion identicas byte a byte; los contenedores ZIP difieren por marcas de tiempo.
+
+## 25 dic - CEL BREEZE v19
+- VALIDADO EN PACK: separar las particulas ambientales de hojas del filtro inicial de v07 y redibujar 48 sprites originales (seis familias). Tamaño 30x30 multiplo de 3/5; área alfa, centro y media de color acotados; tinte multiplicativo gris neutro exacto para follaje genérico. Se verifican definiciones de partículas de Java 26.4 y se preservan intactas, incluidas las variaciones de color. Cero partículas nuevas, sin cambios de simulación, shaders ni mundo.
+- Fuentes: https://feedback.minecraft.net/hc/en-us/articles/35298208390797-Minecraft-Java-Edition-1-21-5-Spring-to-Life y https://feedback.minecraft.net/hc/en-us/articles/48913133328013-Minecraft-Java-Edition-26-3 (hojas de álamos por color); https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals (arte cel de objetos y efectos). Cliente oficial 26.4 SHA1 4c2bf9e253762186ec9d85a4583ace96caa2a82e del manifiesto Mojang, solo para QA.
+- DESCARTADO: cambiar frecuencia, física, opacidad extrema, tamaño de quads o shaders para forzar efecto; reconsideración solo con prueba de campo y perfil de rendimiento. Mantener separada la causa de transparencia de chunks.
+- PENDIENTE: prueba real de atlas de partículas, contraste del bioma y apariencia a distancia. PC principal desconectado; lanzador acumulativo Windows pendiente de verificación local sobre su pack v18. Publicación de fuente reproducible desde nube autorizada.
+
+- VALIDADO: 49 entradas modificadas (48 PNG y pack.mcmeta); las 12237 entradas de la reconstrucción Linux coinciden byte a byte con parche incremental Linux. Entorno y hashes registrados; no se afirma equivalencia binaria con Windows. Aumento teórico de RGBA de 156672 bytes sin padding del atlas. Sin cambios de definiciones ni mundo.
+
+## 25 dic - PackDelivery v20
+- VALIDADO OFFLINE: módulo independiente de entrega del pack para servidor, con ZIP/CRC/formato 104.0, hashes SHA256/SHA1, preparación privada reversible, actualización exclusiva de SHA1 y require-resource-pack, protección de puertos y bloqueo, rechazo de cambios externos, rollback de estado conocido, verificación GET de bytes y aviso URL loopback. 43 pruebas sintéticas Linux, sin necesitar servidor Minecraft. Preserva el generador v19 y plugins v17/v15 íntegros.
+- Fuentes: https://docs.papermc.io/paper/reference/server-properties/ ; https://docs.papermc.io/adventure/resource-pack/ ; https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4 (104.0) ; https://feedback.minecraft.net/hc/en-us/articles/39966147272589-Minecraft-Java-Edition-1-21-9-The-Copper-Age (min/max formato moderno).
+- DESCARTADO: obligar al jugador a copiar ZIP, aceptar HEAD como prueba del archivo servido, cambiar URL a un servicio público sin permiso, o sustituir pack cuando servidor está activo. No extraer ZIP desconocidos; solo validar.
+- PENDIENTE: Windows, puesta en marcha manual, descarga y aplicación real cliente; no afirmar disponibilidad remota ni FPS/TPS. Mantener el lanzamiento existente hasta QA local. Una interrupción abrupta entre sustituciones exige revisión de lock y recuperación explícita; no borrar bloqueos ni restaurar cambios ajenos automáticamente.
+
+- VALIDADO: prueba CLI completa sobre copia desechable del pack base original (9048 entradas) y v19 reconstruido (12237 entradas, 36092906 bytes); 8 pasos, incluida negativa sin confirmación, rollback y GET exacto. Sin Paper, Minecraft ni cambios de mundo.
+
+## v21 · CEL GRIP
+- [x] 7 axes, 7 hoes corrected relative to native grip-axis blade orientation.
+- [x] 36 original tool icons binary alpha; 21 unrelated weapon-state assets unchanged.
+- [x] All 12,237 entries preserved; 37 changed including metadata. No model or world changes.
+- [ ] Verify first-person, third-person and offhand in actual game.
+
+## v22 - CEL ROAD
+- [x] Restaurado exclusivamente el enlace de losa petrificada doble seca al modelo original de asfalto.
+- [x] Seis estados auditados; cinco intactos; ninguna textura o modelo nativo modificado.
+- [x] 12.238 entradas identicas al aplicar sobre ambas bases v21 reconstruidas y entrega CLI PASS.
+- [ ] Verificar aspecto en cliente tras arranque manual.
