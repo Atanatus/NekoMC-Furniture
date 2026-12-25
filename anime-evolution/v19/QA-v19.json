@@ -1,0 +1,928 @@
+{
+  "status": "PASS",
+  "ambient_leaf_sprites": 48,
+  "particle_families": 6,
+  "original_art": true,
+  "native_particles_unchanged": true,
+  "biome_tint_neutral": true,
+  "entries_changed": 49,
+  "total_entries": 12237,
+  "pack_sha256": "0ccaca831012b5a0804606560068d4851d21c34dabaf00bcccd96613ed08fe98",
+  "pack_sha1": "00299279aaed4bdc8eeb39c56397c9aab939072f",
+  "world_changes": 0,
+  "runtime_validation": "pending client atlas and appearance",
+  "sprites": [
+    {
+      "id": "leaf_0",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.7,
+        116.7,
+        116.7
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_0",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        112.8,
+        116.9,
+        109.8
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.8,
+        116.8,
+        116.8
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        113.0,
+        117.0,
+        109.9
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.7,
+        116.7,
+        116.7
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        112.8,
+        116.9,
+        109.8
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.8,
+        116.8,
+        116.8
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        113.0,
+        117.0,
+        109.9
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.5,
+        100.5,
+        100.5
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.6,
+        100.7,
+        93.6
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_5",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.6,
+        100.6,
+        100.6
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_5",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.7,
+        100.8,
+        93.7
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_6",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.5,
+        100.5,
+        100.5
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_6",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.6,
+        100.7,
+        93.6
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_7",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.6,
+        100.6,
+        100.6
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_7",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.7,
+        100.8,
+        93.7
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_8",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_8",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.4,
+        85.5,
+        78.4
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "leaf_9",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_9",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.5,
+        85.6,
+        78.5
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "leaf_10",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_10",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.4,
+        85.5,
+        78.4
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "leaf_11",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_11",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.5,
+        85.6,
+        78.5
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "cherry_0",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.9,
+        172.1,
+        207.7
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        225.1,
+        146.8,
+        188.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        216.0,
+        121.7,
+        173.0
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "cherry_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.3,
+        170.0,
+        206.2
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        224.6,
+        145.6,
+        187.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_5",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        214.6,
+        120.4,
+        171.5
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "cherry_6",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.9,
+        172.1,
+        207.7
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_7",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        225.1,
+        146.8,
+        188.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_8",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        216.0,
+        121.7,
+        173.0
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "cherry_9",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.3,
+        170.0,
+        206.2
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_10",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        224.6,
+        145.6,
+        187.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_11",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        214.6,
+        120.4,
+        171.5
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "red_poplar_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.9,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "red_poplar_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.8,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "red_poplar_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.9,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "red_poplar_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.8,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "orange_poplar_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.3,
+        43.9
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "orange_poplar_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.4,
+        43.8
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "orange_poplar_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.3,
+        43.9
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "orange_poplar_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.4,
+        43.8
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "yellow_poplar_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.4,
+        150.8,
+        54.0
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    },
+    {
+      "id": "yellow_poplar_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.3,
+        150.8,
+        53.9
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    },
+    {
+      "id": "yellow_poplar_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.4,
+        150.8,
+        54.0
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    },
+    {
+      "id": "yellow_poplar_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.3,
+        150.8,
+        53.9
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    }
+  ]
+}
