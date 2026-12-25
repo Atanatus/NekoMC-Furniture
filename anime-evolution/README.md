@@ -44,3 +44,7 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL MINERAL v27
 24 original mineral/resource icons and generic selective-removal source; [guide](v27/README.md), [QA](v27/BUILD-QA.json), [art](v27/Vista-Cel-Mineral-v27.png). See latest release for full reproducible source.
+
+
+## CEL ARCHITECTURE v28
+24 original wood, brick, tile and stone surfaces; [guide](v28/README.md), [art](v28/Vista-Cel-Architecture-v28.png), [QA](v28/BUILD-QA.json), [Verificar Obra](v28/verificar-obra/README.md). Full v27 fresh build confirmed. See latest release for full reproducible source.

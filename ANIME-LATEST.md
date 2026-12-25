@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL ARCHITECTURE v28**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v28
+- [Guide](anime-evolution/v28/README.md) | [Original art](anime-evolution/v28/Vista-Cel-Architecture-v28.png) | [QA](anime-evolution/v28/BUILD-QA.json) | [Verificar Obra](anime-evolution/v28/verificar-obra/README.md): 24 original coordinated architectural textures, 12,492 entries verified across incremental builds and offline plan guard with 17 tests. Full fresh v27 Linux build validated; v28 runtime pending.
+
 - **CEL MINERAL v27**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v27
 - [Guide](anime-evolution/v27/README.md) | [Original art](anime-evolution/v27/Vista-Cel-Mineral-v27.png) | [QA](anime-evolution/v27/BUILD-QA.json) | [Selective parcel removal](anime-evolution/v27/retirada/README.md): 24 original mineral icons, 12,492 entries verified across incremental builds; 137/137 roots removed in one live guarded operation. Client v27 pending.
 

@@ -1,0 +1,22 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "version": "v28",
+  "catalog_sha256": "8b92a3dcb79615b9c3d0b544eaf10d27af5b1290a84002ef20a02f2806e1e118",
+  "catalog_entries": 513,
+  "adapter_eligible": 321,
+  "adapter_excluded": 192,
+  "synthetic_test_methods": 17,
+  "synthetic_failed": 0,
+  "local_plan_count": 21,
+  "local_static_pass": 15,
+  "local_static_fail": 6,
+  "local_block_rows": 92,
+  "local_furniture_rows": 1317,
+  "local_issue_counts": {
+    "CHUNK_CAP": 3,
+    "ADAPTER_REJECT": 6
+  },
+  "runtime_review_required": true,
+  "runtime_execution_performed": false,
+  "active_server_config_world_modified": false
+}
