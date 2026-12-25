@@ -140,3 +140,11 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - PENDIENTE: inventario/mano en juego, comprobar carga v18 y colisiones v17, no repetir familias culinarias; priorizar cielo/ambiente o materiales, efectos no invasivos, sin cambios de mundo. Logs sin actividad de juego nueva.
 
 - VALIDADO: 12237 entradas de reconstruccion identicas byte a byte; los contenedores ZIP difieren por marcas de tiempo.
+
+## 25 dic - CEL BREEZE v19
+- VALIDADO EN PACK: separar las particulas ambientales de hojas del filtro inicial de v07 y redibujar 48 sprites originales (seis familias). Tamaño 30x30 multiplo de 3/5; área alfa, centro y media de color acotados; tinte multiplicativo gris neutro exacto para follaje genérico. Se verifican definiciones de partículas de Java 26.4 y se preservan intactas, incluidas las variaciones de color. Cero partículas nuevas, sin cambios de simulación, shaders ni mundo.
+- Fuentes: https://feedback.minecraft.net/hc/en-us/articles/35298208390797-Minecraft-Java-Edition-1-21-5-Spring-to-Life y https://feedback.minecraft.net/hc/en-us/articles/48913133328013-Minecraft-Java-Edition-26-3 (hojas de álamos por color); https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals (arte cel de objetos y efectos). Cliente oficial 26.4 SHA1 4c2bf9e253762186ec9d85a4583ace96caa2a82e del manifiesto Mojang, solo para QA.
+- DESCARTADO: cambiar frecuencia, física, opacidad extrema, tamaño de quads o shaders para forzar efecto; reconsideración solo con prueba de campo y perfil de rendimiento. Mantener separada la causa de transparencia de chunks.
+- PENDIENTE: prueba real de atlas de partículas, contraste del bioma y apariencia a distancia. PC principal desconectado; lanzador acumulativo Windows pendiente de verificación local sobre su pack v18. Publicación de fuente reproducible desde nube autorizada.
+
+- VALIDADO: 49 entradas modificadas (48 PNG y pack.mcmeta); las 12237 entradas de la reconstrucción Linux coinciden byte a byte con parche incremental Linux. Entorno y hashes registrados; no se afirma equivalencia binaria con Windows. Aumento teórico de RGBA de 156672 bytes sin padding del atlas. Sin cambios de definiciones ni mundo.
