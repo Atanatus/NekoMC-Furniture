@@ -1,6 +1,8 @@
 # Ultima version publica - NekoMC anime
 
-- **CEL BREEZE v19**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v19
+- **PackDelivery v20**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v20
+- [Guía](anime-evolution/v20/README.md) | [QA](anime-evolution/v20/QA-v20.json): 43 pruebas, CLI con pack v19 real, entrega reversible y GET de bytes. Windows pendiente.
+- CEL BREEZE v19: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v19
 - [Vista original](anime-evolution/v19/Vista-Breeze-v19.png) y [guía](anime-evolution/v19/README.md): 48 sprites ambientales, seis familias; tinte y definiciones originales conservados.
 - [QA de reconstrucción](anime-evolution/v19/BUILD-QA.json): 12237 entradas idénticas en reconstrucción Linux, atlas en juego pendiente.
 - CEL BISTRO v18: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v18
