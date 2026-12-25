@@ -148,3 +148,11 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - PENDIENTE: prueba real de atlas de partículas, contraste del bioma y apariencia a distancia. PC principal desconectado; lanzador acumulativo Windows pendiente de verificación local sobre su pack v18. Publicación de fuente reproducible desde nube autorizada.
 
 - VALIDADO: 49 entradas modificadas (48 PNG y pack.mcmeta); las 12237 entradas de la reconstrucción Linux coinciden byte a byte con parche incremental Linux. Entorno y hashes registrados; no se afirma equivalencia binaria con Windows. Aumento teórico de RGBA de 156672 bytes sin padding del atlas. Sin cambios de definiciones ni mundo.
+
+## 25 dic - PackDelivery v20
+- VALIDADO OFFLINE: módulo independiente de entrega del pack para servidor, con ZIP/CRC/formato 104.0, hashes SHA256/SHA1, preparación privada reversible, actualización exclusiva de SHA1 y require-resource-pack, protección de puertos y bloqueo, rechazo de cambios externos, rollback de estado conocido, verificación GET de bytes y aviso URL loopback. 43 pruebas sintéticas Linux, sin necesitar servidor Minecraft. Preserva el generador v19 y plugins v17/v15 íntegros.
+- Fuentes: https://docs.papermc.io/paper/reference/server-properties/ ; https://docs.papermc.io/adventure/resource-pack/ ; https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4 (104.0) ; https://feedback.minecraft.net/hc/en-us/articles/39966147272589-Minecraft-Java-Edition-1-21-9-The-Copper-Age (min/max formato moderno).
+- DESCARTADO: obligar al jugador a copiar ZIP, aceptar HEAD como prueba del archivo servido, cambiar URL a un servicio público sin permiso, o sustituir pack cuando servidor está activo. No extraer ZIP desconocidos; solo validar.
+- PENDIENTE: Windows, puesta en marcha manual, descarga y aplicación real cliente; no afirmar disponibilidad remota ni FPS/TPS. Mantener el lanzamiento existente hasta QA local. Una interrupción abrupta entre sustituciones exige revisión de lock y recuperación explícita; no borrar bloqueos ni restaurar cambios ajenos automáticamente.
+
+- VALIDADO: prueba CLI completa sobre copia desechable del pack base original (9048 entradas) y v19 reconstruido (12237 entradas, 36092906 bytes); 8 pasos, incluida negativa sin confirmación, rollback y GET exacto. Sin Paper, Minecraft ni cambios de mundo.
