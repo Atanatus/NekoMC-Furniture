@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "food_icons": 17,
+  "original_art": true,
+  "models_unchanged": true,
+  "native_ids_preserved": true,
+  "entries_changed": 18,
+  "total_entries": 12237,
+  "pack_sha256": "03412a598ca2a239b9eb2c9724250867011be4b7b00a826fc49b730ee54f5ca6",
+  "pack_sha1": "8434e12b441ca9587705d9e081ce49a78805dd6e",
+  "world_changes": 0,
+  "runtime_validation": "pending client",
+  "icons": [
+    {
+      "id": "apple",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.519
+    },
+    {
+      "id": "golden_apple",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.519
+    },
+    {
+      "id": "bread",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.459
+    },
+    {
+      "id": "carrot",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.338
+    },
+    {
+      "id": "golden_carrot",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.338
+    },
+    {
+      "id": "potato",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.406
+    },
+    {
+      "id": "baked_potato",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.406
+    },
+    {
+      "id": "beetroot",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.398
+    },
+    {
+      "id": "cookie",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.478
+    },
+    {
+      "id": "melon_slice",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.428
+    },
+    {
+      "id": "pumpkin_pie",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.375
+    },
+    {
+      "id": "sweet_berries",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.372
+    },
+    {
+      "id": "glow_berries",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.372
+    },
+    {
+      "id": "beef",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.47
+    },
+    {
+      "id": "cooked_beef",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.47
+    },
+    {
+      "id": "porkchop",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.47
+    },
+    {
+      "id": "cooked_porkchop",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.47
+    }
+  ]
+}

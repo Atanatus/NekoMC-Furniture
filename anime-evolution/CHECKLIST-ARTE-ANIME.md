@@ -116,3 +116,11 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - Fuentes: https://docs.papermc.io/paper/dev/entity-pathfinder/ ; https://jd.papermc.io/paper/26.4/com/destroystokyo/paper/entity/Pathfinder.html ; API local. No alterar shaders ni equipo v14.
 - DESCARTADO: aumentar cap de NPC o crear rutas aleatorias para solucionar despoblacion; reconsiderar solo con perfil TPS y rutas certificadas.
 - PENDIENTE: confirmar apariciones y distancias en juego, reacciones, carga v14 y TPS. En siguiente revision priorizar un salto grafico de ambiente/materiales o colisiones con evidencia.
+
+## 25 dic - CEL PANTRY v16
+- VALIDADO EN PACK: 17 ilustraciones originales a 64x64 de alimentos; contorno y dos planos de sombra, prueba visual de 16px, siluetas reconocibles, modelos item/generated nativos intactos; manzana encantada comparte manzana dorada y conserva glint. 18 entradas cambiadas, 12237 total. No se cambian shaders, modelos, atlas ni IDs.
+- Fuentes: https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-11 ; https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals ; https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise . Definiciones de items verificadas del cliente local Java 26.4.
+- DESCARTADO: aplicar el estilo via un filtro global de ruido; arte original por familia con detalle que sigue legible a 16px.
+- PENDIENTE: inventario y extruido en mano, FPS/TPS, carga v14/v15/v16 real; restantes items y entorno, colisiones.
+
+- VALIDADO: 12237 entradas de reconstruccion identicas byte a byte; los contenedores ZIP difieren por marcas de tiempo.

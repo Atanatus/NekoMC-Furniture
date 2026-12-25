@@ -1,0 +1,3 @@
+# CEL PANTRY v16
+17 iconos originales 64x64: frutas, tuberculos, pan, galleta, tarta, bayas y carnes crudas/cocinadas. Ilustracion de contorno y planos de sombra con trazado vectorial original; el generador no usa los pixeles originales. Conserva IDs, definiciones, modelos, glint de manzana encantada, atlas y todos los recursos restantes. Modelos item/generated verificados localmente. Previsualizacion original incluida (no captura del juego).
+Reconstruir desde Java 26.4 local con Construir-Anime.py en la raiz. Entrega automatica por servidor con SHA1 actualizado. Vida Urbana 2.2 y CityWorks permanecen sin cambios. No se distribuye el pack compilado a partir del cliente. Prueba real de los iconos en inventario/mano pendiente.
