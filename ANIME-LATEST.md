@@ -1,6 +1,9 @@
 # Ultima version publica - NekoMC anime
 
-- **CEL BISTRO v18**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v18
+- **CEL BREEZE v19**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v19
+- [Vista original](anime-evolution/v19/Vista-Breeze-v19.png) y [guía](anime-evolution/v19/README.md): 48 sprites ambientales, seis familias; tinte y definiciones originales conservados.
+- [QA de reconstrucción](anime-evolution/v19/BUILD-QA.json): 12237 entradas idénticas en reconstrucción Linux, atlas en juego pendiente.
+- CEL BISTRO v18: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v18
 - [Vista original](anime-evolution/v18/Vista-Bistro-v18.png) y [guia](anime-evolution/v18/README.md): 22 iconos culinarios nuevos, 39 acumulados.
 - [QA de reconstruccion](anime-evolution/v18/BUILD-QA.json): 12237 entradas identicas; modelos intactos.
 - Colisiones auxiliares v17: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v17
