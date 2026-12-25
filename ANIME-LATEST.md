@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL ATLAS v26**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v26
+- [Guide](anime-evolution/v26/README.md) | [QA](anime-evolution/v26/BUILD-QA.json): exact atlas path repair of 26 original furniture models, 54 unchanged PNGs copied, all prior assets preserved; runtime client confirmation pending.
+
 - **CEL COMPLEX v25**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v25
 - [Guide](anime-evolution/v25/README.md) | [QA](anime-evolution/v25/BUILD-QA.json): 200 original assets and isolated server systems, validated offline; optional cinema client probe is experimental.
 

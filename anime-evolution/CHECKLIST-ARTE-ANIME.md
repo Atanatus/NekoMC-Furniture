@@ -188,3 +188,9 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [x] Six server modules compiled for Paper 26.4; furniture, outfits, lighting, multistop elevator, session protocol and commerce/interaction tests offline.
 - [x] Eight synthetic and eight real-artifact transaction fixture results, rollback verified.
 - [ ] Runtime client visuals, physical movement, interactions and installer user launch. Cinema browser and GPU surface prototype NOT operational, optional future module only. Cart inventory, escalator standing pose and actual RGB lighting remain future tasks.
+
+## v26 — CEL ATLAS
+- [x] Root cause identified from 26 actual client missing-texture warnings; 143 model references outside block atlas.
+- [x] All 54 source PNGs preserved and copied byte-for-byte; only 26 model texture mappings changed, plus pack description. 3,614 direct references checked.
+- [x] 12,492 entries compared across independent v26 results; no content differences. No plugin, native art, or world changes.
+- [ ] Full v02-v26 rebuild, actual Minecraft client rendering, visuals, gameplay and remote pack delivery pending.

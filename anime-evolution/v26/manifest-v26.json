@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "pack": {
+    "source": "NekoMC-Cel-Atlas-v26-balanced.zip",
+    "sha256": "1d7548a06414064a5cc3ff86e31ea4c1764624aae51313f5a873a8534fe58965",
+    "allowed_old": [
+      "d18c478606b4a8e1a76c541292c958cbb584585f8c7ac76d065831061ebc0cb6"
+    ]
+  },
+  "plugins": []
+}
