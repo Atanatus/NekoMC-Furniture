@@ -1,0 +1,508 @@
+{
+  "status": "PASS",
+  "original_textures": 36,
+  "native_textures": 27,
+  "custom_textures": 9,
+  "total_entries": 12238,
+  "entries_changed": 37,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "road_binding_preserved": true,
+  "glass_alpha_exact": true,
+  "grass_tint_neutral": true,
+  "world_changes": 0,
+  "pack_sha256": "e562edbc724c5628b1198e620089d9bbbb78ae872112b95e9f4ce46d5af371cf",
+  "pack_sha1": "9efa25f0979af6c64eb2d2b6ea09a9ee968678bb",
+  "runtime_validation": "pending client",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/block/stone_bricks.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/smooth_stone.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/polished_andesite.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/polished_diorite.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/quartz_block_bottom.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/quartz_block_side.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/quartz_block_top.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/quartz_pillar_side.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/quartz_pillar_top.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/sandstone.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/sandstone_top.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/sandstone_bottom.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/cut_sandstone.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/dark_oak_planks.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/white_concrete.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/polished_blackstone.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/grass_block_top.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/gray_stained_glass.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/green_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/light_gray_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/brown_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/cyan_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/red_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/yellow_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/blue_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/minecraft/textures/block/orange_terracotta.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/asfalto_portuario.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/botanica/seto_muro.png",
+      "old_size": [
+        64,
+        128
+      ],
+      "new_size": [
+        64,
+        128
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/leaf.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/leafdark.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/leaflight.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/bark.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/barkdark.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/barklight.png",
+      "old_size": [
+        16,
+        16
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    },
+    {
+      "name": "assets/nekomc/textures/block/vegetacion/vege_mat_cesped_corto.png",
+      "old_size": [
+        64,
+        64
+      ],
+      "new_size": [
+        64,
+        64
+      ],
+      "alpha_preserved": true,
+      "original_art": true
+    }
+  ],
+  "entries_compared": 12238,
+  "differing_content_entries": 0,
+  "rebuild_method": "v23 applied independently on two validated v22 Windows pack containers, including the previous independent rebuilt baseline; full V02 through V23 rerun not performed",
+  "rebuilt_pack_sha256": "b9752164898ac906e2bc94310387c01c018f182887547dc75efa29d8b235e69a",
+  "pack_delivery": {
+    "windows_synthetic_tests": 44,
+    "passed": 42,
+    "skipped_windows_symlink_privilege": 2,
+    "raw_zip_path_fixture_cases": 3,
+    "cli_results": [
+      "PASS",
+      "READY",
+      "FAIL",
+      "INSTALLED",
+      "PASS",
+      "RESTORED",
+      "INSTALLED",
+      "PASS"
+    ],
+    "pack_delivery_sha256": "fbe4c930d40f3c4e1551293c1b449954fe720cce41f5050276b2e46176844901"
+  }
+}

@@ -168,3 +168,10 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [x] Seis estados auditados; cinco intactos; ninguna textura o modelo nativo modificado.
 - [x] 12.238 entradas identicas al aplicar sobre ambas bases v21 reconstruidas y entrega CLI PASS.
 - [ ] Verificar aspecto en cliente tras arranque manual.
+
+## v23 - CEL CITY
+- [x] 36 original urban/vegetation textures with controlled contrast, 27 native paths and 9 NekoMC paths.
+- [x] All 12,238 entries preserved; 37 changed, no model/blockstate or gameplay changes. Asphalt carrier maintained, glass alpha exact, grass tint neutral.
+- [x] v23 independent application to two verified v22 bases, zero differing entries. Full fresh cumulative build not rerun this cycle.
+- [x] PackDelivery raw ZIP-name checks; 42 Windows tests passed, two privileged symlink tests skipped; eight actual-pack CLI fixture results.
+- [ ] Verify actual client art, runtime and performance. Continue coherent anime treatment of remaining environment and characters.

@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL CITY v23**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v23
+- [Guide](anime-evolution/v23/README.md) | [Original art](anime-evolution/v23/Vista-City-v23.png) | [QA](anime-evolution/v23/BUILD-QA.json): 36 original city materials, trees and hedge textures; PackDelivery raw ZIP-name checks and local CLI fixture verified.
+
 - **CEL ROAD v22**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v22
 - [Guia](anime-evolution/v22/README.md) | [QA](anime-evolution/v22/BUILD-QA.json): asfalto restablecido, solo un estado de losa cambia de modelo, otros cinco intactos, 12.238 entradas verificadas. Sin cambios de mundo; entrega local CLI comprobada.
 - **CEL GRIP v21**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v21
