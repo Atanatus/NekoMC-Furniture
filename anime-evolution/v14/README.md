@@ -1,0 +1,4 @@
+# CEL GEAR v14 - 25 diciembre 2026
+Arte acumulativo: 12 iconos de cuero, caparazon y elitros a 64x64, 11 capas equipadas originales de acabado cel. Mantiene los colores por tinte porque los pixeles base son neutros; capas decorativas separadas, UV y mascara alfa exactas. El overlay de la pechera de cuero es originalmente vacio y se conserva. Los modelos, trims, shaders, IDs, mundo, funcionalidad y plugins de v13 permanecen intactos.
+Construir desde el cliente Java 26.4 local con el script Construir-Anime.py de la raiz. No se distribuye el ZIP de recursos resultante ni material nativo. Configurar su entrega por el servidor con URL accesible y SHA1 del ZIP generado, require-resource-pack=true; el jugador no instala manualmente nada. Reiniciar manualmente el servidor solamente cuando corresponda.
+QA local: 12237 entradas, 24 cambios (23 texturas, metadato). Prueba real de los tintes y equipo en cliente pendiente.

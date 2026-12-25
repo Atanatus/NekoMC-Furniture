@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "native_block_png": 1322,
+  "creature_textures": 444,
+  "tool_icons": 36,
+  "menu_icons": 90,
+  "armor_icons": 24,
+  "equipment_layers": 28,
+  "changed_entries_from_v09": 53,
+  "original_pack_sha256": "0764e086adfa841021a59e5316d68985fa74643a04c32df3a3c830406b58ad9e",
+  "rebuilt_pack_sha256": "f7162986b736404eaea47457d605eac3f81a36e6ab1c650744ce32e330fdbd5f",
+  "entries_compared": 12226,
+  "missing_entries": 0,
+  "extra_entries": 0,
+  "differing_content_entries": 0,
+  "world_changes": 0,
+  "actual_v10_gameplay": "PENDING",
+  "latest_system_v12": {
+    "status": "PASS",
+    "catalog_v12_sha256": "b3b0564f09054149335cbe0542bfa5fc705e66342212a7bb8c6623832fa38fb0",
+    "vida_v2_sha256": "c4f6351d444af368baf4070cf0deec451f1d6782c20083dd4ab7649686c1ce2f",
+    "catalog_baseline_sha256": "fca4b8a0322e9b2ccf16f5478b888a01ada872ac1f12ea89ae36d16e119610d4",
+    "catalog_resource_entries_preserved": 75,
+    "original_model_catalog_unchanged": true,
+    "graphics_pack": "CEL ARMORY v10",
+    "native_state_validation": {
+      "plans": 10,
+      "block_edits": 2968,
+      "pieces": 234,
+      "distinct_states": 32,
+      "result": "PASS"
+    },
+    "npc_route_validation": {
+      "routes": 20,
+      "adjusted_after_interiors": 3,
+      "checks": 40,
+      "cap": 10
+    },
+    "world_mutations": 0,
+    "runtime": "pending manual validation"
+  },
+  "latest_system_v13": {
+    "status": "PASS",
+    "plugin_version": "2.1.0",
+    "paper": "26.4",
+    "java": "25",
+    "route_checks": 38,
+    "reaction_checks": 40,
+    "global_cap": 10,
+    "peasant_profiles_percent": {
+      "flee": 60,
+      "defend": 30,
+      "armed": 10
+    },
+    "max_attacks_per_reaction": 4,
+    "runtime": "PENDING manual in-game validation",
+    "world_mutations": 0,
+    "pack_changes": 0,
+    "sha256": {
+      "Vida.java": "d1423f5c5ac5eb1ca1c13d797189a581caf7f47ab1c68a00f4e089307d789f22",
+      "ReactionPlan.java": "e7a0ea17eaf024347b03c09b5bdb64257d466d24728389a824cac57bf0641a97",
+      "RoutePlan.java": "459cfc75e8165ea03a48f74ed9a4d92dc4bbd4057601935ff6bcc32b5d2d2a94",
+      "ProbeRoutes.java": "a183408f703bde140faae2bab2001f68e0eb7a8403f984b82a198ccd7f31ff97",
+      "ProbeReactions.java": "bd6d90d3958d4fdce74fd1b9a99b4c192f0a51d3a6d62d31d7f9b2e8f2bb7153",
+      "Construir-Vida.ps1": "0546996d55a2d95c1395dde664f25e03e0d7c34066a99323a12a982a0aedfa4f",
+      "README.md": "ff0816224ae5e4f53580a293b19d95bf7cafdff51396967311776a1495c7ca61",
+      "plugin.yml": "c8093bd03ad405c411785c2844a598042675a35f439c9261404d930f640c3b54",
+      "routes.csv": "d85286d5dd047053cc96e39c8689102bb4a02cba6051008890f0350c2c2052b6",
+      "NekoMCVida-2.1.0.jar": "fad5fe858bae295e99c2c7cb0415c6de7898eaca3e1f4a63afbaec2d6afedca2"
+    }
+  },
+  "latest_graphics_v14": {
+    "status": "PASS",
+    "icon_count": 12,
+    "equipment_layers": 11,
+    "entries_compared": 12237,
+    "differing_content_entries": 0,
+    "pack_sha256": "6b15f0e4e4e8622fca37293030648a6d7e7f68f623eddca4d6e70be53eba8c45",
+    "rebuilt_pack_sha256": "21575cf412f98d125706c568a1e35f7c2f1e663468d48b60f8b52bdeb13327b8",
+    "world_changes": 0,
+    "runtime": "pending client"
+  }
+}

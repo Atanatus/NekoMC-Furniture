@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "pack_sha256": "6b15f0e4e4e8622fca37293030648a6d7e7f68f623eddca4d6e70be53eba8c45",
+  "pack_sha1": "6d520940470af3a5f01e9bb06764bf20cae10353",
+  "changed_entries": 24,
+  "total_entries": 12237,
+  "gear_icons": 12,
+  "equipment_layers": 11,
+  "transparent_native_overlay_preserved": [
+    "assets/minecraft/textures/item/leather_chestplate_overlay.png"
+  ],
+  "masks_exact": true,
+  "dye_neutral": true,
+  "models_unchanged": true,
+  "world_changes": 0,
+  "runtime_validation": "pending client",
+  "assets": [
+    {
+      "asset": "assets/minecraft/textures/item/leather_helmet.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_helmet_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_chestplate.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_leggings.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_leggings_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_boots.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_boots_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_horse_armor.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_horse_armor_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/turtle_helmet.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/elytra.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/elytra_broken.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid/leather.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_baby/leather.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_baby/leather_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/horse_body/leather.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/horse_body/leather_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid/turtle_scute.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_baby/turtle_scute.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/wings/elytra.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    }
+  ]
+}

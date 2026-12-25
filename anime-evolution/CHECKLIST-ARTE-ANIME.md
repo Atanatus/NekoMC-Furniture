@@ -101,3 +101,12 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - Conservado: cap 10, rutas y CityWorks v12, pack de servidor automatico, Ctrl+W.
 - Validado offline: 38 checks de rutas + 40 de personalidad y limites, compilacion Paper 26.4.
 - Pendiente: golpe real, animaciones, huida por esquina, limpieza de display y TPS.
+
+
+## 25 dic - CEL GEAR v14
+- VALIDADO EN PACK: 12 iconos de equipo a 64x64, 11 capas equipadas de cuero, caballo, caparazon y alas; color multiplicativo neutral y mascara logica exacta, UV intacto. 24 entradas cambiadas; 12237 total. Overlay vacio de pechera de cuero preservado (confirmado fuente nativa 26.4).
+- Fuentes: https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-11 ; https://www.minecraft.net/es-mx/article/minecraft-java-edition-1-21-2 ; https://www.unrealengine.com/developer-interviews/from-anime-art-to-best-rpg-award-the-making-of-bandai-namco-s-tales-of-arise . Definiciones de tinte verificadas de cliente 26.4 local. No distribuir texturas derivadas del cliente; solo algoritmo original.
+- DESCARTADO: modificar modelos/mascaras o rellenar overlay intencionalmente vacio; se reconsideraria con pruebas de trims y tintes reales.
+- PENDIENTE: contraste de tintes en juego, capa equipada y alas; UI titulo/pie, colisiones y fauna. No cambiar shaders por defectos graficos no reproducidos. Pack servidor v10 activo; v14 preparado aparte.
+
+- VALIDADO: reconstruccion completa 12237 entradas identicas byte a byte; solo difieren marcas de tiempo ZIP.
