@@ -1,0 +1,16 @@
+name: NekoMCComplejo
+version: '0.1.3'
+main: nekomc.complejo.Complejo
+api-version: '26.4'
+description: NekoMC cinema facilities, cart and escalator prototype
+softdepend: [NekoMCCatalog, NekoMCAscensor]
+commands:
+  complejo:
+    description: Servicios del complejo cívico
+    permission: nekomc.complejo.use
+permissions:
+  nekomc.complejo.use:
+    default: true
+  nekomc.complejo.admin:
+    default: op
+

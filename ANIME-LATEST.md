@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL COMPLEX v25**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v25
+- [Guide](anime-evolution/v25/README.md) | [QA](anime-evolution/v25/BUILD-QA.json): 200 original assets and isolated server systems, validated offline; optional cinema client probe is experimental.
+
 - **CEL ATMOS v24**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v24
 - [Guide](anime-evolution/v24/README.md) | [Original art](anime-evolution/v24/Vista-Atmos-v24.png) | [QA](anime-evolution/v24/BUILD-QA.json): 28 original water, sky, particle and weather textures; phase orientation, tint and timing verified.
 

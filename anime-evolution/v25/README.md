@@ -1,0 +1,13 @@
+# NekoMC CEL COMPLEX v25
+Original, cumulative urban furnishing and gameplay modules for Paper 26.4. No mandatory client mod. 200 new namespaced resource files (110 furniture, 90 wardrobe), 22 placeable new catalog pieces, three held consumables, one dynamic cart model, six urban outfits (18 equipable clothes). No native models, textures or blockstates changed relative to approved v24; pack metadata only changed. 12,438 entries equal between two independently integrated v24 containers. Previous anime artwork and gameplay preserved.
+
+## Components and limits
+- **Mobiliario:** original generators, exact model bounds and catalog additions; append catalog.tsv without replacing previous entries. Original overlays only.
+- **Sistemas:** theater/cafe seating, concessions, cart/pillion rider and escalator route motion. Paper 26.4-specific; no real purchases. Storage in cart and standing escalator animation/pose pending. Geometry/math checked but runtime interactions and visuals pending.
+- **Vestuario:** six outfits, 18 items, own equipable layer/UV with base skin preserved. Slots torso/legs/feet; no defense. No account skin changes. Inventory safeguards; runtime appearance pending.
+- **Iluminacion:** real neutral Minecraft LIGHT intensity scenes; gradual transitions, existing visual color effects. Not real RGB world lighting. No new entities/forced chunks.
+- **Ascensor:** original elevator expanded to 2–6 explicit landings with variable gap 4–16, legacy two/three-stop support. Actual ride test pending.
+- **Cine servidor:** strict v1 UTF-8 session payload and local opt-in, control from PC terminal; no video/audio downloads or retransmission. Companion client optional, see separate experimental probe. Real browser/GPU integration pending: no claim of functional in-world YouTube playback.
+- **Delivery:** staged six-plugin plus pack transaction guarded by stopped ports and exact hashes, known-state rollback; eight synthetic and eight real-artifact fixture steps, no server or world started. No private schematics, maps, scene anchors or user-specific configuration included.
+
+All source and original resource overlays are provided. Rebuild cumulative resource pack using local 26.4 client jar via Construir-Anime.py. Paper plugins separately compile with Java25 and local Paper 26.4 API/implementation libraries; original vendor/client engine dependencies not bundled. Do not use prototype client in production until runtime validation. Official YouTube IFrame player: https://developers.google.com/youtube/iframe_api_reference ; Fabric 26.4 tooling: https://fabricmc.net/2026/12/08/264.html .

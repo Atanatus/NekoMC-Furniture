@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "paper": "26.4 local API",
+  "release": 25,
+  "sha256": "b2eb04174435a9cdd2ca405f9391a81bc4497c406be40411caa35615bf3b0b21",
+  "plugin_entries": 5,
+  "rules": "PASS 90 wardrobe rule checks",
+  "runtime_validation": "pending Minecraft; no Paper start",
+  "world_changes": 0
+}

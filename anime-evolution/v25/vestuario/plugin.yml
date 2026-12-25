@@ -1,0 +1,12 @@
+name: NekoMCVestuario
+version: '1.0-v01.1-lab'
+main: nekomc.vestuario.Wardrobe
+api-version: '26.4'
+softdepend: [NekoMCCatalog]
+commands:
+  vestuario:
+    description: Probador de ropa urbana NekoMC
+    permission: nekomc.vestuario
+permissions:
+  nekomc.vestuario:
+    default: true

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "actual_artifacts": true,
+  "steps": [
+    "PASS",
+    "READY",
+    "DENIED_WITHOUT_STOP_CONFIRM",
+    "INSTALLED",
+    "PASS",
+    "ALREADY_APPLIED",
+    "RESTORED",
+    "INSTALLED"
+  ],
+  "plugin_targets": 6,
+  "world_changes": 0,
+  "unrelated_plugin_unchanged": true,
+  "paper_started": false
+}

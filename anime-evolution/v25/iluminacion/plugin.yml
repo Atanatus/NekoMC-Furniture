@@ -1,0 +1,13 @@
+name: NekoMCScenes
+version: '1.0.1-lab'
+main: nekomc.scenes.MallScenes
+api-version: '26.4'
+depend: [NekoMCCatalog]
+commands:
+  nekoluz:
+    description: Escenas de iluminacion del complejo
+    permission: nekomc.scenes.admin
+permissions:
+  nekomc.scenes.admin:
+    default: op
+

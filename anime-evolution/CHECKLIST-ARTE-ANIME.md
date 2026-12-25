@@ -182,3 +182,9 @@ Revisar antes de cada ciclo. No reintroducir una idea descartada sin nueva evide
 - [x] 12,238 entries preserved; 29 changed; independent incremental builds identical on every entry. PackDelivery v23 local CLI fixture passed.
 - [x] CEL CITY v23 loaded in actual client and visual direction approved by user; preserve it.
 - [ ] Verify v24 water/sky/weather in client. No claim of dynamic reflections or global shader.
+
+## v25 - CEL COMPLEX
+- [x] 200 original namespace asset additions, 22 new catalog models, 18 equipable clothing pieces. 12,438 entries equal between independent v24 input builds, no native asset changes.
+- [x] Six server modules compiled for Paper 26.4; furniture, outfits, lighting, multistop elevator, session protocol and commerce/interaction tests offline.
+- [x] Eight synthetic and eight real-artifact transaction fixture results, rollback verified.
+- [ ] Runtime client visuals, physical movement, interactions and installer user launch. Cinema browser and GPU surface prototype NOT operational, optional future module only. Cart inventory, escalator standing pose and actual RGB lighting remain future tasks.

@@ -1,0 +1,8 @@
+{
+  "status": "PASS_OFFLINE",
+  "protocol_checks": 45,
+  "compiled_paper_26_4": true,
+  "jar_sha256": "9095fa2f955b0f768855da0dec1ed88132961a2d8f753d1545944edf5d1e4c34",
+  "video_fetched": false,
+  "runtime": "pending"
+}

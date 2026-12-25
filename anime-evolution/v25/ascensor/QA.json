@@ -1,0 +1,8 @@
+{
+  "status": "PASS_OFFLINE",
+  "geometry_and_motion_checks": 5054,
+  "legacy_2_3_stop_compatibility": true,
+  "max_stops": 6,
+  "jar_sha256": "78f5fdc80dde668caa1525efe67fbb9cf8028f5a7b6d9b4f5c0dd85ba93ee2d4",
+  "runtime": "pending"
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "original_additions": 200,
+  "furniture_assets": 110,
+  "wardrobe_assets": 90,
+  "previous_entries": 12238,
+  "total_entries": 12438,
+  "previous_entry_changes": 1,
+  "native_changes": 0,
+  "world_changes": 0,
+  "pack_sha256": "d18c478606b4a8e1a76c541292c958cbb584585f8c7ac76d065831061ebc0cb6",
+  "pack_sha1": "572af2e19b99f7057a1a8c83baf94bfb50918d35",
+  "runtime_validation": "pending client",
+  "entries_compared": 12438,
+  "differing_content_entries": 0,
+  "rebuild_method": "v25 overlay integration independently on both validated v24 Windows pack containers; full cumulative build not rerun",
+  "rebuilt_pack_sha256": "81490b931f16bd1e556685c02e44d9d532b0066a580f15e28e72f4a59081f4d4",
+  "complex_delivery": {
+    "status": "PASS",
+    "actual_artifacts": true,
+    "steps": [
+      "PASS",
+      "READY",
+      "DENIED_WITHOUT_STOP_CONFIRM",
+      "INSTALLED",
+      "PASS",
+      "ALREADY_APPLIED",
+      "RESTORED",
+      "INSTALLED"
+    ],
+    "plugin_targets": 6,
+    "world_changes": 0,
+    "unrelated_plugin_unchanged": true,
+    "paper_started": false
+  },
+  "server_modules": {
+    "catalog_original_new_placeable": 22,
+    "portable_consumables": 3,
+    "dynamic_cart": 1,
+    "wardrobe_outfits": 6,
+    "wardrobe_prendas": 18,
+    "elevator_geometry_checks": 5054,
+    "systems_math_checks": 15175,
+    "lighting_scene_checks": 6484,
+    "cinema_server_protocol_checks": 45,
+    "cinema_client_offline_checks": 73,
+    "native_client_browser_runtime": "not tested",
+    "runtime_all_modules": "pending"
+  }
+}

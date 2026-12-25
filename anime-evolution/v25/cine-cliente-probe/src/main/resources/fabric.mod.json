@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "nekomc_cinema_probe",
+  "version": "0.1.0-probe",
+  "name": "NekoMC Cinema — controlled rendering/network probe",
+  "description": "Original synthetic panel and explicit session-state receiver. No browser runtime, media player or server modification.",
+  "environment": "client",
+  "entrypoints": { "client": ["nekomc.cinema.NekoCinemaClient"] },
+  "depends": {"fabricloader":">=0.20.1","minecraft":"26.4","java":">=25","fabric-api":"*"}
+}

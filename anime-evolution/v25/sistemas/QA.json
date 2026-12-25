@@ -1,0 +1,47 @@
+{
+  "status": "PASS_OFFLINE",
+  "jar_sha256": "baf0c68f246107767e98f3f913c35f6feeb431b3d89b1a51a96215e01a915a11",
+  "jar_bytes": 29919,
+  "entries": 15,
+  "java": "Microsoft JDK 25.0.5.1",
+  "paper_api": "paper-api-26.4.build.66-alpha",
+  "api_sha256": "813356d85cb0107427ca2d22b99165e522b8249f2fa1c9664e96b0b5dc6fa399",
+  "paper_implementation_sha256": "92caf456f3e7529d215903affce4db168635c43930363910032d9843fd13257a",
+  "compile_warnings": 0,
+  "math_checks_passed": 15175,
+  "installation_check_mode": "PASS",
+  "actual_minecraft_runtime": "PENDING",
+  "architecture_schematic_count": 2,
+  "architecture_catalog_ids_checked": 513,
+  "architecture_marker_cells_checked": 590,
+  "escalator_registration_samples_passed": 228,
+  "escalator_movement_samples_passed": 568,
+  "catalog_sha256": "8b92a3dcb79615b9c3d0b544eaf10d27af5b1290a84002ef20a02f2806e1e118",
+  "world_changes": 0,
+  "server_started": false,
+  "limits": {
+    "carts": 12,
+    "routes": 24,
+    "ride_passengers": 12,
+    "occupied_seats": 80,
+    "manual_terminals": 64,
+    "manual_seats": 64
+  },
+  "features_prepared": [
+    "cine_butaca and silla_comedor click-to-sit",
+    "cine_mostrador concession menu",
+    "cafe_barra/cafe_vitrina drink menu",
+    "three original consumables with Paper data components",
+    "pushcart driver + voluntary passenger",
+    "four escalator routes validated offline, automatic/manual entry",
+    "persistent registration and cart position records"
+  ],
+  "pending": [
+    "real gameplay verification of passenger positioning, click paths and food animation",
+    "escalator mounted standing/animated steps",
+    "cart product storage and hand animation",
+    "variable-height elevator expansion",
+    "shop economy and NPC sales",
+    "cinema player integration separate"
+  ]
+}

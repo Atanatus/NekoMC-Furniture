@@ -1,0 +1,8 @@
+{
+  "status": "PASS_OFFLINE",
+  "checks": 6484,
+  "catalog_ids_checked": 39,
+  "jar_sha256": "4f435a08ada0c75943139560f8f36e2e9f031643a71764d606426d5dfe6ab0a8",
+  "native_lighting": "neutral LIGHT level",
+  "runtime": "pending"
+}

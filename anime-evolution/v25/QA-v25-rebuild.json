@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "original_additions": 200,
+  "furniture_assets": 110,
+  "wardrobe_assets": 90,
+  "previous_entries": 12238,
+  "total_entries": 12438,
+  "previous_entry_changes": 1,
+  "native_changes": 0,
+  "world_changes": 0,
+  "pack_sha256": "81490b931f16bd1e556685c02e44d9d532b0066a580f15e28e72f4a59081f4d4",
+  "pack_sha1": "fbf107e144d4d71c4f1caba4442a7c4d9cd17602",
+  "runtime_validation": "pending client"
+}

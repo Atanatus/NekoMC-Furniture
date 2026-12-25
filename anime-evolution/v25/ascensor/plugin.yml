@@ -1,0 +1,13 @@
+name: NekoMCAscensor
+version: '1.2.0'
+main: nekomc.elevator.Elevator
+api-version: '26.4'
+description: Ascensor urbano con botonera para 2 a 6 plantas y niveles configurables
+commands:
+  ascensor:
+    description: Controla y configura los ascensores
+permissions:
+  nekomc.ascensor.use:
+    default: true
+  nekomc.ascensor.admin:
+    default: op

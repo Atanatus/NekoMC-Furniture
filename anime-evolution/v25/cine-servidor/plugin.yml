@@ -1,0 +1,13 @@
+name: NekoMCCinema
+version: '1.0.0-LAB'
+main: nekomc.cinema.CinemaPlugin
+api-version: '26.4'
+depend: [NekoMCCatalog]
+commands:
+  cine:
+    description: Control de la sesion de cine NekoMC
+permissions:
+  nekomc.cinema.use:
+    default: true
+  nekomc.cinema.manage:
+    default: op

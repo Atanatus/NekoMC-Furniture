@@ -1,0 +1,269 @@
+{
+  "status": "PASS",
+  "original_outfits": 6,
+  "original_garments": 18,
+  "asset_entries": 90,
+  "equipment_uv": "64x32 scaled 4x (256x128)",
+  "head_untouched": true,
+  "binary_alpha": true,
+  "references_valid": true,
+  "sha256": "6819bf8d7c2b0fdd48b3fb942402ed91f7f5623113f4e40c98a29abfd7a8c9f6",
+  "sha1": "7a6ecf322f114f9b9c9bffa9a7004261db5bb966",
+  "pack_native_assets_written": 0,
+  "world_changes": 0,
+  "runtime_validation": "pending in Minecraft client",
+  "assets": [
+    {
+      "id": "bruma_chest",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 8750,
+      "head_uv_empty": true
+    },
+    {
+      "id": "bruma_legs",
+      "layer": "humanoid_leggings",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 5248,
+      "head_uv_empty": true
+    },
+    {
+      "id": "bruma_feet",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 1216,
+      "head_uv_empty": true
+    },
+    {
+      "id": "solar_chest",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 8750,
+      "head_uv_empty": true
+    },
+    {
+      "id": "solar_legs",
+      "layer": "humanoid_leggings",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 5248,
+      "head_uv_empty": true
+    },
+    {
+      "id": "solar_feet",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 1216,
+      "head_uv_empty": true
+    },
+    {
+      "id": "duna_chest",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 8750,
+      "head_uv_empty": true
+    },
+    {
+      "id": "duna_legs",
+      "layer": "humanoid_leggings",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 5248,
+      "head_uv_empty": true
+    },
+    {
+      "id": "duna_feet",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 1216,
+      "head_uv_empty": true
+    },
+    {
+      "id": "violeta_chest",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 8749,
+      "head_uv_empty": true
+    },
+    {
+      "id": "violeta_legs",
+      "layer": "humanoid_leggings",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 5248,
+      "head_uv_empty": true
+    },
+    {
+      "id": "violeta_feet",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 1216,
+      "head_uv_empty": true
+    },
+    {
+      "id": "noche_chest",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 8750,
+      "head_uv_empty": true
+    },
+    {
+      "id": "noche_legs",
+      "layer": "humanoid_leggings",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 5248,
+      "head_uv_empty": true
+    },
+    {
+      "id": "noche_feet",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 1216,
+      "head_uv_empty": true
+    },
+    {
+      "id": "puerto_chest",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 8750,
+      "head_uv_empty": true
+    },
+    {
+      "id": "puerto_legs",
+      "layer": "humanoid_leggings",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 5248,
+      "head_uv_empty": true
+    },
+    {
+      "id": "puerto_feet",
+      "layer": "humanoid",
+      "size": [
+        256,
+        128
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "visible_texels": 1216,
+      "head_uv_empty": true
+    }
+  ]
+}
