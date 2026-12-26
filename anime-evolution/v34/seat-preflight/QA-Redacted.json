@@ -1,0 +1,63 @@
+{
+  "status": "PASS_SYNTHETIC_OFFLINE_ONLY",
+  "tool": "NekoMC seat preflight v34",
+  "tests": {
+    "cli_unittest": {
+      "passed": 22,
+      "failed": 0,
+      "exit_code": 0,
+      "duration_seconds": 6.789
+    },
+    "actual_v31_converter_integration": {
+      "passed": true,
+      "seats": 2,
+      "gates": 1,
+      "seat_mismatches": 0,
+      "gate_mismatches": 0,
+      "seat_clearance_check": true,
+      "gate_clearance_check": true
+    },
+    "maximum_manifest_synthetic": {
+      "passed": true,
+      "seats": 120000,
+      "rows": 469,
+      "tile_volume": 361599,
+      "seat_mismatches": 0,
+      "duration_seconds": 2.59
+    },
+    "outer_corner_regression": {
+      "synthetic_expected_mismatches": 8,
+      "actual_mismatches": 8,
+      "reason": "shape",
+      "exit_code": 1
+    }
+  },
+  "coverage": [
+    "exact carrier and all four explicit properties",
+    "outer and inner corners",
+    "missing properties fail closed",
+    "wrong facing/half/waterlogged and wrong carrier",
+    "duplicate/extra properties",
+    "negative/incorrect origin and explicit mapping",
+    "disjoint multi-tile and overlapping rejection",
+    "H/R/G identifiers/counts/row orientation/duplicates",
+    "optional gate and seat clearance conservative",
+    "bounds and standard runtime height headroom",
+    "NBT version, gzip, palette and varint bounds",
+    "redacted no coordinates; details limit",
+    "input hashes unchanged"
+  ],
+  "limitations": [
+    "no user coordinates, plan, schematic or live world tested",
+    "no world access, server operation, publication or write by verifier",
+    "no certification of capacity or runtime seat/body/gate behavior",
+    "snapshot must reflect final recalculated block states; origin explicit"
+  ],
+  "files": {
+    "README.md": "064efc3b63ead16796d652083649909928cf72c57e0ed3cb8bfbb80e8435087e",
+    "Verificar-Asientos-Sponge.py": "2233371614c29f16d846bcb11f5f8bef40249f0b20ffd82ef235c0e4823d7926",
+    "sponge_v2.py": "a14eca718f8be788bb04a3f8882c79b630ae3493ed07e15b973b8e7711094ed1",
+    "test_integration_converter.py": "77772006545a1ca96b78be131028e0f593b80f7677c9ced77a1325d3e43c480a",
+    "test_preflight.py": "ca28f2c3ee2bc1fd819785b638a0f8b4b751b4f4cbb12eae5964966372638a91"
+  }
+}

@@ -65,3 +65,6 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL PIGMENT v33
 16 original atelier dyes, exact 12,574-entry full rebuild and zero atlas errors; protected output delivery guard with 16 tests. [Guide](v33/README.md), [Original art](v33/Vista-Cel-Pigment-v33.png), [QA](v33/BUILD-QA.json), [Delivery guard](v33/delivery/README.md). See the latest release for reproducible source.
+
+## CEL LUMEN v34
+8 original torch/lantern textures, two native animated atlases kept, exact 12,574-entry full rebuild and zero atlas errors; read-only seat preflight with 22 synthetic CLI tests and v31 converter integration. [Guide](v34/README.md), [Original art](v34/Vista-Lumen-v34.png), [QA](v34/BUILD-QA.json), [Seat preflight](v34/seat-preflight/README.md). See the latest release for reproducible source.

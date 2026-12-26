@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL LUMEN v34**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v34
+- [Guide](anime-evolution/v34/README.md) | [Original art](anime-evolution/v34/Vista-Lumen-v34.png) | [QA](anime-evolution/v34/BUILD-QA.json) | [Seat preflight](anime-evolution/v34/seat-preflight/README.md): 8 original torch and lantern textures, two animated atlases unchanged structurally; cumulative 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors. 22 synthetic exact-seat preflight CLI tests, v31 converter integration, no world changes. Client and Windows validation pending.
+
 - **CEL PIGMENT v33**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v33
 - [Guide](anime-evolution/v33/README.md) | [Original art](anime-evolution/v33/Vista-Cel-Pigment-v33.png) | [QA](anime-evolution/v33/BUILD-QA.json) | [Delivery guard](anime-evolution/v33/delivery/README.md): 16 original atelier dye icons; cumulative build 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors; 16 protected-delivery tests. Windows and client visual validation pending.
 

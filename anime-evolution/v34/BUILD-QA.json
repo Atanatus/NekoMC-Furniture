@@ -1,0 +1,262 @@
+{
+  "status": "PASS_OFFLINE",
+  "graphics": {
+    "status": "PASS_OFFLINE",
+    "version": 34,
+    "textures": 8,
+    "animated": 2,
+    "native_model_item_blockstate_checks": 38,
+    "native_models_changed": 0,
+    "physical_lighting_changes": 0,
+    "custom_model_texture_references": 0,
+    "total_entries": 12574,
+    "changed_entries": 9,
+    "other_entries_unchanged": 12565,
+    "world_changes": 0,
+    "source_sha256": "a430b8d265b8cca248f3b8c34142fa46e40a8d2709e84247b6dc48c583860c02",
+    "pack_sha256": "7530a430ace1e5ddcc5bc69a5a06663ccdb671e3b74fd518bf6b3af34ab83dac",
+    "pack_sha1": "2fa973467e1aad49b7caa63cca8cbb2569d88169",
+    "runtime_validation": "pending Minecraft; UV preview is not a render certification",
+    "checks": [
+      {
+        "name": "assets/minecraft/textures/block/torch.png",
+        "size": [
+          64,
+          64
+        ],
+        "prior_size": [
+          64,
+          64
+        ],
+        "native_size": [
+          16,
+          16
+        ],
+        "exact_logical_alpha": true,
+        "frames": 1,
+        "sha256": "6c5710287c94a9b885b6ff08abf79e524c630eab0bffff46a348a23630c7d231"
+      },
+      {
+        "name": "assets/minecraft/textures/block/soul_torch.png",
+        "size": [
+          64,
+          64
+        ],
+        "prior_size": [
+          64,
+          64
+        ],
+        "native_size": [
+          16,
+          16
+        ],
+        "exact_logical_alpha": true,
+        "frames": 1,
+        "sha256": "f1d22ba47d0746b72500a738f4f7e6f556606cae595bb46da2aae845db9325fb"
+      },
+      {
+        "name": "assets/minecraft/textures/block/redstone_torch.png",
+        "size": [
+          64,
+          64
+        ],
+        "prior_size": [
+          64,
+          64
+        ],
+        "native_size": [
+          16,
+          16
+        ],
+        "exact_logical_alpha": true,
+        "frames": 1,
+        "sha256": "184e1213ebc6811e198b4c1698178902153e15f454372b5def036c38f19be591"
+      },
+      {
+        "name": "assets/minecraft/textures/block/redstone_torch_off.png",
+        "size": [
+          64,
+          64
+        ],
+        "prior_size": [
+          64,
+          64
+        ],
+        "native_size": [
+          16,
+          16
+        ],
+        "exact_logical_alpha": true,
+        "frames": 1,
+        "sha256": "8c1808fd31083242369669d59172a0b3f3f08d65dcf3f9cf7db3dd8e94d61c80"
+      },
+      {
+        "name": "assets/minecraft/textures/block/lantern.png",
+        "size": [
+          64,
+          192
+        ],
+        "prior_size": [
+          64,
+          192
+        ],
+        "native_size": [
+          16,
+          48
+        ],
+        "exact_logical_alpha": true,
+        "frames": 3,
+        "sha256": "2d01005d8a9b641fa87e73650e6ea996b8e970da28338a613d08e8a47c71f913"
+      },
+      {
+        "name": "assets/minecraft/textures/item/lantern.png",
+        "size": [
+          64,
+          64
+        ],
+        "prior_size": [
+          32,
+          32
+        ],
+        "native_size": [
+          16,
+          16
+        ],
+        "exact_logical_alpha": true,
+        "frames": 1,
+        "sha256": "9e2b4468332c4cb736c9f7bce140b93a969fa337afd53fea4d1572561342c063"
+      },
+      {
+        "name": "assets/minecraft/textures/block/soul_lantern.png",
+        "size": [
+          64,
+          192
+        ],
+        "prior_size": [
+          64,
+          192
+        ],
+        "native_size": [
+          16,
+          48
+        ],
+        "exact_logical_alpha": true,
+        "frames": 3,
+        "sha256": "08af7ebc78bf372dac1b78432fce0649a09a2863b533e8e64391a124f051e649"
+      },
+      {
+        "name": "assets/minecraft/textures/item/soul_lantern.png",
+        "size": [
+          64,
+          64
+        ],
+        "prior_size": [
+          32,
+          32
+        ],
+        "native_size": [
+          16,
+          16
+        ],
+        "exact_logical_alpha": true,
+        "frames": 1,
+        "sha256": "83e25bd65285801e9501ac17a1027e1599c26f6cb95ca320bff9f1eb2b13b46c"
+      }
+    ]
+  },
+  "system": {
+    "status": "PASS_SYNTHETIC_OFFLINE_ONLY",
+    "tool": "NekoMC seat preflight v34",
+    "tests": {
+      "cli_unittest": {
+        "passed": 22,
+        "failed": 0,
+        "exit_code": 0,
+        "duration_seconds": 6.789
+      },
+      "actual_v31_converter_integration": {
+        "passed": true,
+        "seats": 2,
+        "gates": 1,
+        "seat_mismatches": 0,
+        "gate_mismatches": 0,
+        "seat_clearance_check": true,
+        "gate_clearance_check": true
+      },
+      "maximum_manifest_synthetic": {
+        "passed": true,
+        "seats": 120000,
+        "rows": 469,
+        "tile_volume": 361599,
+        "seat_mismatches": 0,
+        "duration_seconds": 2.59
+      },
+      "outer_corner_regression": {
+        "synthetic_expected_mismatches": 8,
+        "actual_mismatches": 8,
+        "reason": "shape",
+        "exit_code": 1
+      }
+    },
+    "coverage": [
+      "exact carrier and all four explicit properties",
+      "outer and inner corners",
+      "missing properties fail closed",
+      "wrong facing/half/waterlogged and wrong carrier",
+      "duplicate/extra properties",
+      "negative/incorrect origin and explicit mapping",
+      "disjoint multi-tile and overlapping rejection",
+      "H/R/G identifiers/counts/row orientation/duplicates",
+      "optional gate and seat clearance conservative",
+      "bounds and standard runtime height headroom",
+      "NBT version, gzip, palette and varint bounds",
+      "redacted no coordinates; details limit",
+      "input hashes unchanged"
+    ],
+    "limitations": [
+      "no user coordinates, plan, schematic or live world tested",
+      "no world access, server operation, publication or write by verifier",
+      "no certification of capacity or runtime seat/body/gate behavior",
+      "snapshot must reflect final recalculated block states; origin explicit"
+    ],
+    "files": {
+      "README.md": "064efc3b63ead16796d652083649909928cf72c57e0ed3cb8bfbb80e8435087e",
+      "Verificar-Asientos-Sponge.py": "2233371614c29f16d846bcb11f5f8bef40249f0b20ffd82ef235c0e4823d7926",
+      "sponge_v2.py": "a14eca718f8be788bb04a3f8882c79b630ae3493ed07e15b973b8e7711094ed1",
+      "test_integration_converter.py": "77772006545a1ca96b78be131028e0f593b80f7677c9ced77a1325d3e43c480a",
+      "test_preflight.py": "ca28f2c3ee2bc1fd819785b638a0f8b4b751b4f4cbb12eae5964966372638a91"
+    }
+  },
+  "atlas_incremental": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "pack_sha256": "7530a430ace1e5ddcc5bc69a5a06663ccdb671e3b74fd518bf6b3af34ab83dac",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3"
+  },
+  "full_rebuild": {
+    "status": "PASS_OFFLINE",
+    "full_source_rebuild": "PASS",
+    "profile": "balanced",
+    "platform": "Linux",
+    "entries": 12574,
+    "native_block_textures": 1322,
+    "original_lumen_pngs_byte_identical": 8,
+    "previous_pigment_pngs_byte_identical": 16,
+    "decoded_pack_entries_identical_to_incremental": 12574,
+    "decoded_differences": 0,
+    "changed_vs_v33": 9,
+    "sha256": "d967e0ccd67429d9a84c5942dee624f8fe960b227633df8ef0ea6ff099b72b28",
+    "sha1": "33d6077c6a898719561fbe83f270207c8eabeb8d",
+    "bytes": 35851186,
+    "runtime_validation": "pending Windows and Minecraft; no pack installed",
+    "atlas_postbuild": {
+      "model_contexts": 8316,
+      "item_definitions": 4253,
+      "errors": 0,
+      "exit": 0
+    },
+    "delivery_guard_active": true
+  }
+}
