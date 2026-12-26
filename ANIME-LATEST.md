@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL BLOOM v32**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v32
+- [Guide](anime-evolution/v32/README.md) | [Original art](anime-evolution/v32/Vista-Cel-Bloom-v32.png) | [QA](anime-evolution/v32/BUILD-QA.json) | [Universal atlas verifier](anime-evolution/v32/atlas/README.md) | [Wardrobe v02](anime-evolution/v32/vestuario/README.md): 14 original botanical cutouts, 8,316 model contexts and 4,253 item definitions with zero atlas errors; 312 wardrobe tests. Full fresh v32 reconstruction, 12,574 decoded entries identical. Client visual validation pending.
+
 - **CEL STADIUM v31**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v31
 - [Guide](anime-evolution/v31/README.md) | [QA](anime-evolution/v31/BUILD-QA.json) | [Stadium source](anime-evolution/v31/estadio/README.md) | [Original sport furniture](anime-evolution/v31/mobiliario/README.md): 14 original furniture IDs, nine grouped seat models, original football, 26 particle aliases and exact atlas repair. Full fresh v31 build PASS, 12,574 decoded entries identical to independently reconstructed candidate. Optional stadium source tested offline; corrected football client visual test pending.
 

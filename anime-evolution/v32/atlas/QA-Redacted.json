@@ -1,0 +1,13 @@
+{
+  "scope": "read-only static audit; no runtime claim",
+  "client_version": "26.4",
+  "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+  "synthetic_tests_pass": 16,
+  "pack_checks": [
+    {"label": "R02", "sha256": "742fb16b726184169c83da8e9836459b766c76a090145cc3e39084c1ecffed0c", "model_contexts": 8316, "item_definitions": 4253, "unique_outside_atlas": 3, "other_errors": 0, "exit": 1},
+    {"label": "R03", "sha256": "ceae98bcc207077da4b5bdffa5d959a6251b138b8a89fcf86253dea66dc64148", "model_contexts": 8316, "item_definitions": 4253, "errors": 0, "exit": 0},
+    {"label": "v31 fresh", "sha256": "19234b26816be50cf00c3b343fea207db95e39e37b53921cdc7a5ced370d48e5", "model_contexts": 8316, "item_definitions": 4253, "errors": 0, "exit": 0}
+  ],
+  "runtime_visual": "pending",
+  "server_pack_world_changes": 0
+}

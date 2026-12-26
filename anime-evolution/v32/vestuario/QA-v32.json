@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "paper": "26.4 local API",
+  "release": 25,
+  "sha256": "e7fd17bf333957fffc6be0261bdb27bd9768da95eacc498f3c6420ce4e89db81",
+  "plugin_entries": 5,
+  "rules": "PASS 312 wardrobe rule checks",
+  "runtime_validation": "pending Minecraft; no Paper start",
+  "world_changes": 0,
+  "source_zip_sha256": "085010e8be5dfb49847c334cd1b4be75d1418db1708e640f53fb441758d5c7ea",
+  "jdk": "Microsoft 25.0.5.1+2-LTS",
+  "paper_api": "26.4.build.66-alpha",
+  "catalog_entries": 527,
+  "terminal_contract": "ropa_terminal; root and furniture_id confirmed; static inspection only",
+  "prior_jar_sha256": "b2eb04174435a9cdd2ca405f9391a81bc4497c406be40411caa35615bf3b0b21",
+  "rebuild_byte_identical": true,
+  "native_assets_included": 0,
+  "compiled_files_included": 0
+}

@@ -1,0 +1,334 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 32,
+  "flowers": 14,
+  "legacy_v07_cutout_revisions": 11,
+  "new_original_sprites": 3,
+  "binary_alpha": 14,
+  "native_cross_potted_item_verified": 14,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "atlas_changed": 0,
+  "mipmap_metadata_changed": 0,
+  "total_entries": 12574,
+  "changed_entries": 15,
+  "other_entries_unchanged": 12559,
+  "world_changes": 0,
+  "source_sha256": "ceae98bcc207077da4b5bdffa5d959a6251b138b8a89fcf86253dea66dc64148",
+  "pack_sha256": "ab98793851f0e0d0c493626621c6a3798e73c56dc0ec07e747820db826d78147",
+  "pack_sha1": "4be2e6beedb65f6117dc71ebdddf79862ddd5393",
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/block/dandelion.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        19,
+        28,
+        45,
+        64
+      ],
+      "opaque_pixels": 518,
+      "connected_alpha": true,
+      "previous_alpha_levels": 151,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "01d868aff9d99e667bddc657d72173af699c1879b5283b89084579c1b5c01eac"
+    },
+    {
+      "name": "assets/minecraft/textures/block/poppy.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        18,
+        21,
+        46,
+        64
+      ],
+      "opaque_pixels": 587,
+      "connected_alpha": true,
+      "previous_alpha_levels": 175,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "40baeda6d396bbcb88226045588857336d961bf90188601454f0404f2eac87b6"
+    },
+    {
+      "name": "assets/minecraft/textures/block/blue_orchid.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        11,
+        14,
+        52,
+        64
+      ],
+      "opaque_pixels": 1141,
+      "connected_alpha": true,
+      "previous_alpha_levels": 192,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "3f9c6bc8d0345bee7cb47d21a5e5f7fccc5cc3f129311a5151ba523fd51c69c4"
+    },
+    {
+      "name": "assets/minecraft/textures/block/allium.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        18,
+        11,
+        46,
+        64
+      ],
+      "opaque_pixels": 929,
+      "connected_alpha": true,
+      "previous_alpha_levels": 128,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "6a1554ed22466747807613c95beba76874d2aab89adea7145978a6b2986b4b69"
+    },
+    {
+      "name": "assets/minecraft/textures/block/azure_bluet.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        15,
+        22,
+        49,
+        64
+      ],
+      "opaque_pixels": 683,
+      "connected_alpha": true,
+      "previous_alpha_levels": 2,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "94cb085052a0e6dbc48b846bec5737421f132a7979a3b7be2720aba2003cbb44"
+    },
+    {
+      "name": "assets/minecraft/textures/block/red_tulip.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        15,
+        15,
+        48,
+        64
+      ],
+      "opaque_pixels": 1012,
+      "connected_alpha": true,
+      "previous_alpha_levels": 163,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "5cd7ac2d0346d30a98608f6a37ca41df1573a8af2ebd5cfbc872c37a0692c2fd"
+    },
+    {
+      "name": "assets/minecraft/textures/block/orange_tulip.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        17,
+        18,
+        47,
+        64
+      ],
+      "opaque_pixels": 905,
+      "connected_alpha": true,
+      "previous_alpha_levels": 126,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "5e472c6fb766a3dee0d6a13f7c040525456bca059d42258f7a15d1b63cc75b12"
+    },
+    {
+      "name": "assets/minecraft/textures/block/white_tulip.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        15,
+        15,
+        48,
+        64
+      ],
+      "opaque_pixels": 1012,
+      "connected_alpha": true,
+      "previous_alpha_levels": 152,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "7d5b714ba6beb89198574aeecea8e19f404f02e81cc40fb24e51885682fa4dc7"
+    },
+    {
+      "name": "assets/minecraft/textures/block/pink_tulip.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        16,
+        19,
+        47,
+        64
+      ],
+      "opaque_pixels": 886,
+      "connected_alpha": true,
+      "previous_alpha_levels": 117,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "c3ba0b96de9de11e5d6a6c9af264eba2a5deb4c93cb51bcba41eb3cd5555467d"
+    },
+    {
+      "name": "assets/minecraft/textures/block/oxeye_daisy.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        18,
+        12,
+        46,
+        64
+      ],
+      "opaque_pixels": 796,
+      "connected_alpha": true,
+      "previous_alpha_levels": 153,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "1bd185c39991b9e953554fadbe858725c0ecfff75eaa27f0f910ea2d08493ea3"
+    },
+    {
+      "name": "assets/minecraft/textures/block/cornflower.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        18,
+        16,
+        45,
+        64
+      ],
+      "opaque_pixels": 665,
+      "connected_alpha": true,
+      "previous_alpha_levels": 172,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "3d598334173fef5503d43ad51cdd170f75a6bd08e899f7169b5a9517045c9642"
+    },
+    {
+      "name": "assets/minecraft/textures/block/lily_of_the_valley.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        13,
+        14,
+        50,
+        64
+      ],
+      "opaque_pixels": 934,
+      "connected_alpha": true,
+      "previous_alpha_levels": 197,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "8b3362a24e6599336a5f1d86fc19b64bfa5bdca991f3743d89b49b8ad6d08a86"
+    },
+    {
+      "name": "assets/minecraft/textures/block/wither_rose.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        17,
+        16,
+        47,
+        64
+      ],
+      "opaque_pixels": 778,
+      "connected_alpha": true,
+      "previous_alpha_levels": 2,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "eb1525162af1d99f8730490ba3012390a042034108449d8dfd1da865f1594729"
+    },
+    {
+      "name": "assets/minecraft/textures/block/torchflower.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        11,
+        8,
+        53,
+        64
+      ],
+      "opaque_pixels": 1137,
+      "connected_alpha": true,
+      "previous_alpha_levels": 2,
+      "alpha_binary": true,
+      "model": "cross + flower_pot_cross + item/generated",
+      "tint": false,
+      "mipmap_strategy": "strict_cutout",
+      "animation": false,
+      "sha256": "0b040d112f5c67feea4b0e26918b9d5cb2fe5cc5a9826b4a6c058cb2ac13e771"
+    }
+  ],
+  "custom_model_texture_references": 0,
+  "overlay_sha256": "1be5e78cb076057d2a873931590f89307bd7af0eb119b4e291957b435de276de",
+  "visual_review": "PASS synthetic dark/light background 88px and nearest 16px; varied silhouettes, centered ground anchor; runtime not tested"
+}

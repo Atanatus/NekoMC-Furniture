@@ -58,3 +58,7 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL STADIUM v31
 14 original sport furniture IDs, nine modular row models and one football; 26 particle aliases fixed, ball atlas paths corrected. [Guide](v31/README.md), [QA](v31/BUILD-QA.json), [Stadium source](v31/estadio/README.md), [Original furniture](v31/mobiliario/README.md). Full fresh v31 build confirmed, 12,574 entries. See latest release for full reproducible original source.
+
+
+## CEL BLOOM v32
+14 original flower cutouts, universal zero-error atlas verifier, wardrobe v02. [Guide](v32/README.md), [Original art](v32/Vista-Cel-Bloom-v32.png), [QA](v32/BUILD-QA.json), [Atlas](v32/atlas/README.md), [Wardrobe](v32/vestuario/README.md). Full fresh v32 build confirmed, 12,574 entries. See latest release for full reproducible original source.
