@@ -1,0 +1,12 @@
+test_canonical (__main__.Aura.test_canonical) ... ok
+test_froglight_orientation (__main__.Aura.test_froglight_orientation) ... ok
+test_no_overwrite (__main__.Aura.test_no_overwrite) ... ok
+test_opaque_small_coverage (__main__.Aura.test_opaque_small_coverage) ... ok
+test_sea_animation (__main__.Aura.test_sea_animation) ... ok
+test_states (__main__.Aura.test_states) ... ok
+test_structural (__main__.Aura.test_structural) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.068s
+
+OK

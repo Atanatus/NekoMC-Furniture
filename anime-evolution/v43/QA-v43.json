@@ -1,0 +1,90 @@
+{
+  "status": "PASS_OFFLINE",
+  "lamp_textures": 11,
+  "native_definitions": 27,
+  "exact_opaque": 11,
+  "sea_frames": 5,
+  "changed_entries": 12,
+  "total_entries": 12574,
+  "pack_sha256": "d0131a7e3ce8e0fa95421db3a6aafdb089bd5014d30c5bcb202ce417cbe87a87",
+  "pack_sha1": "11782ef6dbf5eb233987a64562e491d8ce57179e",
+  "lamps": [
+    {
+      "texture": "assets/minecraft/textures/block/glowstone.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "99bd3526ed4fce161895b429fc1deff71d869bdaac070ab3eb9f9f9e9bdae1a0"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/shroomlight.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "a5f81e5514231373db768e55463ee1621fae06045efd44f9ee11691f4a14b4d3"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/redstone_lamp.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "3677808dcc350daa2bf134c772d3ef07807eb469b1c386397db0cfabb014c03e"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/redstone_lamp_on.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "d9136dd17a3266259cd5fba0b418cb5fa6b7a14636b8aed65f24e6f9ddbeb1b2"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/sea_lantern.png",
+      "width": 64,
+      "height": 320,
+      "alpha": "opaque",
+      "sha256": "f87c7aecfc131b0a8cedf748ca1f655465a04b12f0db963ac32f6155aafdef9c"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/ochre_froglight_side.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "f92b3cd1f3ebffc2c4e52d43cbfc7ebd1adfe1390494165a10d5282e98db211e"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/ochre_froglight_top.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "989efb7d7eee11314a30b52a0fb5d3904641ea2d045bf289e02606fe719580f5"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/verdant_froglight_side.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "288a59c0aced084b45182c7ea4423bbe873ebdb802d17db6b315af69604e4ca3"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/verdant_froglight_top.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "a4bd829cc6502ec1c80a79e152afa38fdd2f745c76a76e5d06ffe9902b6aed41"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/pearlescent_froglight_side.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "19206ecba890773e3ffeb2540d8e8525acbf2618a2013ba98266825f96a5e251"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/pearlescent_froglight_top.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "30266dc2756ef69578bf0f8e653058fc938cb5c47977632299e0d806822e6efb"
+    }
+  ]
+}
