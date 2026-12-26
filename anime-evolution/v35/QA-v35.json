@@ -1,0 +1,298 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 35,
+  "everyday_icons": 13,
+  "binary_alpha": 13,
+  "distinct_nearest_16px": 13,
+  "native_generated_models_verified": 13,
+  "effective_model_references": 13,
+  "custom_model_texture_references": 0,
+  "lead_head_transform_preserved": true,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "atlas_changed": 0,
+  "metadata_changed_only_pack_description": true,
+  "total_entries": 12574,
+  "changed_entries": 14,
+  "other_entries_unchanged": 12560,
+  "world_changes": 0,
+  "source_sha256": "7530a430ace1e5ddcc5bc69a5a06663ccdb671e3b74fd518bf6b3af34ab83dac",
+  "pack_sha256": "077068a1fe8a68ffbf276768cde674cae4aacb30653cfe92c75d33cf0dd0d7b3",
+  "pack_sha1": "48d1bb7befc34d6d247c848572d6ecc1a6e5083e",
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/item/lead.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        12,
+        8,
+        56,
+        60
+      ],
+      "opaque_pixels": 1391,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": true,
+      "sha256": "c80e7fb410e0886ff34fadefe404491e8247712a0a8cad1f9d5c92eac951b5d6"
+    },
+    {
+      "name": "assets/minecraft/textures/item/saddle.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        13,
+        57,
+        61
+      ],
+      "opaque_pixels": 1466,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "ca67a95b1b9dfdc1480e45eb1b85c2e56c6300a08217c19fd4bf1a5597715f07"
+    },
+    {
+      "name": "assets/minecraft/textures/item/bucket.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        8,
+        7,
+        59,
+        62
+      ],
+      "opaque_pixels": 1952,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "8543f7ebb627c74b09bcf81899f6cdb90c81aeba3b8b4e9846992b9d3940df99"
+    },
+    {
+      "name": "assets/minecraft/textures/item/water_bucket.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        8,
+        7,
+        59,
+        62
+      ],
+      "opaque_pixels": 1952,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "2560e0b00b084a8df68e3d7f68bdd2b4a40a503c7197c6b78c8a42cdb0c188e7"
+    },
+    {
+      "name": "assets/minecraft/textures/item/milk_bucket.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        8,
+        7,
+        59,
+        62
+      ],
+      "opaque_pixels": 1952,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "c99f73b1f5b0d53c8901cac23d3a4f840f9b69256d893c1fb7adfacc64c70f2c"
+    },
+    {
+      "name": "assets/minecraft/textures/item/flint_and_steel.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        6,
+        9,
+        57,
+        60
+      ],
+      "opaque_pixels": 1949,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "34c6036be38757af55349980b6839da097f4ca2364a53bb4348c50af05aa942d"
+    },
+    {
+      "name": "assets/minecraft/textures/item/glass_bottle.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        13,
+        6,
+        52,
+        60
+      ],
+      "opaque_pixels": 1534,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "5093a30e278fe93d94e197ba7f786854943da1d7299a66864bfd483de385b65a"
+    },
+    {
+      "name": "assets/minecraft/textures/item/experience_bottle.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        9,
+        8,
+        57,
+        61
+      ],
+      "opaque_pixels": 1677,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "c374840deb00d4b9f55366a6f0eb7820e4baacd38d42218d10183465c2881f62"
+    },
+    {
+      "name": "assets/minecraft/textures/item/fermented_spider_eye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        10,
+        58,
+        57
+      ],
+      "opaque_pixels": 1792,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "3617b4e0f6db2ab004d813209ceefb93a28dc409dd4c38b9cec47ceb4395d9fb"
+    },
+    {
+      "name": "assets/minecraft/textures/item/blaze_powder.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        12,
+        59,
+        59
+      ],
+      "opaque_pixels": 1453,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "c24006d596a5e0a686eabe34a504f1eb50dbeac4e8ab2dfefceb3b5f629018ac"
+    },
+    {
+      "name": "assets/minecraft/textures/item/glistering_melon_slice.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        6,
+        8,
+        60,
+        56
+      ],
+      "opaque_pixels": 1702,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "62cde190a60412fc0fb3976badcfa404c89940ccceff57e9b98c79ba20ef898d"
+    },
+    {
+      "name": "assets/minecraft/textures/item/slime_ball.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        8,
+        60,
+        60
+      ],
+      "opaque_pixels": 2132,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "7a5ce6a5c0ee9c83d5634d1b5d43f268abb03fd90a71874db5f406bbf497f2eb"
+    },
+    {
+      "name": "assets/minecraft/textures/item/string.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        6,
+        62,
+        60
+      ],
+      "opaque_pixels": 1796,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "lead_head_transform_preserved": false,
+      "sha256": "e466bfa7a656a7ce6357fa2d490032894220298ccc30ac05854922518b6c323b"
+    }
+  ]
+}

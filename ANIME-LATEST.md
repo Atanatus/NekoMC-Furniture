@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL EVERYDAY v35**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v35
+- [Guide](anime-evolution/v35/README.md) | [Original art](anime-evolution/v35/Vista-Cel-Everyday-v35.png) | [QA](anime-evolution/v35/BUILD-QA.json) | [Audit](anime-evolution/v35/audit/README.md) | [Dependency guard](anime-evolution/v35/dependencies/README.md): 13 original everyday/crafting icons, cumulative 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors or effective custom target dependencies. 17 coverage/alpha tests and six dependency tests; runtime pending.
+
 - **CEL LUMEN v34**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v34
 - [Guide](anime-evolution/v34/README.md) | [Original art](anime-evolution/v34/Vista-Lumen-v34.png) | [QA](anime-evolution/v34/BUILD-QA.json) | [Seat preflight](anime-evolution/v34/seat-preflight/README.md): 8 original torch and lantern textures, two animated atlases unchanged structurally; cumulative 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors. 22 synthetic exact-seat preflight CLI tests, v31 converter integration, no world changes. Client and Windows validation pending.
 

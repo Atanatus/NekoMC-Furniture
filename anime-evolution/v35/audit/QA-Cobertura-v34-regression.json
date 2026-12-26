@@ -1,0 +1,471 @@
+{
+  "client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+  "families": {
+    "block": {
+      "absent_fallback": 0,
+      "changed_bytes": 1322,
+      "changed_unknown_provenance": 0,
+      "directed_art": 85,
+      "inventory": 1322,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 1322,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 1237
+    },
+    "colormap": {
+      "absent_fallback": 3,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 3,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "effect": {
+      "absent_fallback": 1,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 1,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "entity": {
+      "absent_fallback": 98,
+      "changed_bytes": 563,
+      "changed_unknown_provenance": 119,
+      "directed_art": 0,
+      "inventory": 661,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 563,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 444,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "entity/equipment": {
+      "absent_fallback": 46,
+      "changed_bytes": 39,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 85,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 39,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 39,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "environment": {
+      "absent_fallback": 2,
+      "changed_bytes": 12,
+      "changed_unknown_provenance": 1,
+      "directed_art": 11,
+      "inventory": 14,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 12,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "font": {
+      "absent_fallback": 5,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 5,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "gui": {
+      "absent_fallback": 572,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 572,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "item": {
+      "absent_fallback": 0,
+      "changed_bytes": 836,
+      "changed_unknown_provenance": 0,
+      "directed_art": 169,
+      "inventory": 836,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 836,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 12,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 655
+    },
+    "map": {
+      "absent_fallback": 42,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 42,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "misc": {
+      "absent_fallback": 13,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 13,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "mob_effect": {
+      "absent_fallback": 41,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 41,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "painting": {
+      "absent_fallback": 52,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 52,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "palettes": {
+      "absent_fallback": 17,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 17,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    },
+    "particle": {
+      "absent_fallback": 0,
+      "changed_bytes": 306,
+      "changed_unknown_provenance": 0,
+      "directed_art": 62,
+      "inventory": 306,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 306,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 244
+    },
+    "trims": {
+      "absent_fallback": 40,
+      "changed_bytes": 0,
+      "changed_unknown_provenance": 0,
+      "directed_art": 0,
+      "inventory": 40,
+      "orientation_only": 0,
+      "present_identical_rgba_different_bytes": 0,
+      "present_modified_rgba": 0,
+      "present_unchanged_bytes": 0,
+      "targeted_finish": 0,
+      "v07_creature_uv_pipeline": 0,
+      "v07_general_pipeline_no_later_proof": 0
+    }
+  },
+  "native_custom_aliases_counted": 0,
+  "native_path_evidence_overlap": 36,
+  "pack_pin": "stage_qa_v34",
+  "pack_sha256": "7530a430ace1e5ddcc5bc69a5a06663ccdb671e3b74fd518bf6b3af34ab83dac",
+  "priority_candidates": {
+    "fictional_alchemy_and_craft": [
+      "glass_bottle",
+      "experience_bottle",
+      "fermented_spider_eye",
+      "blaze_powder",
+      "glistering_melon_slice",
+      "slime_ball",
+      "string"
+    ],
+    "food_and_tableware": [
+      "cake",
+      "sugar"
+    ],
+    "urban_accessories": [
+      "lead",
+      "saddle",
+      "bucket",
+      "water_bucket",
+      "milk_bucket",
+      "flint_and_steel"
+    ]
+  },
+  "runtime_visual": "not evaluated",
+  "stage_evidence": {
+    "10": [
+      {
+        "kind": "directed_art",
+        "native_targets": 24,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "source literal loops + QA + final changed pixel",
+        "verified": 24
+      },
+      {
+        "kind": "targeted_finish",
+        "native_targets": 28,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "source layer loop + QA + final changed pixel",
+        "verified": 28
+      }
+    ],
+    "14": [
+      {
+        "kind": "targeted_finish",
+        "native_targets": 23,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 23
+      }
+    ],
+    "16": [
+      {
+        "kind": "directed_art",
+        "native_targets": 17,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 17
+      }
+    ],
+    "18": [
+      {
+        "kind": "directed_art",
+        "native_targets": 22,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 22
+      }
+    ],
+    "19": [
+      {
+        "kind": "directed_art",
+        "native_targets": 48,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 48
+      }
+    ],
+    "21": [
+      {
+        "kind": "orientation_finish",
+        "native_targets": 36,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 36
+      }
+    ],
+    "23": [
+      {
+        "kind": "directed_art",
+        "native_targets": 27,
+        "non_native_or_unmatched": 9,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 27
+      }
+    ],
+    "24": [
+      {
+        "kind": "directed_art",
+        "native_targets": 28,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "per-stage exact QA target + final changed pixel",
+        "verified": 28
+      }
+    ],
+    "27": [
+      {
+        "kind": "directed_art",
+        "native_targets": 24,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 0,
+        "overlay_pixel_matches": 24,
+        "overlay_targets": 24,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 24
+      }
+    ],
+    "28": [
+      {
+        "kind": "directed_art",
+        "native_targets": 24,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 0,
+        "overlay_pixel_matches": 24,
+        "overlay_targets": 24,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 24
+      }
+    ],
+    "29": [
+      {
+        "kind": "directed_art",
+        "native_targets": 22,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 2,
+        "overlay_pixel_matches": 22,
+        "overlay_targets": 22,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 22
+      }
+    ],
+    "30": [
+      {
+        "kind": "directed_art",
+        "native_targets": 17,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 0,
+        "overlay_pixel_matches": 17,
+        "overlay_targets": 17,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 17
+      }
+    ],
+    "32": [
+      {
+        "kind": "directed_art",
+        "native_targets": 14,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 0,
+        "overlay_pixel_matches": 14,
+        "overlay_targets": 14,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 14
+      }
+    ],
+    "33": [
+      {
+        "kind": "directed_art",
+        "native_targets": 16,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 16,
+        "overlay_pixel_matches": 16,
+        "overlay_targets": 16,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 16
+      }
+    ],
+    "34": [
+      {
+        "kind": "directed_art",
+        "native_targets": 8,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "overlay_byte_matches": 8,
+        "overlay_pixel_matches": 8,
+        "overlay_targets": 8,
+        "overlay_unverified": 0,
+        "proof": "original overlay exact native path + decoded RGBA equality",
+        "verified": 8
+      }
+    ],
+    "8": [
+      {
+        "kind": "directed_art",
+        "native_targets": 36,
+        "non_native_or_unmatched": 0,
+        "not_verified": 0,
+        "proof": "source literal loops + per-stage QA + final changed pixel",
+        "verified": 36
+      }
+    ]
+  },
+  "status": "PASS_READ_ONLY",
+  "totals": {
+    "absent_fallback": 932,
+    "changed_bytes": 3078,
+    "changed_unknown_provenance": 120,
+    "directed_art": 327,
+    "inventory": 4010,
+    "orientation_only": 0,
+    "present_identical_rgba_different_bytes": 0,
+    "present_modified_rgba": 3078,
+    "present_unchanged_bytes": 0,
+    "targeted_finish": 51,
+    "v07_creature_uv_pipeline": 444,
+    "v07_general_pipeline_no_later_proof": 2136
+  },
+  "unique_native_binary_contents": 3864
+}

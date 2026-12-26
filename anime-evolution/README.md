@@ -68,3 +68,6 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL LUMEN v34
 8 original torch/lantern textures, two native animated atlases kept, exact 12,574-entry full rebuild and zero atlas errors; read-only seat preflight with 22 synthetic CLI tests and v31 converter integration. [Guide](v34/README.md), [Original art](v34/Vista-Lumen-v34.png), [QA](v34/BUILD-QA.json), [Seat preflight](v34/seat-preflight/README.md). See the latest release for reproducible source.
+
+## CEL EVERYDAY v35
+13 original everyday and fictional crafting icons, exact 12,574-entry full rebuild and zero atlas or effective custom dependencies, expanded read-only coverage and alpha audit. [Guide](v35/README.md), [Original art](v35/Vista-Cel-Everyday-v35.png), [QA](v35/BUILD-QA.json), [Audit](v35/audit/README.md), [Dependency guard](v35/dependencies/README.md). See the latest release for reproducible source.
