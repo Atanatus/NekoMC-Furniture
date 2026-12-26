@@ -71,3 +71,6 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL EVERYDAY v35
 13 original everyday and fictional crafting icons, exact 12,574-entry full rebuild and zero atlas or effective custom dependencies, expanded read-only coverage and alpha audit. [Guide](v35/README.md), [Original art](v35/Vista-Cel-Everyday-v35.png), [QA](v35/BUILD-QA.json), [Audit](v35/audit/README.md), [Dependency guard](v35/dependencies/README.md). See the latest release for reproducible source.
+
+## CEL CANOPY v36
+14 original opaque RGB foliage mosaics, seven neutral tinted and seven intrinsic colors; exact local alpha, dark_cutout metadata intact, 12,574-entry full rebuild and zero effective custom dependencies/atlas errors. [Guide](v36/README.md), [Original art](v36/Vista-Cel-Canopy-v36.png), [QA](v36/BUILD-QA.json), [Audit](v36/audit/README.md), [Dependency guard](v36/dependencies/README.md). No native alpha is distributed. See latest release for reproducible source.

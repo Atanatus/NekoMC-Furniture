@@ -1,0 +1,25 @@
+{
+  "status": "PASS_OFFLINE",
+  "full_source_rebuild": "PASS",
+  "profile": "balanced",
+  "platform": "Linux",
+  "entries": 12574,
+  "native_block_textures": 1322,
+  "canonical_rgb_visible_local_alpha_exact": 14,
+  "native_alpha_distributed": false,
+  "decoded_pack_entries_identical_to_incremental": 12574,
+  "decoded_differences": 0,
+  "changed_vs_v35": 15,
+  "sha256": "0e018db1d5bedfe5e4b525dc6beb011dc01dbb5c170db394ca128ee0675526b0",
+  "sha1": "86d8ea6aa0546cbcae98d60d43bf993e86629e6e",
+  "bytes": 35759253,
+  "runtime_validation": "pending Windows and Minecraft; no pack installed",
+  "atlas_postbuild": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "errors": 0,
+    "effective_custom_target_dependencies": 0,
+    "exit": 0
+  },
+  "delivery_guard_active": true
+}

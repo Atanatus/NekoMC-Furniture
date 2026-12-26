@@ -1,0 +1,6 @@
+# Apéndice v36, 08 CET (offline)
+- Fuente histórico-v34/ y histórico-v35/ intacta, auditoría con selector 34/35/36 explícito. 28 pruebas sintéticas (14 cobertura, 6 alfa, 8 dependency) PASS; resultados previos reproducidos, nunca cambiar informes sellados.
+- CANOPY v36: 14/14 RGB originales opacos coinciden en píxel visible, con máscara nativa local nearest exacta. La transparencia del cliente no se distribuye. Alfa global 717/717 opacos, 1322/1322 presentes, 35 diferencias históricas, nada nuevo; no certificar geometría. El overlay RGB no puede compararse como RGBA completo.
+- 354 recursos con arte dirigido (+14), 51 acabado, 444 fauna v07, 2109 pipeline general, 120 origen desconocido. 3078 RGBA modificados y 932 fallback no son métricas de calidad. La intervención mantiene función, máscaras, modelos y protecciones previas; render y mipmap reales pendientes.
+- Guard de dependencias de v35 ampliado a block/item nativos exactos, sin añadir alias. Sobre base v35 14/14 objetivos, cero referencias custom efectivas y cero errores atlas (8316 contextos, 4253 definiciones). No se duplican módulos atlas acumulados.
+- Priorizar coherencia y lectura visual en cliente, no versiones por porcentaje. Ninguna modificación al servidor, mapa, pack activo o GitHub en esta auditoría.

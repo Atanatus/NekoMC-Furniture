@@ -1,0 +1,119 @@
+{
+  "status": "PASS_OFFLINE",
+  "textures": 14,
+  "checks": [
+    {
+      "native_path": "assets/minecraft/textures/block/acacia_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0314,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/azalea_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0633,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/birch_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0265,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/cherry_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 0.9978,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/dark_oak_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 0.9189,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/flowering_azalea_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.1566,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/jungle_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 0.9985,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/mangrove_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0591,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/oak_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.1203,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/orange_poplar_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.1173,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/pale_oak_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0949,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/red_poplar_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.1592,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/spruce_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0046,
+      "dark_cutout_unchanged": true
+    },
+    {
+      "native_path": "assets/minecraft/textures/block/yellow_poplar_leaves.png",
+      "opaque_rgb_overlay": true,
+      "exact_local_alpha": true,
+      "visible_rgb_exact": true,
+      "luma_ratio": 1.0822,
+      "dark_cutout_unchanged": true
+    }
+  ],
+  "native_alpha_distributed": false
+}

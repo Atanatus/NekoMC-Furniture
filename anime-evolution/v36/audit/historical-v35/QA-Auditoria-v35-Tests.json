@@ -1,0 +1,13 @@
+{
+  "coverage_unit_tests_pass": 11,
+  "alpha_unit_tests_pass": 6,
+  "v34_coverage_regression": "exact historical JSON excluding synthetic test annotation",
+  "v34_alpha_regression": "exact historical JSON",
+  "v35_incremental_coverage": "PASS",
+  "v35_overlay_pixel_matches": 13,
+  "v35_overlay_byte_matches": 13,
+  "v35_alpha_vs_v34": "exact JSON except pack sha256",
+  "v35_source_cli_rerun": "byte-identical JSON",
+  "runtime_visual": "not evaluated",
+  "source_pack_world_changes": 0
+}

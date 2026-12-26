@@ -1,0 +1,344 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 36,
+  "leaves": 14,
+  "rgb_originals": 14,
+  "neutral_tinted": 7,
+  "intrinsic_color": 7,
+  "exact_alpha": 14,
+  "native_definition_checks": 44,
+  "native_models_changed": 0,
+  "physical_lighting_changes": 0,
+  "total_entries": 12574,
+  "changed_entries": 15,
+  "other_entries_unchanged": 12559,
+  "world_changes": 0,
+  "source_sha256": "077068a1fe8a68ffbf276768cde674cae4aacb30653cfe92c75d33cf0dd0d7b3",
+  "pack_sha256": "1f480829a9947267865603413bbe6634918efbba3bbd75027867e479eab67e59",
+  "pack_sha1": "aae007c051e6879738e32317881fcb81fc60a95d",
+  "runtime_validation": "pending Minecraft; simulated item tint and 3x3 preview only",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/block/acacia_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        72,
+        181,
+        24
+      ],
+      "morphology": "compound",
+      "prior_visible_luma": 150.476,
+      "new_visible_luma": 155.202,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 23.8047,
+      "internal_edge_energy": 26.3255,
+      "rgba_sha256": "2b53723c2186e85752407ce3ab85fe51f59a896bf56150e2d1fb5b8d5cb9ceab",
+      "canonical_rgb_sha256": "b433755786daee6c0c2761d5b1ead4e3140e4f77b8809941ca2870f816c1d94e"
+    },
+    {
+      "name": "assets/minecraft/textures/block/azalea_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "oval",
+      "prior_visible_luma": 103.816,
+      "new_visible_luma": 110.39,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 10.138,
+      "internal_edge_energy": 12.8414,
+      "rgba_sha256": "121afeb45d808bf272798ebfa596eccf6d1c969634b1e4acc5de3fc05b73ba92",
+      "canonical_rgb_sha256": "d076ac39f3841da9ead533252a409bd55227cc050277342450cf6f3ba099f70d"
+    },
+    {
+      "name": "assets/minecraft/textures/block/birch_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        128,
+        167,
+        85
+      ],
+      "morphology": "triangle",
+      "prior_visible_luma": 128.24,
+      "new_visible_luma": 131.641,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 13.8281,
+      "internal_edge_energy": 14.4643,
+      "rgba_sha256": "202e24991ce908b4968f53d970b1e97970f6bf07cdfa30524bdf670f8a1a6bbc",
+      "canonical_rgb_sha256": "c39accda0f448f9693d34af932de9be32f51743748554257d6fd9436de11a89d"
+    },
+    {
+      "name": "assets/minecraft/textures/block/cherry_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "petal",
+      "prior_visible_luma": 181.208,
+      "new_visible_luma": 180.805,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 14.8229,
+      "internal_edge_energy": 12.1627,
+      "rgba_sha256": "1699f8bb97214b727bcb49d402a704e180e28f17446d5034c49b74573fd0896f",
+      "canonical_rgb_sha256": "ff09435933945a3e0ce1e581defd1042be6c5d461f043c66dcf92bcb48e9fb84"
+    },
+    {
+      "name": "assets/minecraft/textures/block/dark_oak_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        72,
+        181,
+        24
+      ],
+      "morphology": "lobed",
+      "prior_visible_luma": 150.483,
+      "new_visible_luma": 138.279,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 11.9688,
+      "internal_edge_energy": 14.0122,
+      "rgba_sha256": "a2b860c19f2fa12d5c576df1b413a7047970a43a06591412fc0e456a1cbc717d",
+      "canonical_rgb_sha256": "1b669a1fe9b2b8a9a71d2972bf476e99467cce598b13cdbb051efe01a576d6d9"
+    },
+    {
+      "name": "assets/minecraft/textures/block/flowering_azalea_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "oval",
+      "prior_visible_luma": 103.667,
+      "new_visible_luma": 119.903,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 8.6146,
+      "internal_edge_energy": 14.5976,
+      "rgba_sha256": "5b3f0a93dde224f98653eb5f4ae080bbeff746fc839ceb995fea91289b3f9742",
+      "canonical_rgb_sha256": "c1e7bcb8614c8c7d7a93cc5757284bbffe48e8e6e4a84e8dc66a420d35980c22"
+    },
+    {
+      "name": "assets/minecraft/textures/block/jungle_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        72,
+        181,
+        24
+      ],
+      "morphology": "lance",
+      "prior_visible_luma": 154.873,
+      "new_visible_luma": 154.646,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 13.4531,
+      "internal_edge_energy": 17.6205,
+      "rgba_sha256": "6aa4dff3d08c232b12bc8b6347344ba0d57e28752a28544494df066d0e771d1e",
+      "canonical_rgb_sha256": "02be8026da917c543b95aebf7bfa668fcf4d049dbb0b4adcf375284842f162cd"
+    },
+    {
+      "name": "assets/minecraft/textures/block/mangrove_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        146,
+        198,
+        72
+      ],
+      "morphology": "oval",
+      "prior_visible_luma": 130.16,
+      "new_visible_luma": 137.859,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 18.1016,
+      "internal_edge_energy": 14.5222,
+      "rgba_sha256": "91579f62d40d6c4dbc9936725e6ceabd2b2e41f395935e20f4d16746054b6c88",
+      "canonical_rgb_sha256": "24e5ef965c4fabb37f59129e5a474f71d0697b8a0c573c7b4daacdca14710406"
+    },
+    {
+      "name": "assets/minecraft/textures/block/oak_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        72,
+        181,
+        24
+      ],
+      "morphology": "lobed",
+      "prior_visible_luma": 144.013,
+      "new_visible_luma": 161.335,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 16.6406,
+      "internal_edge_energy": 16.8021,
+      "rgba_sha256": "ba8b4cc4b4e82e06f0bd84807bfd1358a4e4be07e6d926d552447b2d4ec88bdc",
+      "canonical_rgb_sha256": "4f8d8f60252d3d7a410466cb09b72da6f0915e73d1bd23a2ae32d446e68c3d95"
+    },
+    {
+      "name": "assets/minecraft/textures/block/orange_poplar_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "heart",
+      "prior_visible_luma": 103.668,
+      "new_visible_luma": 115.826,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 9.6276,
+      "internal_edge_energy": 12.9463,
+      "rgba_sha256": "9fe55c456df7fb9e34c1ef854902e7b3679ed177f35bdae0da2b5650ec9e27d4",
+      "canonical_rgb_sha256": "33f4cceb154e135e9e6c60d39dc876615fb9f3583596d845ca1e853099dc9710"
+    },
+    {
+      "name": "assets/minecraft/textures/block/pale_oak_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "lobed",
+      "prior_visible_luma": 121.354,
+      "new_visible_luma": 132.87,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 11.5286,
+      "internal_edge_energy": 15.9367,
+      "rgba_sha256": "f47976e3583d85bf9b0e77827353bf6e4d412fd36de245b4387fe1cb5095e085",
+      "canonical_rgb_sha256": "3c126ad3cb4841ab11b930fd751fee2f90d3a5d3d5b0f4f6a75795f9b7101378"
+    },
+    {
+      "name": "assets/minecraft/textures/block/red_poplar_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "heart",
+      "prior_visible_luma": 70.537,
+      "new_visible_luma": 81.767,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 14.1016,
+      "internal_edge_energy": 13.2339,
+      "rgba_sha256": "f5134df081d436a4e8efbc6d7c2c8ae05b0e545c2f6c6492f9fbd2f123b63922",
+      "canonical_rgb_sha256": "f340c38236ad532f97c98e7262bbb7f2cce7f471998406f45c177f176f027c54"
+    },
+    {
+      "name": "assets/minecraft/textures/block/spruce_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": true,
+      "simulated_item_tint": [
+        97,
+        153,
+        97
+      ],
+      "morphology": "needle",
+      "prior_visible_luma": 122.759,
+      "new_visible_luma": 123.318,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 29.5703,
+      "internal_edge_energy": 24.2923,
+      "rgba_sha256": "99174fb6b7926938d29441281dbfd19f3f0f1d2e61b3cf9cdf14c8f22b1f8a0b",
+      "canonical_rgb_sha256": "d6eb1ec5c1bafcf44305f8ec39f7088386a49d00eb114fa30093a948775b007c"
+    },
+    {
+      "name": "assets/minecraft/textures/block/yellow_poplar_leaves.png",
+      "size": [
+        64,
+        64
+      ],
+      "original_mode": "RGB",
+      "exact_alpha": true,
+      "native_alpha_source_local_only": true,
+      "tinted_neutral": false,
+      "simulated_item_tint": null,
+      "morphology": "heart",
+      "prior_visible_luma": 142.113,
+      "new_visible_luma": 153.801,
+      "native_mipmap_strategy": "dark_cutout",
+      "periodic_3x3_exact": true,
+      "seam_energy": 13.3802,
+      "internal_edge_energy": 15.2181,
+      "rgba_sha256": "e21c2877bb4a2a0bc814141a532cebfb2c4667eb4268b39aca4745e764028ff6",
+      "canonical_rgb_sha256": "3bef001ce2a4e71503bd7f1d0a66bd6b585b5f15445d559106d8b303231f7a7c"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "coverage_unit_tests_pass": 14,
+  "alpha_unit_tests_pass": 6,
+  "dependency_unit_tests_pass": 8,
+  "v34_coverage_regression": "exact historical JSON excluding synthetic test annotation",
+  "v35_coverage_regression": "exact historical JSON",
+  "v35_original_item_dependency_regression": "PASS",
+  "v36_canonical_dependency": "PASS; 14 exact targets, zero custom effective dependencies",
+  "v36_incremental_coverage": "PASS",
+  "v36_original_rgb_visible_native_alpha_matches": 14,
+  "v36_alpha_vs_v35": "exact JSON except pack sha256",
+  "v36_source_cli_rerun": "byte-identical JSON",
+  "runtime_visual": "not evaluated",
+  "source_pack_world_changes": 0
+}

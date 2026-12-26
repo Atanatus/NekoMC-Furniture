@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL CANOPY v36**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v36
+- [Guide](anime-evolution/v36/README.md) | [Original art](anime-evolution/v36/Vista-Cel-Canopy-v36.png) | [QA](anime-evolution/v36/BUILD-QA.json) | [Audit](anime-evolution/v36/audit/README.md) | [Dependency guard](anime-evolution/v36/dependencies/README.md): 14 original RGB foliage mosaics, exact local alpha and unchanged dark_cutout metadata, 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors or effective custom dependencies. 28 audit tests; runtime pending.
+
 - **CEL EVERYDAY v35**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v35
 - [Guide](anime-evolution/v35/README.md) | [Original art](anime-evolution/v35/Vista-Cel-Everyday-v35.png) | [QA](anime-evolution/v35/BUILD-QA.json) | [Audit](anime-evolution/v35/audit/README.md) | [Dependency guard](anime-evolution/v35/dependencies/README.md): 13 original everyday/crafting icons, cumulative 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors or effective custom target dependencies. 17 coverage/alpha tests and six dependency tests; runtime pending.
 
