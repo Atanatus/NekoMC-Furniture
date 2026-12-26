@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "entries_compared": 12574,
+  "differing_content_entries": 0,
+  "canonical_byte_matches": 64,
+  "fresh_sha256": "4f4cf7c52c80cf53894ea15cf4b0181f07f3322f3b1fc87fe3baa7c27575763c",
+  "fresh_sha1": "105e62ba1c243cc0df2c7659d3e9b654f2ff20ac",
+  "incremental_sha256": "ccfc6425b5c1f146c3dbdcbe39a36cc7ff400ce244bf01c4fd9024543490fd40",
+  "atlas": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 64,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "4f4cf7c52c80cf53894ea15cf4b0181f07f3322f3b1fc87fe3baa7c27575763c",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "820fef7991a617d8539a294563c8e05a9efb041abb2cf50fc13ffc73cd66037b",
+    "status": "PASS"
+  },
+  "native_definition_checks": 66,
+  "prior_directed_art_overlap": 0
+}

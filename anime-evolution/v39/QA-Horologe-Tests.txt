@@ -1,0 +1,12 @@
+test_alpha (test_horologe.TestClock.test_alpha) ... ok
+test_canonical (test_horologe.TestClock.test_canonical) ... ok
+test_inverted (test_horologe.TestClock.test_inverted) ... ok
+test_mirrored (test_horologe.TestClock.test_mirrored) ... ok
+test_missing_disc (test_horologe.TestClock.test_missing_disc) ... ok
+test_phase (test_horologe.TestClock.test_phase) ... ok
+test_stationary (test_horologe.TestClock.test_stationary) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.005s
+
+OK

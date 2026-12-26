@@ -1,0 +1,17 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 39,
+  "clock_frames": 64,
+  "native_dispatch_unchanged": true,
+  "native_definitions": 66,
+  "total_entries": 12574,
+  "changed_entries": 65,
+  "other_entries_unchanged": 12509,
+  "canonical_pngs": 64,
+  "phase_checks_64_and_16": 256,
+  "source_sha256": "69bf00978938b0fef6f2e37046179998efc50ab1ab8880a194264a8cb2f3a6ea",
+  "pack_sha256": "ccfc6425b5c1f146c3dbdcbe39a36cc7ff400ce244bf01c4fd9024543490fd40",
+  "pack_sha1": "8d2b3d4ab96d7e5a5a63a1e90a95df200f3cc71c",
+  "world_changes": 0,
+  "runtime_validation": "pending Minecraft"
+}
