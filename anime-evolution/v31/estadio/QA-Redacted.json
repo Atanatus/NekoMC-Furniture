@@ -1,0 +1,13 @@
+{
+  "scope": "public source only, independent lab",
+  "api": "Paper 26.4 build 66 alpha, JDK 25",
+  "java_assertions_pass": 487521,
+  "entry_parser_cases_pass": 15,
+  "converter_tests_pass": 7,
+  "ball_asset_tests_pass": 1,
+  "r02_class_and_descriptor_entries_identical": 17,
+  "r03_ball_asset_entries_identical": 8,
+  "runtime_observed": {"plugin_loaded": true, "field_samples_pass": "7/7", "seat_samples_pass": "27/27", "row_displays": 13, "match_started_and_stopped": true, "ball_atlas_visual_failure": true},
+  "pending": ["client render of corrected atlas", "seat pose", "full match physics and scoring", "performance under load"],
+  "server_world_pack_changes": 0
+}

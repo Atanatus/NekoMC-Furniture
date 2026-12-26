@@ -1,0 +1,356 @@
+{
+  "carrier": "minecraft:paper",
+  "model_id": "nekomc:furniture/<id>",
+  "models": [
+    {
+      "id": "estadio_inodoro",
+      "bounds": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          14,
+          16,
+          16
+        ]
+      ],
+      "footprint_xzy": [
+        1,
+        1,
+        1
+      ],
+      "elements": 11,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Standalone enclosed-cubicle sanitary fixture; standing access at front, no real plumbing",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_urinarios_3",
+      "bounds": [
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          32,
+          24,
+          16
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        2
+      ],
+      "elements": 23,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Three compact urinals, common back/service panel; standing area north",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_ducha",
+      "bounds": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          14,
+          29,
+          16
+        ]
+      ],
+      "footprint_xzy": [
+        1,
+        1,
+        2
+      ],
+      "elements": 8,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Shower head and controls on back service panel; keep one real user tile north; water not simulated",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_lavabo_doble",
+      "bounds": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          29,
+          16
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        2
+      ],
+      "elements": 20,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Two sinks and mirrors; public approach north",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_taquilla_elite",
+      "bounds": [
+        [
+          0,
+          0,
+          0.8
+        ],
+        [
+          32,
+          31.5,
+          16
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        2
+      ],
+      "elements": 22,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Two team locker spaces with storage/bench/jersey; approach north",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_camilla_fisio",
+      "bounds": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          31,
+          11.4,
+          14
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        1
+      ],
+      "elements": 10,
+      "front": "both-long-sides",
+      "mode": "floor",
+      "detail": "Sterile padded treatment table; access along both long sides, no medical functionality",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_crioterapia",
+      "bounds": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          31,
+          14,
+          31
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        2,
+        1
+      ],
+      "elements": 12,
+      "front": "front-service",
+      "mode": "floor",
+      "detail": "Original hydrotherapy vessel visual; no live water/temperature simulation",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_vitrina_trofeos",
+      "bounds": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          31,
+          15
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        2
+      ],
+      "elements": 22,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Two original geometric cups on enclosed-frame display plinth; front unobstructed",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_vitrina_camisetas",
+      "bounds": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          32,
+          30,
+          16
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        2
+      ],
+      "elements": 18,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Two generic original jerseys, no real club logo; front north",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_banquillo_2",
+      "bounds": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          32,
+          22,
+          15
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        1,
+        2
+      ],
+      "elements": 15,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Two original team bench seats; physical shelter supplied by architecture, visual only",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_asiento_tecnico",
+      "bounds": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          16,
+          22,
+          15
+        ]
+      ],
+      "footprint_xzy": [
+        1,
+        1,
+        2
+      ],
+      "elements": 8,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Original team/VIP accent seat; visual only until a compatible seating interaction",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_prensa_puesto",
+      "bounds": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          32,
+          20,
+          31
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        2,
+        2
+      ],
+      "elements": 20,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Two chairs integrated behind table, operator faces north; actual microphones/network not simulated",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_prensa_atril",
+      "bounds": [
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          14,
+          25,
+          14
+        ]
+      ],
+      "footprint_xzy": [
+        1,
+        1,
+        2
+      ],
+      "elements": 6,
+      "front": "north/-z",
+      "mode": "floor",
+      "detail": "Microphone stand / podium visual, front audience-facing north",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    },
+    {
+      "id": "estadio_uco_puesto",
+      "bounds": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          25,
+          32
+        ]
+      ],
+      "footprint_xzy": [
+        2,
+        2,
+        2
+      ],
+      "elements": 20,
+      "front": "operator-north/-z",
+      "mode": "floor",
+      "detail": "Original control-desk and two screens; visual simulation only, no live CCTV or security claim",
+      "catalogue_collision_mode": "interaction; actual physics not verified; architectural circulation uses conservative bounds"
+    }
+  ]
+}

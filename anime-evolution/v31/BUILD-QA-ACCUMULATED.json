@@ -1,0 +1,3264 @@
+{
+  "status": "PASS",
+  "native_block_png": 1322,
+  "creature_textures": 444,
+  "tool_icons": 36,
+  "menu_icons": 90,
+  "armor_icons": 24,
+  "equipment_layers": 28,
+  "changed_entries_from_v09": 53,
+  "original_pack_sha256": "0764e086adfa841021a59e5316d68985fa74643a04c32df3a3c830406b58ad9e",
+  "rebuilt_pack_sha256": "f7162986b736404eaea47457d605eac3f81a36e6ab1c650744ce32e330fdbd5f",
+  "entries_compared": 12226,
+  "missing_entries": 0,
+  "extra_entries": 0,
+  "differing_content_entries": 0,
+  "world_changes": 0,
+  "actual_v10_gameplay": "PENDING",
+  "latest_system_v12": {
+    "status": "PASS",
+    "catalog_v12_sha256": "b3b0564f09054149335cbe0542bfa5fc705e66342212a7bb8c6623832fa38fb0",
+    "vida_v2_sha256": "c4f6351d444af368baf4070cf0deec451f1d6782c20083dd4ab7649686c1ce2f",
+    "catalog_baseline_sha256": "fca4b8a0322e9b2ccf16f5478b888a01ada872ac1f12ea89ae36d16e119610d4",
+    "catalog_resource_entries_preserved": 75,
+    "original_model_catalog_unchanged": true,
+    "graphics_pack": "CEL ARMORY v10",
+    "native_state_validation": {
+      "plans": 10,
+      "block_edits": 2968,
+      "pieces": 234,
+      "distinct_states": 32,
+      "result": "PASS"
+    },
+    "npc_route_validation": {
+      "routes": 20,
+      "adjusted_after_interiors": 3,
+      "checks": 40,
+      "cap": 10
+    },
+    "world_mutations": 0,
+    "runtime": "pending manual validation"
+  },
+  "latest_system_v13": {
+    "status": "PASS",
+    "plugin_version": "2.1.0",
+    "paper": "26.4",
+    "java": "25",
+    "route_checks": 38,
+    "reaction_checks": 40,
+    "global_cap": 10,
+    "peasant_profiles_percent": {
+      "flee": 60,
+      "defend": 30,
+      "armed": 10
+    },
+    "max_attacks_per_reaction": 4,
+    "runtime": "PENDING manual in-game validation",
+    "world_mutations": 0,
+    "pack_changes": 0,
+    "sha256": {
+      "Vida.java": "d1423f5c5ac5eb1ca1c13d797189a581caf7f47ab1c68a00f4e089307d789f22",
+      "ReactionPlan.java": "e7a0ea17eaf024347b03c09b5bdb64257d466d24728389a824cac57bf0641a97",
+      "RoutePlan.java": "459cfc75e8165ea03a48f74ed9a4d92dc4bbd4057601935ff6bcc32b5d2d2a94",
+      "ProbeRoutes.java": "a183408f703bde140faae2bab2001f68e0eb7a8403f984b82a198ccd7f31ff97",
+      "ProbeReactions.java": "bd6d90d3958d4fdce74fd1b9a99b4c192f0a51d3a6d62d31d7f9b2e8f2bb7153",
+      "Construir-Vida.ps1": "0546996d55a2d95c1395dde664f25e03e0d7c34066a99323a12a982a0aedfa4f",
+      "README.md": "ff0816224ae5e4f53580a293b19d95bf7cafdff51396967311776a1495c7ca61",
+      "plugin.yml": "c8093bd03ad405c411785c2844a598042675a35f439c9261404d930f640c3b54",
+      "routes.csv": "d85286d5dd047053cc96e39c8689102bb4a02cba6051008890f0350c2c2052b6",
+      "NekoMCVida-2.1.0.jar": "fad5fe858bae295e99c2c7cb0415c6de7898eaca3e1f4a63afbaec2d6afedca2"
+    }
+  },
+  "latest_graphics_v14": {
+    "status": "PASS",
+    "icon_count": 12,
+    "equipment_layers": 11,
+    "entries_compared": 12237,
+    "differing_content_entries": 0,
+    "pack_sha256": "6b15f0e4e4e8622fca37293030648a6d7e7f68f623eddca4d6e70be53eba8c45",
+    "rebuilt_pack_sha256": "21575cf412f98d125706c568a1e35f7c2f1e663468d48b60f8b52bdeb13327b8",
+    "world_changes": 0,
+    "runtime": "pending client"
+  },
+  "latest_system_v15": {
+    "status": "PASS",
+    "plugin_version": "2.2.0",
+    "paper": "26.4",
+    "java": "25",
+    "route_checks": 38,
+    "reaction_checks": 40,
+    "spawn_checks": 2731,
+    "global_cap": 10,
+    "preferred_spawn_distance": 12,
+    "min_spawn_distance": 3,
+    "max_spawn_distance": 44,
+    "npc_separation": 7,
+    "compiled_entries": 19,
+    "jar_sha256": "49c27c1269f62ac71432cf1bd808b7467517d99b4a964c3ec57748036b653397",
+    "rebuild_identical": true,
+    "pack_changes": 0,
+    "world_changes": 0,
+    "runtime": "pending client"
+  },
+  "latest_graphics_v16": {
+    "status": "PASS",
+    "food_icons": 17,
+    "entries_compared": 12237,
+    "differing_content_entries": 0,
+    "pack_sha256": "03412a598ca2a239b9eb2c9724250867011be4b7b00a826fc49b730ee54f5ca6",
+    "rebuilt_pack_sha256": "8ed76c032e07d52e0fc6b5fd24a4b7c9cfd4ab15b1010dc58af478c5afccf2da",
+    "world_changes": 0,
+    "runtime": "pending client"
+  },
+  "latest_system_v17": {
+    "status": "PASS",
+    "baseline_content_sha256": "563617254c993d46ea46a278f89ea6392d8cd43536e81e71e12311f0111def6b",
+    "jar_sha256": "68c59d4299a2488946a495e5fa54adb95c56f4d40e83b55f3da383cd7983a551",
+    "journal_probe": "PASS 801 collision journal checks",
+    "entries": 104,
+    "unrelated_entries_unchanged": 99,
+    "catalog_unchanged": true,
+    "collision_profiles_unchanged": true,
+    "automatic_collisions_default": false,
+    "world_changes": 0,
+    "resource_pack_changes": 0,
+    "runtime_in_game": "pending",
+    "rebuild_identical": true
+  },
+  "latest_graphics_v18": {
+    "status": "PASS",
+    "icon_count": 22,
+    "culinary_icons_total": 39,
+    "entries_compared": 12237,
+    "differing_content_entries": 0,
+    "pack_sha256": "e4a449f7dd9471f64235f197dd5455f7b245e1a2933ed94aa4a3bfbaa8a2b9b4",
+    "rebuilt_pack_sha256": "21847447c5a856b034c8fc889aff503355c54f16dfbdb4fc7459db957e7d47bd",
+    "world_changes": 0,
+    "runtime": "pending client"
+  },
+  "latest_graphics_v19": {
+    "status": "PASS",
+    "ambient_leaf_sprites": 48,
+    "families": 6,
+    "entries_compared": 12237,
+    "differing_content_entries": 0,
+    "pack_sha256": "0ccaca831012b5a0804606560068d4851d21c34dabaf00bcccd96613ed08fe98",
+    "rebuilt_pack_sha256": "68e45c1a21815d74f32d8ef986764d880181523dd7a18be1936ca56d7e102fbc",
+    "baseline_cloud_v18_sha256": "cfb09f9ffe15a725bcd9c546e883e44b033abb19092b6d87abc59bdd72858f33",
+    "native_client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+    "environment": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "pillow": "13.0.0",
+      "numpy": "2.3.5",
+      "opencv": "4.12.0.88"
+    },
+    "windows_v18_patch": "pending local PC",
+    "native_particle_definitions_changed": 0,
+    "added_raw_rgba_bytes_without_atlas_padding": 156672,
+    "world_changes": 0,
+    "runtime": "pending client"
+  },
+  "latest_system_v20": {
+    "status": "PASS",
+    "synthetic_tests": 43,
+    "cli_steps": 8,
+    "expected_cli_failures": 1,
+    "actual_pack_entries": 12237,
+    "actual_pack_size": 36092906,
+    "actual_pack_sha256": "d64376621d68cc8ec3fb4bffede15f2ef5de94800adba91e337d889fbe55d7da",
+    "world_changes": 0,
+    "paper_started": false,
+    "graphics_pack": "CEL BREEZE v19",
+    "windows_pending": false,
+    "windows_test_note": "CLI fixture and trusted packs passed; 40 of 43 original synthetic cases passed; 2 symlink fixtures unavailable WinError 1314; backslash path fixture normalized by Windows zipfile; validator cross-platform hardening pending."
+  },
+  "latest_graphics_v21": {
+    "status": "PASS",
+    "reviewed_tools": 36,
+    "corrected_axes": 7,
+    "corrected_hoes": 7,
+    "binary_alpha_tools": 36,
+    "native_model_changes": 0,
+    "native_item_definition_changes": 0,
+    "native_reference_orientation_verified": true,
+    "other_weapon_state_assets_unchanged": 21,
+    "total_entries": 12237,
+    "entries_changed": 37,
+    "pack_sha256": "8fe56e187473bd64663ae9b46bf5a11fe2b1a3334db641b05235d7b4aeaa2c88",
+    "pack_sha1": "8946dc9f7589b15bc7a910d3b733e19d55e112e0",
+    "world_changes": 0,
+    "runtime_validation": "pending in Minecraft first/third person and offhand",
+    "entries_compared": 12237,
+    "differing_content_entries": 0,
+    "rebuilt_pack_sha256": "e91ff3e5a486fb79b6e3b504e1c816e8fff42005de805c1453a9477a6ed02d6f",
+    "environment": "local Windows, incremental and cumulative builds",
+    "cli_delivery_fixture": [
+      "PASS",
+      "READY",
+      "FAIL",
+      "INSTALLED",
+      "PASS",
+      "RESTORED",
+      "INSTALLED",
+      "PASS"
+    ]
+  },
+  "latest_graphics_v22": {
+    "status": "PASS",
+    "carrier": "minecraft:petrified_oak_slab[type=double,waterlogged=false]",
+    "native_slab_states_checked": 6,
+    "native_slab_states_preserved": 5,
+    "asphalt_model_preserved": true,
+    "texture_alpha_opaque": true,
+    "native_textures_changed": 0,
+    "native_models_changed": 0,
+    "native_blockstate_overrides_added": 1,
+    "entries_added": 1,
+    "entries_changed": 1,
+    "total_entries": 12238,
+    "pack_sha256": "70b8b1d2ac3a098d4fa2690e3b523a26193b71ffb4737186a2a1d211139bb82b",
+    "pack_sha1": "f4d200efddec00f1aa36b3af5bac94949a77974e",
+    "world_changes": 0,
+    "runtime_validation": "pending client; no world migration needed",
+    "variants": [
+      {
+        "type": "bottom",
+        "waterlogged": false,
+        "model": "minecraft:block/petrified_oak_slab",
+        "changed": false
+      },
+      {
+        "type": "bottom",
+        "waterlogged": true,
+        "model": "minecraft:block/petrified_oak_slab",
+        "changed": false
+      },
+      {
+        "type": "top",
+        "waterlogged": false,
+        "model": "minecraft:block/petrified_oak_slab_top",
+        "changed": false
+      },
+      {
+        "type": "top",
+        "waterlogged": true,
+        "model": "minecraft:block/petrified_oak_slab_top",
+        "changed": false
+      },
+      {
+        "type": "double",
+        "waterlogged": false,
+        "model": "nekomc:block/asfalto_portuario",
+        "changed": true
+      },
+      {
+        "type": "double",
+        "waterlogged": true,
+        "model": "minecraft:block/oak_planks",
+        "changed": false
+      }
+    ],
+    "entries_compared": 12238,
+    "differing_content_entries": 0,
+    "rebuilt_pack_sha256": "662e86522ccc68b275d81def001342e629a163a88acb05dce2e1a9a2b2187a08",
+    "rebuild_method": "v22 applied independently to prior v21 incremental and full-rebuilt Windows packs (both hashes verified); no new full rerun",
+    "cli_delivery_fixture": [
+      "PASS",
+      "READY",
+      "FAIL",
+      "INSTALLED",
+      "PASS",
+      "RESTORED",
+      "INSTALLED",
+      "PASS"
+    ]
+  },
+  "latest_graphics_v23": {
+    "status": "PASS",
+    "original_textures": 36,
+    "native_textures": 27,
+    "custom_textures": 9,
+    "total_entries": 12238,
+    "entries_changed": 37,
+    "native_models_changed": 0,
+    "blockstates_changed": 0,
+    "road_binding_preserved": true,
+    "glass_alpha_exact": true,
+    "grass_tint_neutral": true,
+    "world_changes": 0,
+    "pack_sha256": "e562edbc724c5628b1198e620089d9bbbb78ae872112b95e9f4ce46d5af371cf",
+    "pack_sha1": "9efa25f0979af6c64eb2d2b6ea09a9ee968678bb",
+    "runtime_validation": "pending client",
+    "checks": [
+      {
+        "name": "assets/minecraft/textures/block/stone_bricks.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/smooth_stone.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/polished_andesite.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/polished_diorite.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/quartz_block_bottom.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/quartz_block_side.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/quartz_block_top.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/quartz_pillar_side.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/quartz_pillar_top.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/sandstone.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/sandstone_top.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/sandstone_bottom.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/cut_sandstone.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/dark_oak_planks.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/white_concrete.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/polished_blackstone.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/grass_block_top.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/gray_stained_glass.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/green_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/light_gray_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/brown_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/cyan_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/red_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/yellow_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/blue_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/minecraft/textures/block/orange_terracotta.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/asfalto_portuario.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/botanica/seto_muro.png",
+        "old_size": [
+          64,
+          128
+        ],
+        "new_size": [
+          64,
+          128
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/leaf.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/leafdark.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/leaflight.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/bark.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/barkdark.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/barklight.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      },
+      {
+        "name": "assets/nekomc/textures/block/vegetacion/vege_mat_cesped_corto.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_preserved": true,
+        "original_art": true
+      }
+    ],
+    "entries_compared": 12238,
+    "differing_content_entries": 0,
+    "rebuild_method": "v23 applied independently on two validated v22 Windows pack containers, including the previous independent rebuilt baseline; full V02 through V23 rerun not performed",
+    "rebuilt_pack_sha256": "b9752164898ac906e2bc94310387c01c018f182887547dc75efa29d8b235e69a",
+    "pack_delivery": {
+      "windows_synthetic_tests": 44,
+      "passed": 42,
+      "skipped_windows_symlink_privilege": 2,
+      "raw_zip_path_fixture_cases": 3,
+      "cli_results": [
+        "PASS",
+        "READY",
+        "FAIL",
+        "INSTALLED",
+        "PASS",
+        "RESTORED",
+        "INSTALLED",
+        "PASS"
+      ],
+      "pack_delivery_sha256": "fbe4c930d40f3c4e1551293c1b449954fe720cce41f5050276b2e46176844901"
+    }
+  },
+  "latest_graphics_v24": {
+    "status": "PASS",
+    "original_textures": 28,
+    "water_animated_frames": 64,
+    "water_frame_count_preserved": true,
+    "water_tint_neutral": true,
+    "overlay_alpha_exact": true,
+    "moon_phases": 8,
+    "corrected_phase_orientation_count": 6,
+    "particle_textures": 14,
+    "weather_textures": 2,
+    "native_models_changed": 0,
+    "blockstates_changed": 0,
+    "entries_changed": 29,
+    "total_entries": 12238,
+    "road_binding_preserved": true,
+    "world_changes": 0,
+    "pack_sha256": "77f01a40fa75169349cf72677530ee3eaeee50ec567ddcca3ec4a75189a02d00",
+    "pack_sha1": "cd9b80cf3493170298ade3b728f38eac0917d4df",
+    "runtime_validation": "pending client",
+    "checks": [
+      {
+        "name": "assets/minecraft/textures/environment/celestial/sun.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/block/water_still.png",
+        "old_size": [
+          64,
+          2048
+        ],
+        "new_size": [
+          64,
+          2048
+        ],
+        "alpha_min": 72,
+        "alpha_max": 170,
+        "alpha_mean": 79.02
+      },
+      {
+        "name": "assets/minecraft/textures/block/water_flow.png",
+        "old_size": [
+          64,
+          2048
+        ],
+        "new_size": [
+          64,
+          2048
+        ],
+        "alpha_min": 72,
+        "alpha_max": 170,
+        "alpha_mean": 79.04
+      },
+      {
+        "name": "assets/minecraft/textures/block/water_overlay.png",
+        "old_size": [
+          64,
+          64
+        ],
+        "new_size": [
+          64,
+          64
+        ],
+        "alpha_min": 180,
+        "alpha_max": 180,
+        "alpha_mean": 180.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/rain.png",
+        "old_size": [
+          64,
+          256
+        ],
+        "new_size": [
+          64,
+          256
+        ],
+        "alpha_min": 0,
+        "alpha_max": 123,
+        "alpha_mean": 1.95
+      },
+      {
+        "name": "assets/minecraft/textures/environment/snow.png",
+        "old_size": [
+          64,
+          256
+        ],
+        "new_size": [
+          64,
+          256
+        ],
+        "alpha_min": 0,
+        "alpha_max": 164,
+        "alpha_mean": 0.72
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/new_moon.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/waxing_crescent.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/first_quarter.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/waxing_gibbous.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/full_moon.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/waning_gibbous.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/third_quarter.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/environment/celestial/moon/waning_crescent.png",
+        "old_size": [
+          128,
+          128
+        ],
+        "new_size": [
+          128,
+          128
+        ],
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "alpha_mean": 255.0
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 22.24
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble_white.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 21.55
+      },
+      {
+        "name": "assets/minecraft/textures/particle/splash_0.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 10.73
+      },
+      {
+        "name": "assets/minecraft/textures/particle/splash_1.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 6.91
+      },
+      {
+        "name": "assets/minecraft/textures/particle/splash_2.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 3.06
+      },
+      {
+        "name": "assets/minecraft/textures/particle/splash_3.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 2.51
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble_pop_0.png",
+        "old_size": [
+          32,
+          32
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 7.11
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble_pop_1.png",
+        "old_size": [
+          32,
+          32
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 244,
+        "alpha_mean": 5.93
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble_pop_2.png",
+        "old_size": [
+          32,
+          32
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 191,
+        "alpha_mean": 3.0
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble_pop_3.png",
+        "old_size": [
+          32,
+          32
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 152,
+        "alpha_mean": 2.85
+      },
+      {
+        "name": "assets/minecraft/textures/particle/bubble_pop_4.png",
+        "old_size": [
+          32,
+          32
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 112,
+        "alpha_mean": 1.67
+      },
+      {
+        "name": "assets/minecraft/textures/particle/drip_hang.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 16.36
+      },
+      {
+        "name": "assets/minecraft/textures/particle/drip_fall.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "alpha_mean": 18.22
+      },
+      {
+        "name": "assets/minecraft/textures/particle/drip_land.png",
+        "old_size": [
+          16,
+          16
+        ],
+        "new_size": [
+          32,
+          32
+        ],
+        "alpha_min": 0,
+        "alpha_max": 239,
+        "alpha_mean": 7.41
+      }
+    ],
+    "entries_compared": 12238,
+    "differing_content_entries": 0,
+    "rebuild_method": "v24 applied independently to two validated v23 Windows pack containers; full cumulative rebuild not rerun this cycle",
+    "rebuilt_pack_sha256": "202caa615b030b0dfb2ee407c9df0d95def93ded6cbaa3b592d8ba997281cca9",
+    "cli_delivery_fixture": [
+      "PASS",
+      "READY",
+      "FAIL",
+      "INSTALLED",
+      "PASS",
+      "RESTORED",
+      "INSTALLED",
+      "PASS"
+    ]
+  },
+  "latest_graphics_v25": {
+    "status": "PASS",
+    "original_additions": 200,
+    "furniture_assets": 110,
+    "wardrobe_assets": 90,
+    "previous_entries": 12238,
+    "total_entries": 12438,
+    "previous_entry_changes": 1,
+    "native_changes": 0,
+    "world_changes": 0,
+    "pack_sha256": "d18c478606b4a8e1a76c541292c958cbb584585f8c7ac76d065831061ebc0cb6",
+    "pack_sha1": "572af2e19b99f7057a1a8c83baf94bfb50918d35",
+    "runtime_validation": "pending client",
+    "entries_compared": 12438,
+    "differing_content_entries": 0,
+    "rebuild_method": "v25 overlay integration independently on both validated v24 Windows pack containers; full cumulative build not rerun",
+    "rebuilt_pack_sha256": "81490b931f16bd1e556685c02e44d9d532b0066a580f15e28e72f4a59081f4d4",
+    "complex_delivery": {
+      "status": "PASS",
+      "actual_artifacts": true,
+      "steps": [
+        "PASS",
+        "READY",
+        "DENIED_WITHOUT_STOP_CONFIRM",
+        "INSTALLED",
+        "PASS",
+        "ALREADY_APPLIED",
+        "RESTORED",
+        "INSTALLED"
+      ],
+      "plugin_targets": 6,
+      "world_changes": 0,
+      "unrelated_plugin_unchanged": true,
+      "paper_started": false
+    },
+    "server_modules": {
+      "catalog_original_new_placeable": 22,
+      "portable_consumables": 3,
+      "dynamic_cart": 1,
+      "wardrobe_outfits": 6,
+      "wardrobe_prendas": 18,
+      "elevator_geometry_checks": 5054,
+      "systems_math_checks": 15175,
+      "lighting_scene_checks": 6484,
+      "cinema_server_protocol_checks": 45,
+      "cinema_client_offline_checks": 73,
+      "native_client_browser_runtime": "not tested",
+      "runtime_all_modules": "pending"
+    }
+  },
+  "latest_graphics_v26": {
+    "status": "PASS_OFFLINE",
+    "base_sha256": "d18c478606b4a8e1a76c541292c958cbb584585f8c7ac76d065831061ebc0cb6",
+    "candidate_sha256": "1d7548a06414064a5cc3ff86e31ea4c1764624aae51313f5a873a8534fe58965",
+    "candidate_sha1": "90924c335674358dff2cb6d792d9bc584c5d2d4a",
+    "entries_before": 12438,
+    "entries_after": 12492,
+    "reference_audit_before": {
+      "admitted_existing": 3471,
+      "present_not_atlased": 143
+    },
+    "reference_audit_after": {
+      "admitted_existing": 3614,
+      "missing_or_outside_atlas": 0
+    },
+    "affected_model_ids": [
+      "cafe_barra",
+      "cafe_mesa",
+      "cafe_taza",
+      "cafe_vitrina",
+      "cine_butaca",
+      "cine_mostrador",
+      "cine_palomitas",
+      "cine_pantalla_borde",
+      "cine_pantalla_modulo",
+      "cine_proyector",
+      "cine_refresco",
+      "cine_terminal",
+      "galeria_cuadro_bosque",
+      "galeria_cuadro_ciudad",
+      "galeria_cuadro_mar",
+      "hiper_carrito",
+      "ropa_maniqui",
+      "ropa_perchero",
+      "ropa_probador",
+      "ropa_terminal",
+      "super_caja",
+      "super_estante",
+      "super_expositor",
+      "super_nevera",
+      "tec_consola",
+      "tec_tv"
+    ],
+    "models_references_only_changed": 26,
+    "pngs_copied_unchanged": 54,
+    "pngs_repainted": 0,
+    "atlas_overrides": 0,
+    "catalog_changes": 0,
+    "world_changes": 0,
+    "old_pngs_preserved": true,
+    "patch_sha256": "d1fb72aa9698757406ca833d031bf91b253e9fe0bd80ff0db159fc641451e5fa",
+    "native_atlas_sha256": "48d6bc61f0c777dbe1cece020c799b7d037462f61b70c4391dbb1c40eb40a340",
+    "runtime_confirmation_pending": true,
+    "metadata_changed": 1,
+    "version": 26,
+    "intermediate_atlas_sha256": "95695ff530803652ae7356f7c4c2309271b1b3cc0b7a58730b15d7dbb0d9b68e",
+    "native_changes": 0,
+    "comparison_v25": {
+      "entries_compared": 12438,
+      "differing_content_entries": 0,
+      "first_sha256": "d18c478606b4a8e1a76c541292c958cbb584585f8c7ac76d065831061ebc0cb6",
+      "second_sha256": "81490b931f16bd1e556685c02e44d9d532b0066a580f15e28e72f4a59081f4d4"
+    },
+    "comparison_v26": {
+      "entries_compared": 12492,
+      "differing_content_entries": 0,
+      "first_sha256": "1d7548a06414064a5cc3ff86e31ea4c1764624aae51313f5a873a8534fe58965",
+      "second_sha256": "e7b2301ee769fb3db6193ac8b585c08e4a99f33652f29074433b16a42a578e1e"
+    },
+    "rebuild_method": "Atlas repair independently applied to installed v25 and previously independently integrated v25. No full v02-v26 rebuild or client rendering performed.",
+    "runtime_validation": "pending Minecraft; no server, world or plugins changed",
+    "client_log_evidence": {
+      "missing_textures_in_model_warnings": 26,
+      "missing_texture_references_warnings": 26,
+      "native_atlas_directory": "block/",
+      "legacy_directory": "complex/"
+    }
+  },
+  "latest_graphics_v27": {
+    "status": "PASS_OFFLINE",
+    "version": 27,
+    "mineral_icons": 24,
+    "png_size": [
+      64,
+      64
+    ],
+    "original_generated_shapes": true,
+    "binary_alpha": 24,
+    "native_generated_models_verified": 24,
+    "entries_preserved": 12492,
+    "changed_entries": 25,
+    "other_entries_unchanged": 12467,
+    "models_changed": 0,
+    "states_changed": 0,
+    "atlas_changed": 0,
+    "world_changes": 0,
+    "source_sha256": "1d7548a06414064a5cc3ff86e31ea4c1764624aae51313f5a873a8534fe58965",
+    "pack_sha256": "f4c88204a2f6b6809519ee2fd5c82443e1fdd864e83a93dbb25fbecf8fa9b7d4",
+    "pack_sha1": "b52a25e3c469dfe79e2b16b181ea33db0e3498ed",
+    "icon_stats": {
+      "coal": {
+        "bbox": [
+          6,
+          8,
+          59,
+          56
+        ],
+        "opaque_pixels": 1859,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "f7445ebb2fe037144ea80830a290d867a03616a6c3775c7f5b4ea057f77f062f"
+      },
+      "charcoal": {
+        "bbox": [
+          8,
+          8,
+          57,
+          58
+        ],
+        "opaque_pixels": 1873,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "f6efd273a97a921189e3bdcaa8c2fba0c3c1285d4c040317241a22e0911230a3"
+      },
+      "raw_iron": {
+        "bbox": [
+          5,
+          9,
+          59,
+          58
+        ],
+        "opaque_pixels": 1941,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "11ab2e35914540c0afac6284c2ca0272547ac117e6906ce5f912894950636b1c"
+      },
+      "raw_copper": {
+        "bbox": [
+          5,
+          9,
+          59,
+          58
+        ],
+        "opaque_pixels": 1941,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "e07ae0321a9781ae8667005afbe7ef86e95df12189aac7a479985ce3284e4b1b"
+      },
+      "raw_gold": {
+        "bbox": [
+          5,
+          9,
+          59,
+          58
+        ],
+        "opaque_pixels": 1941,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "c2a1abfe9fe09d39cda5ae74cd8777794bdf11c711d0bb29d998d19660046982"
+      },
+      "iron_ingot": {
+        "bbox": [
+          6,
+          6,
+          59,
+          58
+        ],
+        "opaque_pixels": 1981,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "2d5e164745066326a569342f79d6d9d3c35bbdbee04b732f6d63e3038784f034"
+      },
+      "copper_ingot": {
+        "bbox": [
+          6,
+          6,
+          59,
+          58
+        ],
+        "opaque_pixels": 1981,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "5b055d00007651dd61fdf24c2aafa254f5923c0e0ace1d30804ded7c7816d116"
+      },
+      "gold_ingot": {
+        "bbox": [
+          6,
+          6,
+          59,
+          58
+        ],
+        "opaque_pixels": 1981,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "5a1dfa18b1f37b02c8550ca790460dd3371eae744a31a3b0da4db612620ebfbf"
+      },
+      "netherite_ingot": {
+        "bbox": [
+          6,
+          6,
+          59,
+          58
+        ],
+        "opaque_pixels": 1981,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "9ed28699256808831cfe7ed64b885ebe8dc3b1e923188924f123e223aeee7bac"
+      },
+      "iron_nugget": {
+        "bbox": [
+          8,
+          11,
+          56,
+          54
+        ],
+        "opaque_pixels": 1423,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "c08ed141483e2a85f6b93821549330e9715732117ac089af8f420cb99de8f4fd"
+      },
+      "gold_nugget": {
+        "bbox": [
+          8,
+          9,
+          54,
+          56
+        ],
+        "opaque_pixels": 1535,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "7d0d564e04ff9d414da4fbc31a876212ffd71fe02f30ba5455b28216b7628cbc"
+      },
+      "copper_nugget": {
+        "bbox": [
+          8,
+          9,
+          56,
+          55
+        ],
+        "opaque_pixels": 1563,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "cd2a3fb43818eb461afb892117bed9455e6790cccee89d856f07d58e34a22715"
+      },
+      "diamond": {
+        "bbox": [
+          7,
+          11,
+          58,
+          58
+        ],
+        "opaque_pixels": 1439,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "42d715b84a7b14f75ab79cbbda66ae75b616e37380051f65ca091cf76fe82888"
+      },
+      "emerald": {
+        "bbox": [
+          9,
+          6,
+          56,
+          58
+        ],
+        "opaque_pixels": 2193,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "a521e6ae4edc6075119f26daca641551e9eaf6e3d13b44eb4c3b018c9836781b"
+      },
+      "lapis_lazuli": {
+        "bbox": [
+          6,
+          6,
+          60,
+          56
+        ],
+        "opaque_pixels": 1918,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "b7844e4ba36d3d10eb9ce3c5341937487540febafc7ea066e299916f8a80b5f0"
+      },
+      "redstone": {
+        "bbox": [
+          6,
+          10,
+          59,
+          56
+        ],
+        "opaque_pixels": 1691,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "2b466a88063a9fb4423170cdf8bb8b78562a59531c151768436f9e9f8846eaac"
+      },
+      "quartz": {
+        "bbox": [
+          10,
+          5,
+          55,
+          59
+        ],
+        "opaque_pixels": 1638,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "c1c9b611c7df44fd7a05f90ead1a93b072d5c501c91da5848cf9f126fdfc5267"
+      },
+      "amethyst_shard": {
+        "bbox": [
+          8,
+          5,
+          57,
+          60
+        ],
+        "opaque_pixels": 1678,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "75e5ae5317060a2137d4f46949b44835fc8645e9e346f6ccda2cdf281269f222"
+      },
+      "netherite_scrap": {
+        "bbox": [
+          7,
+          8,
+          57,
+          55
+        ],
+        "opaque_pixels": 1665,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "17b933484754a78780f75063a815e9bd950c8af7fc2e401990d3e7c30d9e97f0"
+      },
+      "glowstone_dust": {
+        "bbox": [
+          6,
+          10,
+          59,
+          56
+        ],
+        "opaque_pixels": 1684,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "0fdc5d68d45c4f19f0715664dc77b9d091f65c714587ad1b42af0a67fa86b7b9"
+      },
+      "prismarine_shard": {
+        "bbox": [
+          7,
+          4,
+          55,
+          60
+        ],
+        "opaque_pixels": 1534,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "60af210c756604b2cd7dbb4ac2e444a6594070adb9659b26415bdfc3d67f5879"
+      },
+      "prismarine_crystals": {
+        "bbox": [
+          6,
+          5,
+          59,
+          58
+        ],
+        "opaque_pixels": 1914,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "410e7485f90436d1771c300bab3d6ef5c9f788ced1526d5780a7f7f9b483534a"
+      },
+      "flint": {
+        "bbox": [
+          7,
+          6,
+          56,
+          59
+        ],
+        "opaque_pixels": 1539,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "8b78ae806d1cc6135bd4ba900643ea623ee4e03e4c6a33cf3edf0e0b7c5e6fc2"
+      },
+      "echo_shard": {
+        "bbox": [
+          7,
+          6,
+          56,
+          58
+        ],
+        "opaque_pixels": 1404,
+        "alpha_binary": true,
+        "model": "item/generated",
+        "png_sha256": "5f9cd4601a90d43ffa2adc8bbfa3257422298e98ccdacb86b07f34c0f1ef63be"
+      }
+    },
+    "runtime_validation": "pending Minecraft",
+    "entries_compared": 12492,
+    "differing_content_entries": 0,
+    "second_pack_sha256": "bc4ebdcb5d3a411be4045cff24f54b4a6f345f5f32796b1fdbaca922d812f96d",
+    "visual_review": "24 original silhouettes on light/dark background and 16px swatches reviewed; no clipping observed; color and facet contrast readable; actual client pending",
+    "full_cumulative_build_rerun": false,
+    "original_overlay_sha256": "f208b6a3d8e7151c8837d4db32935522e585fd54a966682025ef03d5a4eb12c8"
+  },
+  "latest_system_v27": {
+    "status": "PASS_TESTED_PARCEL",
+    "saved_region_protected_native_inventory": 0,
+    "compile": "Paper 26.4 build 66 API JDK 25",
+    "planned_lights": 42,
+    "saved_region_light_matches": 42,
+    "sha256": "3bde0fe344b4237f3f81442a57d1a4174ce678daa8b8e66cb3b099a95d0cc1ca",
+    "synthetic_and_plan_checks": 2956,
+    "saved_region_marker_matches": 236,
+    "saved_region_model_rotation_center_matches": 137,
+    "no_world_or_active_config_write": true,
+    "saved_region_extra_or_orphan": 0,
+    "runtime": "One supervised live Paper 26.4 test: preview 137/137 and apply 137/137; structures and inventories preserved. No registered proxies in tested parcel; other parcels/runtime cases remain unverified.",
+    "saved_region_missing_chunks": 0,
+    "saved_region_occupied_cell_matches": 236,
+    "saved_region_root_matches": 137,
+    "saved_region_proxies": 0,
+    "planned_roots": 137,
+    "planned_cells": 236,
+    "generic_fixture_assertions": 48,
+    "exact_class_byte_matches_to_tested_jar": 7,
+    "runtime_preview_roots": 137,
+    "runtime_applied_roots": 137,
+    "runtime_scope": "One exact parcel, same tested catalogue SHA; no live proxy-removal evidence",
+    "rebuilt_jar_archive_sha256": "32671ba10b75767a878af0095364ce35b4d5acc440047747648aaad23170dee5",
+    "v27_packaging_no_server_or_world_write": true
+  },
+  "runtime_v26_verified": {
+    "client_pack_sha1": "90924c335674358dff2cb6d792d9bc584c5d2d4a",
+    "new_complex_missing_texture_warnings": 0,
+    "scope": "one actual reload; visual model-by-model checks pending"
+  },
+  "latest_graphics_v28": {
+    "status": "PASS_OFFLINE",
+    "version": 28,
+    "architecture_textures": 24,
+    "wood_surfaces": 11,
+    "masonry_surfaces": 11,
+    "polished_surfaces": 2,
+    "v23_targets_preserved": 27,
+    "total_entries": 12492,
+    "changed_entries": 25,
+    "other_entries_unchanged": 12467,
+    "native_models_changed": 0,
+    "blockstates_changed": 0,
+    "atlas_changed": 0,
+    "alpha_preserved": 24,
+    "tinted_faces_found": 0,
+    "animated_textures": 0,
+    "world_changes": 0,
+    "source_sha256": "f4c88204a2f6b6809519ee2fd5c82443e1fdd864e83a93dbb25fbecf8fa9b7d4",
+    "pack_sha256": "9e15ad8d0b84adf022d0bf44dd94f489413b014f209964e3dbc566f5cf4be65e",
+    "pack_sha1": "90ee9037d3319f95cec9c94422e827b692fa7600",
+    "runtime_validation": "pending Minecraft",
+    "checks": [
+      {
+        "name": "assets/minecraft/textures/block/oak_planks.png",
+        "native_model_references": 69,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          40,
+          22
+        ],
+        "internal_max_delta": [
+          43,
+          44
+        ],
+        "sha256": "a733a5a2f61cec0618bfb1416edac441acebc7ec3a6e41a11b801e81faefb03b"
+      },
+      {
+        "name": "assets/minecraft/textures/block/spruce_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          42,
+          22
+        ],
+        "internal_max_delta": [
+          44,
+          45
+        ],
+        "sha256": "0ff561e6fcdf4280f90527d145c1cccd997074b4f9bc83cc733a8da717d6a822"
+      },
+      {
+        "name": "assets/minecraft/textures/block/birch_planks.png",
+        "native_model_references": 28,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          39,
+          21
+        ],
+        "internal_max_delta": [
+          41,
+          42
+        ],
+        "sha256": "95f2a1ecd8e481dbdcc1fef822af95191568b335a6ce840de0965c65a2b379a4"
+      },
+      {
+        "name": "assets/minecraft/textures/block/jungle_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          41,
+          26
+        ],
+        "internal_max_delta": [
+          44,
+          45
+        ],
+        "sha256": "524eb8da8acb857e5fe5ac39909be834c14205d86009d5c41c114cca291c8ee5"
+      },
+      {
+        "name": "assets/minecraft/textures/block/acacia_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          43,
+          24
+        ],
+        "internal_max_delta": [
+          45,
+          46
+        ],
+        "sha256": "19c1c99becead8ffe6f19aaf0b7651b0c6aa13f8bdb13703da209d12e7c3599e"
+      },
+      {
+        "name": "assets/minecraft/textures/block/mangrove_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          38,
+          23
+        ],
+        "internal_max_delta": [
+          44,
+          45
+        ],
+        "sha256": "7d3a46cfd888810c7b75004bdc739e5fd8dfb096c3a24e0ee438257201eff472"
+      },
+      {
+        "name": "assets/minecraft/textures/block/cherry_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          37,
+          25
+        ],
+        "internal_max_delta": [
+          44,
+          45
+        ],
+        "sha256": "c55bdf2d3324e90bbb6ec2f2ea39ff5fe2d29c44dd8164dcdfb79c4f29006f7a"
+      },
+      {
+        "name": "assets/minecraft/textures/block/crimson_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          41,
+          25
+        ],
+        "internal_max_delta": [
+          42,
+          43
+        ],
+        "sha256": "b614b7ce3b946015c600784dd583b14442b4621f369f3a1d317999f754d73cdf"
+      },
+      {
+        "name": "assets/minecraft/textures/block/warped_planks.png",
+        "native_model_references": 23,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          43,
+          23
+        ],
+        "internal_max_delta": [
+          43,
+          44
+        ],
+        "sha256": "6b06a6558a260fa1b5815a6ee92b08050a1cb4b0314f6eb64490d679320eb2c5"
+      },
+      {
+        "name": "assets/minecraft/textures/block/bamboo_planks.png",
+        "native_model_references": 25,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          45,
+          23
+        ],
+        "internal_max_delta": [
+          45,
+          46
+        ],
+        "sha256": "5320df359d9c3edd60ceb3e171ed40ff567640c4b18fca44932ac6172562f823"
+      },
+      {
+        "name": "assets/minecraft/textures/block/bamboo_mosaic.png",
+        "native_model_references": 6,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          0,
+          0
+        ],
+        "internal_max_delta": [
+          43,
+          44
+        ],
+        "sha256": "9fdd90a4c8cd560cf7dd613909782964dd884aa206d03cdb80cbfc33756f0be0"
+      },
+      {
+        "name": "assets/minecraft/textures/block/bricks.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          56,
+          56
+        ],
+        "internal_max_delta": [
+          58,
+          58
+        ],
+        "sha256": "a0efec92af457aeb875a571019cd18c02a441c3bdc410127d538d09762fa78c0"
+      },
+      {
+        "name": "assets/minecraft/textures/block/mud_bricks.png",
+        "native_model_references": 11,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          28,
+          31
+        ],
+        "internal_max_delta": [
+          59,
+          59
+        ],
+        "sha256": "9c21b95e0e207e8e6deb6a08ca3fab311629fc5d9c35e8a2f8a6c7be777aa8cf"
+      },
+      {
+        "name": "assets/minecraft/textures/block/deepslate_bricks.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          21,
+          20
+        ],
+        "internal_max_delta": [
+          45,
+          45
+        ],
+        "sha256": "11458810170b852a163c51037717df99494a26f78d9e152e15aec94a29c38f5a"
+      },
+      {
+        "name": "assets/minecraft/textures/block/deepslate_tiles.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          18,
+          21
+        ],
+        "internal_max_delta": [
+          46,
+          46
+        ],
+        "sha256": "c8fd9f151d31e987d1b16ef90fdb723f78ede66c8ee91d2c33cd83c2bf0072a2"
+      },
+      {
+        "name": "assets/minecraft/textures/block/polished_blackstone_bricks.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          16,
+          16
+        ],
+        "internal_max_delta": [
+          43,
+          43
+        ],
+        "sha256": "1b6bedf2bc202283304c855dfa63f8aec983e8217498c6ace53386c9cca3c754"
+      },
+      {
+        "name": "assets/minecraft/textures/block/nether_bricks.png",
+        "native_model_references": 13,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          15,
+          9
+        ],
+        "internal_max_delta": [
+          39,
+          39
+        ],
+        "sha256": "f16058285cf63a29704663a03b6ebbf6276e71c1c3dbdcfb80c9565721ca3b70"
+      },
+      {
+        "name": "assets/minecraft/textures/block/red_nether_bricks.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          30,
+          33
+        ],
+        "internal_max_delta": [
+          57,
+          57
+        ],
+        "sha256": "229cd4f00b4cb0c4d2448e63c23a27da2938bc6ac49dfde227a2a5f3bcd6533c"
+      },
+      {
+        "name": "assets/minecraft/textures/block/tuff_bricks.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          23,
+          23
+        ],
+        "internal_max_delta": [
+          52,
+          52
+        ],
+        "sha256": "7f8981cd51763fe2c348dd5543d7d86e3a20c8660b7a81fb2777905817775b10"
+      },
+      {
+        "name": "assets/minecraft/textures/block/end_stone_bricks.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          51,
+          46
+        ],
+        "internal_max_delta": [
+          76,
+          76
+        ],
+        "sha256": "270a3ce3be622c20d50ce89d93859bc4f0e5723d61b3fb5ada602b4ee84426f0"
+      },
+      {
+        "name": "assets/minecraft/textures/block/prismarine_bricks.png",
+        "native_model_references": 6,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          49,
+          53
+        ],
+        "internal_max_delta": [
+          77,
+          77
+        ],
+        "sha256": "e5f55f112eb7af6d523bd42359fe1f2d42a5f4c7c1f8de327313d4c4a39fe1fe"
+      },
+      {
+        "name": "assets/minecraft/textures/block/quartz_bricks.png",
+        "native_model_references": 1,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          31,
+          27
+        ],
+        "internal_max_delta": [
+          56,
+          56
+        ],
+        "sha256": "d2a3fa7dea4b4959c1b0ac8aacf2d14c96bea864e00a2c02150a6d7eba0d6bc1"
+      },
+      {
+        "name": "assets/minecraft/textures/block/polished_granite.png",
+        "native_model_references": 6,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          5,
+          8
+        ],
+        "internal_max_delta": [
+          19,
+          19
+        ],
+        "sha256": "f6b035b3f96443bdfdd2ffc533ec218b9a4ac5dbe99666b435adc6c856f16ebc"
+      },
+      {
+        "name": "assets/minecraft/textures/block/polished_tuff.png",
+        "native_model_references": 10,
+        "size": [
+          64,
+          64
+        ],
+        "opaque_alpha_exact": true,
+        "animated": false,
+        "target_faces_tinted": false,
+        "boundary_max_delta": [
+          8,
+          8
+        ],
+        "internal_max_delta": [
+          16,
+          16
+        ],
+        "sha256": "061c37fc0402920374f619ac2288a42a4ed130c9bab51371384745a55960f9f3"
+      }
+    ],
+    "entries_compared": 12492,
+    "differing_content_entries": 0,
+    "second_pack_sha256": "62e0c2bd451cdacee02b67bf405dd940209c7eb6c3046b16a72aab1935cfe319",
+    "visual_review": "24 3x3 periodic material mosaics and zooms inspected: intentional modular joints, no accidental outline/clip observed; palette and material classes distinct",
+    "v23_qa_exact_exclusion_verified": true,
+    "full_cumulative_build_rerun": false,
+    "original_overlay_sha256": "191b94bb8254e50631c8d0a92d6c3e2249171b87b37af9706bddaaeecfee18c6"
+  },
+  "latest_system_v28": {
+    "status": "PASS_OFFLINE_ONLY",
+    "version": "v28",
+    "catalog_sha256": "8b92a3dcb79615b9c3d0b544eaf10d27af5b1290a84002ef20a02f2806e1e118",
+    "catalog_entries": 513,
+    "adapter_eligible": 321,
+    "adapter_excluded": 192,
+    "synthetic_test_methods": 17,
+    "synthetic_failed": 0,
+    "local_plan_count": 21,
+    "local_static_pass": 15,
+    "local_static_fail": 6,
+    "local_block_rows": 92,
+    "local_furniture_rows": 1317,
+    "local_issue_counts": {
+      "CHUNK_CAP": 3,
+      "ADAPTER_REJECT": 6
+    },
+    "runtime_review_required": true,
+    "runtime_execution_performed": false,
+    "active_server_config_world_modified": false
+  },
+  "v27_cross_platform_art_pixels": {
+    "verified": 24,
+    "exact_rgba": 24,
+    "exact_png_bytes": 0,
+    "scope": "regenerated in Linux with Pillow 13; same decoded original artwork, different PNG encoding"
+  },
+  "v27_full_rebuild_linux": {
+    "status": "PASS",
+    "source_sha256": "36ed0628fce5eadf22b082b4db7cfed98befe079e950b8b3d89fac06e076b9ea",
+    "native_client_sha1": "4c2bf9e253762186ec9d85a4583ace96caa2a82e",
+    "full_pack_sha256": "e2374c355f6b853a5dbd56bc65e83af97a49fce54142de5c59c34f93c90391e7",
+    "full_pack_sha1": "be3ba6262ef6871166c23263f0db3607d84b0774",
+    "entries": 12492,
+    "native_block_png": 1322,
+    "atlas_missing": 0,
+    "atlas_admitted": 3614,
+    "original_icon_rgba_matches": 24,
+    "python": "3.12.16",
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "cross_os_zip_equality_not_claimed": true
+  },
+  "latest_graphics_v29": {
+    "status": "PASS_OFFLINE",
+    "version": 29,
+    "harvest_textures": 22,
+    "item_icons": 11,
+    "crop_stages": 11,
+    "preserved_native_crop_age_map": true,
+    "preserved_native_crop_height": 11,
+    "binary_alpha": 22,
+    "crop_art_new_alpha_mask": true,
+    "native_uv_preserved": true,
+    "native_tint_preserved": true,
+    "native_models_changed": 0,
+    "blockstates_changed": 0,
+    "atlas_changed": 0,
+    "total_entries": 12492,
+    "changed_entries": 23,
+    "other_entries_unchanged": 12469,
+    "world_changes": 0,
+    "source_sha256": "9e15ad8d0b84adf022d0bf44dd94f489413b014f209964e3dbc566f5cf4be65e",
+    "pack_sha256": "1da92d8be381a0e4f39e52ec589de4b4d1068f49abe1fb823e61496d385a75ff",
+    "pack_sha1": "b956282471f478bf1d3400e4559c88746619ee82",
+    "runtime_validation": "pending Minecraft",
+    "checks": [
+      {
+        "name": "assets/minecraft/textures/item/wheat_seeds.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 724,
+        "bbox": [
+          11,
+          11,
+          53,
+          51
+        ],
+        "sha256": "fb0a4331eea36e25051948bf3bab43f318f1c5432a52b9d9ee49d893e8978c93",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/beetroot_seeds.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 959,
+        "bbox": [
+          8,
+          10,
+          52,
+          53
+        ],
+        "sha256": "d83d2d106d91647e6cfcdcfc9265eb6a19edc951197bf86a96c18bd665e3c0ba",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/melon_seeds.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 760,
+        "bbox": [
+          10,
+          10,
+          53,
+          54
+        ],
+        "sha256": "6fef1afdc5686e1b96dbb50a91e7615c774793616950e47c99c63124cf521b9b",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/pumpkin_seeds.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 963,
+        "bbox": [
+          10,
+          12,
+          54,
+          54
+        ],
+        "sha256": "daa3221fc5fe7c7240c04658f721fd5e89afb9843d1e60700d3f3cc55009679c",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/torchflower_seeds.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 849,
+        "bbox": [
+          10,
+          11,
+          54,
+          53
+        ],
+        "sha256": "7df633ae86049bac5c6082a5490661f87210d2b94fdbe34cb469cfa41d91303c",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/pitcher_pod.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1161,
+        "bbox": [
+          14,
+          12,
+          51,
+          54
+        ],
+        "sha256": "9b9da53d877424ba9edf4b312221e8e3be98e450350df8b639c845e41a1050e0",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/wheat.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1631,
+        "bbox": [
+          3,
+          3,
+          60,
+          58
+        ],
+        "sha256": "c52e9c5337f082959b3f2dc1a0bb8fa2b6115ce6850c0defbdf594625c5a0d78",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/cocoa_beans.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1422,
+        "bbox": [
+          6,
+          9,
+          55,
+          58
+        ],
+        "sha256": "c3458b72e1831b7425a667f3b7df0915777bc73f3c16a8799f029aa49d52a3a0",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/sugar_cane.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1376,
+        "bbox": [
+          5,
+          4,
+          54,
+          59
+        ],
+        "sha256": "d600f53fbf9a3fe3f870ebbbc1b737c5320f1dac23b43c1858a60a6631b6b294",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/nether_wart.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1464,
+        "bbox": [
+          5,
+          7,
+          55,
+          57
+        ],
+        "sha256": "5ae67318a0d060575448411cccbd34d2dc780fd232575bf4115ac02bf743a133",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/item/poisonous_potato.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1856,
+        "bbox": [
+          6,
+          8,
+          59,
+          57
+        ],
+        "sha256": "e9acab43183a7329c2945bc5b8f274eaf5f2a75277aa1112a705a24d0e2266b9",
+        "model": "item/generated",
+        "item_margins": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage0.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 211,
+        "bbox": [
+          8,
+          52,
+          53,
+          64
+        ],
+        "sha256": "fb67c2d7ed3c17581dccf289c1cd1d0180c6c4cf0eef4ec9b6c58fdd2de89df1",
+        "model": "block/crop",
+        "age_texture": 0,
+        "height_px": 12,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage1.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 379,
+        "bbox": [
+          7,
+          44,
+          54,
+          64
+        ],
+        "sha256": "fbba2c782f0b9f8b65aecdb1503b5d65c848b0fb432c18ad370b62f9e351f9eb",
+        "model": "block/crop",
+        "age_texture": 1,
+        "height_px": 20,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage2.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 533,
+        "bbox": [
+          6,
+          36,
+          55,
+          64
+        ],
+        "sha256": "e806d0b3ae73e3d2402a62e528e27e3f11355716a53cbe1df4d6512107745d10",
+        "model": "block/crop",
+        "age_texture": 2,
+        "height_px": 28,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage3.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1301,
+        "bbox": [
+          1,
+          28,
+          63,
+          64
+        ],
+        "sha256": "91dd02935347791be9597f2f5054023886db9b122bf6180d85f25229c8728375",
+        "model": "block/crop",
+        "age_texture": 3,
+        "height_px": 36,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage4.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1751,
+        "bbox": [
+          1,
+          16,
+          63,
+          64
+        ],
+        "sha256": "c7aa51a388c637460cf0120b5d531a1b85752026575d3172115306f719bda525",
+        "model": "block/crop",
+        "age_texture": 4,
+        "height_px": 48,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage5.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2121,
+        "bbox": [
+          1,
+          4,
+          64,
+          64
+        ],
+        "sha256": "79c26a3424a2af2eb925a933495310a9fc27e84449c2f28c9bf31a5974b8e628",
+        "model": "block/crop",
+        "age_texture": 5,
+        "height_px": 60,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage6.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2243,
+        "bbox": [
+          1,
+          4,
+          64,
+          64
+        ],
+        "sha256": "c3e50be61730b02b2ba08318065e668d47b952fa250d9d46fad16b51ac8a21c3",
+        "model": "block/crop",
+        "age_texture": 6,
+        "height_px": 60,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/wheat_stage7.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2564,
+        "bbox": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "sha256": "70571efc06e64924be702e2851365ab85ff5e7c52c8184c48ce6069427738643",
+        "model": "block/crop",
+        "age_texture": 7,
+        "height_px": 64,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/nether_wart_stage0.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 367,
+        "bbox": [
+          6,
+          40,
+          56,
+          64
+        ],
+        "sha256": "999ce16e60c4af9fbec9f10a94c806edcb94392f59a03692277ae5be1ee371a7",
+        "model": "block/crop",
+        "age_texture": 0,
+        "height_px": 24,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/nether_wart_stage1.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1815,
+        "bbox": [
+          0,
+          20,
+          64,
+          64
+        ],
+        "sha256": "35d1bb5a37cb517f0bcbe475b3f120ba4c4e299b5230de830439b2baf784f6f3",
+        "model": "block/crop",
+        "age_texture": 1,
+        "height_px": 44,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      },
+      {
+        "name": "assets/minecraft/textures/block/nether_wart_stage2.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2584,
+        "bbox": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "sha256": "39d98fb73f57716e6046632c3f48c0138fa293bb2e69e798d73b82f90ea1d824",
+        "model": "block/crop",
+        "age_texture": 2,
+        "height_px": 56,
+        "native_height_preserved": true,
+        "rooted_at_bottom": true,
+        "native_uv_full": true,
+        "tint": false
+      }
+    ],
+    "entries_compared": 12492,
+    "differing_content_entries": 0,
+    "second_pack_sha256": "e5eea818026bfa67e45668342c1f09c3e8f97b460f66b19a39e889538579d51d",
+    "visual_review": "22 art tiles inspected on light and dark plus 16px swatch. Seed colors and silhouettes differentiated; age progression and rooted crop base visible. New binary silhouette (not exact old mask), native stage height preserved.",
+    "specialized_targets_overlap": 0,
+    "previous_original_overlays_checked": 5,
+    "full_cumulative_build_rerun": false,
+    "original_overlay_sha256": "34c9b731dbb340bd2e36f8f0344488fd2f453422faefac1882899d1523eaa009"
+  },
+  "latest_system_v29": {
+    "status": "PASS_SYNTHETIC_ONLY",
+    "version": "v29",
+    "synthetic_test_methods": 19,
+    "synthetic_failures": 0,
+    "existing_worlds_read": false,
+    "server_or_prior_project_modified": false,
+    "runtime_review_required": true,
+    "schematic_input_only": true
+  },
+  "v28_full_rebuild_linux": {
+    "status": "PASS",
+    "entries": 12492,
+    "architecture_textures": 24,
+    "native_block_png": 1322,
+    "reference_audit_after": {
+      "admitted_existing": 3614,
+      "missing_or_outside_atlas": 0
+    },
+    "decoded_rgba_equal": 24,
+    "pack_sha256": "0440f46c83f04d20bc5069a038cb360fd63eb9238dc30f6e1033639d0d2c12ee",
+    "pack_sha1": "a2b6eb3f8b80a5dda1f47521e30d9e877124289f",
+    "size": 35847840
+  },
+  "latest_graphics_v30": {
+    "status": "PASS_OFFLINE",
+    "version": 30,
+    "archive_icons": 17,
+    "book_icons": 5,
+    "stationery_and_binding_icons": 9,
+    "gallery_icons": 3,
+    "binary_alpha": 17,
+    "native_generated_models_verified": 17,
+    "custom_model_texture_references": 0,
+    "feather_head_transform_preserved": true,
+    "native_models_changed": 0,
+    "blockstates_changed": 0,
+    "atlas_changed": 0,
+    "dynamic_map_renderers_changed": 0,
+    "total_entries": 12492,
+    "changed_entries": 18,
+    "other_entries_unchanged": 12474,
+    "world_changes": 0,
+    "source_sha256": "1da92d8be381a0e4f39e52ec589de4b4d1068f49abe1fb823e61496d385a75ff",
+    "pack_sha256": "2fd98d7059ae0e79c5011f9c01919a5b8a91e817ea47a32011ef017e91f7d97d",
+    "pack_sha1": "190b26077fa5965a0d75308c9b18cff6d1d64ae5",
+    "runtime_validation": "pending Minecraft",
+    "checks": [
+      {
+        "name": "assets/minecraft/textures/item/book.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2189,
+        "bbox": [
+          8,
+          4,
+          56,
+          60
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "1558bd87a9f4b63deab7e985f260b23734be2e3099c123904be150b61a12da83"
+      },
+      {
+        "name": "assets/minecraft/textures/item/writable_book.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2204,
+        "bbox": [
+          8,
+          4,
+          59,
+          60
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "baaff4932763faece595acb7bfb1357cf0250fded4453af7cab5bfb493def5b2"
+      },
+      {
+        "name": "assets/minecraft/textures/item/written_book.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2189,
+        "bbox": [
+          8,
+          4,
+          56,
+          60
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "352189cc2bad2cd892f9fd7bd188fbc6239c57583361738b9ea53674e1d1a46d"
+      },
+      {
+        "name": "assets/minecraft/textures/item/enchanted_book.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2189,
+        "bbox": [
+          8,
+          4,
+          56,
+          60
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "c8ef8086eb072499a9d929a9dd83015aebdb74303f70b84bb28cf488c00244e4"
+      },
+      {
+        "name": "assets/minecraft/textures/item/knowledge_book.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2189,
+        "bbox": [
+          8,
+          4,
+          56,
+          60
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "04eb3f93dc7568a1255c796dd33ce078b6382d0d70ff4ceb64c4f9e53ec8d6ca"
+      },
+      {
+        "name": "assets/minecraft/textures/item/paper.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1903,
+        "bbox": [
+          7,
+          6,
+          59,
+          55
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "1726f00c84ea119877f3a4d00afef3635d87598ac8c0d821fa32b6c09c62383c"
+      },
+      {
+        "name": "assets/minecraft/textures/item/map.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2212,
+        "bbox": [
+          6,
+          6,
+          58,
+          58
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "70d90710db7578e8a27ccb2093ea60188f7c5bc7c65dc51932999ccb8e6d0329"
+      },
+      {
+        "name": "assets/minecraft/textures/item/filled_map.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2212,
+        "bbox": [
+          6,
+          6,
+          58,
+          58
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "b83f9f2b13dddc97713a965cfb55cf30a21ac341007eb11244160f728a1f2a79"
+      },
+      {
+        "name": "assets/minecraft/textures/item/name_tag.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1349,
+        "bbox": [
+          9,
+          4,
+          56,
+          56
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "bd5d92f72fbf0fbd11c58f89799f1a4c5b10ac6ff7489b9360ab512f4d4ca010"
+      },
+      {
+        "name": "assets/minecraft/textures/item/feather.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1045,
+        "bbox": [
+          8,
+          6,
+          58,
+          58
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "f4d52d1784715bc150148bfa699bbbe2705f82a4b81fc4f1996cd6bc4a2eb4dc"
+      },
+      {
+        "name": "assets/minecraft/textures/item/ink_sac.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1599,
+        "bbox": [
+          7,
+          8,
+          57,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "14e884fb94a9e46c56735faa90a9be50270649d178a44d2e103ff889d0cf2fc0"
+      },
+      {
+        "name": "assets/minecraft/textures/item/glow_ink_sac.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1599,
+        "bbox": [
+          7,
+          8,
+          57,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "6aae4e39f906e94d10336988309c50488eb1aefc396c8a28321858b24724fa3c"
+      },
+      {
+        "name": "assets/minecraft/textures/item/leather.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1984,
+        "bbox": [
+          6,
+          6,
+          58,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "f6ff80bc7fd23bcadec018ff2271556fb7f22e68674de6bd535223569c098e61"
+      },
+      {
+        "name": "assets/minecraft/textures/item/rabbit_hide.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 1984,
+        "bbox": [
+          6,
+          6,
+          58,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "61721097d0d0038fd457fe04fe1cc9604677ca47485b4d024066398ab1fa5ee8"
+      },
+      {
+        "name": "assets/minecraft/textures/item/item_frame.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2522,
+        "bbox": [
+          6,
+          6,
+          59,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "f24b36029454063a8696b0e60f58ed2537049c37e99fcb05da14a7b8107959d4"
+      },
+      {
+        "name": "assets/minecraft/textures/item/glow_item_frame.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2522,
+        "bbox": [
+          6,
+          6,
+          59,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "4b27e28f11df66650e4c2fa4fe96aebd56c2d09163d04d383a0e395622c3591a"
+      },
+      {
+        "name": "assets/minecraft/textures/item/painting.png",
+        "size": [
+          64,
+          64
+        ],
+        "alpha_binary": true,
+        "opaque_pixels": 2522,
+        "bbox": [
+          6,
+          6,
+          59,
+          59
+        ],
+        "model": "item/generated",
+        "single_layer": true,
+        "tint": false,
+        "native_display_preserved": true,
+        "sha256": "6d6d07d9705aa6f4c90d72aa7654f72e6c2e63b7a33f49171581c66fe7748c89"
+      }
+    ],
+    "entries_compared": 12492,
+    "differing_content_entries": 0,
+    "second_pack_sha256": "1d532a6e85e858b06eda0721c7ec96cff0a9955ebb466fe0e13034842fab4e2a",
+    "visual_review": "17 original icons reviewed on light/dark and 16px swatches; book variants distinguishable by covers and symbols, empty/filled map distinguishable, glow/plain inks and frames distinct; feather diagonal root consistent.",
+    "previous_specialized_exact_paths_overlap": 0,
+    "previous_original_overlays_checked": 6,
+    "full_cumulative_build_rerun": false,
+    "original_overlay_sha256": "506a4dc45cb18ab3d2288bcb3775a40050a1829d7d078da4091ff58da7c2eeb3"
+  },
+  "latest_system_v30": {
+    "status": "PASS_SYNTHETIC_AND_V29_INTEGRATION",
+    "version": "v30",
+    "synthetic_tests": 18,
+    "v29_integration_tests": 2,
+    "failed": 0,
+    "existing_worlds_read": false,
+    "prior_project_or_server_modified": false,
+    "runtime_review_required": true,
+    "known_whitelist_only": true,
+    "unknown_blocked": true
+  },
+  "v29_full_rebuild_linux": {
+    "status": "PASS",
+    "entries": 12492,
+    "harvest_textures": 22,
+    "native_block_png": 1322,
+    "reference_audit_after": {
+      "admitted_existing": 3614,
+      "missing_or_outside_atlas": 0
+    },
+    "decoded_rgba_equal": 22,
+    "pack_sha256": "7a745e5546048302e3af36336aaab0177dd35c783f3b905836234fa066f5d34a",
+    "pack_sha1": "1dc54d19bd520a46498bb8a88e569aed8ba2cac9",
+    "size": 35819396
+  },
+  "latest_graphics_v31": {
+    "status": "PASS_OFFLINE",
+    "version": 31,
+    "particle_changes": 26,
+    "particle_faces_resolved": 1734,
+    "stadium_additions": 82,
+    "stadium_item_definitions": 24,
+    "stadium_models": 24,
+    "original_png_entries_including_aliases": 34,
+    "faces_resolved": 3144,
+    "distinct_atlas_textures": 29,
+    "existing_v30_unmodified_except_particle": 12466,
+    "native_entries_changed": 0,
+    "world_changes": 0,
+    "total_entries": 12574,
+    "pack_sha256": "b785348f49cf4031a003540ddd6af8552d7f0b6bd2962479f31b1604748e6c44",
+    "pack_sha1": "445f03ac6285fda2dd622d7c59c3c032e2d3ee01",
+    "runtime_validation": "R03 corrected ball pending actual client; structural plugin tested separately",
+    "all_decoded_entries_equal_private_corrected_candidate": 12574
+  },
+  "latest_system_v31": {
+    "stadium_source": {
+      "scope": "public source only, independent lab",
+      "api": "Paper 26.4 build 66 alpha, JDK 25",
+      "java_assertions_pass": 487521,
+      "entry_parser_cases_pass": 15,
+      "converter_tests_pass": 7,
+      "ball_asset_tests_pass": 1,
+      "r02_class_and_descriptor_entries_identical": 17,
+      "r03_ball_asset_entries_identical": 8,
+      "runtime_observed": {
+        "plugin_loaded": true,
+        "field_samples_pass": "7/7",
+        "seat_samples_pass": "27/27",
+        "row_displays": 13,
+        "match_started_and_stopped": true,
+        "ball_atlas_visual_failure": true
+      },
+      "pending": [
+        "client render of corrected atlas",
+        "seat pose",
+        "full match physics and scoring",
+        "performance under load"
+      ],
+      "server_world_pack_changes": 0
+    },
+    "furniture_source": {
+      "status": "PASS_OFFLINE",
+      "models_interior": 14,
+      "models_rows": 9,
+      "original_textures": 28,
+      "namespace_additions": 74,
+      "overlays": {
+        "Estadio-Butacas-Filas-Overlay.zip": {
+          "sha256": "90f230719df4539d4534409ef6e55f2655cb57ebd1435d6e55a20e2c1ba3d0da",
+          "entries": 30,
+          "exact_rebuild": true,
+          "crc": "PASS"
+        },
+        "Estadio-Interior-Overlay.zip": {
+          "sha256": "94e167db3bf762b56411facb6d38b31eb8cbe0f854f9869c8bfdd1efecca03b6",
+          "entries": 44,
+          "exact_rebuild": true,
+          "crc": "PASS"
+        }
+      },
+      "catalog_base_rows": 513,
+      "catalog_appended_rows": 14,
+      "catalog_total_rows": 527,
+      "catalog_fragment_sha256": "d0112e92f713b12ba753464a9e1e2aa1e8b6d02775c45336265ee925a06513a1",
+      "catalogue_append_only": true,
+      "catalogue_tsv_equals_r02_lab": true,
+      "previous_pack_entries_identical": true,
+      "native_state_changes": 0,
+      "overlay_references_and_cardinal_transforms": "PASS",
+      "pillow_version": "12.3.0",
+      "compiled_code_in_distribution": false,
+      "private_world_data_in_distribution": false,
+      "runtime_scope": "The integrated private test placed 651 catalogue pieces and 371 lights. A limited row display trial used 13 displays; optional row rendering is OFF. These are placement/render counts, not proof of interactions or broad performance."
+    }
+  },
+  "v31_full_rebuild_local": {
+    "status": "PASS_OFFLINE",
+    "full_source_rebuild": "PASS",
+    "profile": "balanced",
+    "entries": 12574,
+    "native_block_textures": 1322,
+    "original_stadium_entries_byte_identical": 82,
+    "decoded_pack_entries_identical_to_incremental": 12574,
+    "decoded_differences": 0,
+    "sha256": "19234b26816be50cf00c3b343fea207db95e39e37b53921cdc7a5ced370d48e5",
+    "sha1": "fdc13fd4a0c4513e9369f18a9b9b87d2eec84788",
+    "bytes": 35753123,
+    "runtime_validation": "corrected ball texture client reload pending; no fresh pack installed"
+  }
+}

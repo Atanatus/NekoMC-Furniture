@@ -1,0 +1,177 @@
+{
+  "carrier": "minecraft:paper",
+  "item_display_transform": "NONE",
+  "front_local": "north/-Z",
+  "seat_back": "positive Z",
+  "display_origin": "center of N contiguous seat blocks; x/z midpoint, y=seat_block_y+0.5",
+  "scale": "X=N, Y=1, Z=1",
+  "yaw_formula": "(turn*90+180)%360",
+  "turn_mapping": {
+    "0": "north",
+    "1": "east",
+    "2": "south",
+    "3": "west"
+  },
+  "local_seat_surface_y": 0.5,
+  "substrate": "unchanged native bottom straight dry stairs with original v28 textures; facing opposite seat front",
+  "display_width": "N+0.5",
+  "display_height": 1.5,
+  "display_shadow": false,
+  "collision": false,
+  "persistent": false,
+  "optional_view_default": false,
+  "near_player_only": {
+    "global_cap": 128,
+    "per_player_cap": 32,
+    "spawn_radius_blocks": 20,
+    "despawn_radius_blocks": 28,
+    "max_display_spawn_per_tick": 8,
+    "forced_chunks": false
+  },
+  "models": [
+    {
+      "id": "nekomc:stadium/seat_row_navy_6",
+      "seat_count": 6,
+      "scale": [
+        6,
+        1,
+        1
+      ],
+      "elements": 30,
+      "faces": 144,
+      "triangles": 288,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_navy_8",
+      "seat_count": 8,
+      "scale": [
+        8,
+        1,
+        1
+      ],
+      "elements": 40,
+      "faces": 192,
+      "triangles": 384,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_navy_10",
+      "seat_count": 10,
+      "scale": [
+        10,
+        1,
+        1
+      ],
+      "elements": 50,
+      "faces": 240,
+      "triangles": 480,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_petrol_6",
+      "seat_count": 6,
+      "scale": [
+        6,
+        1,
+        1
+      ],
+      "elements": 30,
+      "faces": 144,
+      "triangles": 288,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_petrol_8",
+      "seat_count": 8,
+      "scale": [
+        8,
+        1,
+        1
+      ],
+      "elements": 40,
+      "faces": 192,
+      "triangles": 384,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_petrol_10",
+      "seat_count": 10,
+      "scale": [
+        10,
+        1,
+        1
+      ],
+      "elements": 50,
+      "faces": 240,
+      "triangles": 480,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_amber_6",
+      "seat_count": 6,
+      "scale": [
+        6,
+        1,
+        1
+      ],
+      "elements": 30,
+      "faces": 144,
+      "triangles": 288,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_amber_8",
+      "seat_count": 8,
+      "scale": [
+        8,
+        1,
+        1
+      ],
+      "elements": 40,
+      "faces": 192,
+      "triangles": 384,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    },
+    {
+      "id": "nekomc:stadium/seat_row_amber_10",
+      "seat_count": 10,
+      "scale": [
+        10,
+        1,
+        1
+      ],
+      "elements": 50,
+      "faces": 240,
+      "triangles": 480,
+      "occupies_existing_stair_footprints_only": true,
+      "front": "north/-z",
+      "cardinal_transforms_checked": 4,
+      "new_collider": false
+    }
+  ]
+}

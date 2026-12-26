@@ -1,0 +1,98 @@
+{
+  "status": "PASS_OFFLINE",
+  "release": "CEL STADIUM v31",
+  "incremental": {
+    "status": "PASS_OFFLINE",
+    "version": 31,
+    "particle_changes": 26,
+    "particle_faces_resolved": 1734,
+    "stadium_additions": 82,
+    "stadium_item_definitions": 24,
+    "stadium_models": 24,
+    "original_png_entries_including_aliases": 34,
+    "faces_resolved": 3144,
+    "distinct_atlas_textures": 29,
+    "existing_v30_unmodified_except_particle": 12466,
+    "native_entries_changed": 0,
+    "world_changes": 0,
+    "total_entries": 12574,
+    "pack_sha256": "b785348f49cf4031a003540ddd6af8552d7f0b6bd2962479f31b1604748e6c44",
+    "pack_sha1": "445f03ac6285fda2dd622d7c59c3c032e2d3ee01",
+    "runtime_validation": "R03 corrected ball pending actual client; structural plugin tested separately",
+    "all_decoded_entries_equal_private_corrected_candidate": 12574
+  },
+  "full_rebuild": {
+    "status": "PASS_OFFLINE",
+    "full_source_rebuild": "PASS",
+    "profile": "balanced",
+    "entries": 12574,
+    "native_block_textures": 1322,
+    "original_stadium_entries_byte_identical": 82,
+    "decoded_pack_entries_identical_to_incremental": 12574,
+    "decoded_differences": 0,
+    "sha256": "19234b26816be50cf00c3b343fea207db95e39e37b53921cdc7a5ced370d48e5",
+    "sha1": "fdc13fd4a0c4513e9369f18a9b9b87d2eec84788",
+    "bytes": 35753123,
+    "runtime_validation": "corrected ball texture client reload pending; no fresh pack installed"
+  },
+  "stadium_source": {
+    "scope": "public source only, independent lab",
+    "api": "Paper 26.4 build 66 alpha, JDK 25",
+    "java_assertions_pass": 487521,
+    "entry_parser_cases_pass": 15,
+    "converter_tests_pass": 7,
+    "ball_asset_tests_pass": 1,
+    "r02_class_and_descriptor_entries_identical": 17,
+    "r03_ball_asset_entries_identical": 8,
+    "runtime_observed": {
+      "plugin_loaded": true,
+      "field_samples_pass": "7/7",
+      "seat_samples_pass": "27/27",
+      "row_displays": 13,
+      "match_started_and_stopped": true,
+      "ball_atlas_visual_failure": true
+    },
+    "pending": [
+      "client render of corrected atlas",
+      "seat pose",
+      "full match physics and scoring",
+      "performance under load"
+    ],
+    "server_world_pack_changes": 0
+  },
+  "furniture_source": {
+    "status": "PASS_OFFLINE",
+    "models_interior": 14,
+    "models_rows": 9,
+    "original_textures": 28,
+    "namespace_additions": 74,
+    "overlays": {
+      "Estadio-Butacas-Filas-Overlay.zip": {
+        "sha256": "90f230719df4539d4534409ef6e55f2655cb57ebd1435d6e55a20e2c1ba3d0da",
+        "entries": 30,
+        "exact_rebuild": true,
+        "crc": "PASS"
+      },
+      "Estadio-Interior-Overlay.zip": {
+        "sha256": "94e167db3bf762b56411facb6d38b31eb8cbe0f854f9869c8bfdd1efecca03b6",
+        "entries": 44,
+        "exact_rebuild": true,
+        "crc": "PASS"
+      }
+    },
+    "catalog_base_rows": 513,
+    "catalog_appended_rows": 14,
+    "catalog_total_rows": 527,
+    "catalog_fragment_sha256": "d0112e92f713b12ba753464a9e1e2aa1e8b6d02775c45336265ee925a06513a1",
+    "catalogue_append_only": true,
+    "catalogue_tsv_equals_r02_lab": true,
+    "previous_pack_entries_identical": true,
+    "native_state_changes": 0,
+    "overlay_references_and_cardinal_transforms": "PASS",
+    "pillow_version": "12.3.0",
+    "compiled_code_in_distribution": false,
+    "private_world_data_in_distribution": false,
+    "runtime_scope": "The integrated private test placed 651 catalogue pieces and 371 lights. A limited row display trial used 13 displays; optional row rendering is OFF. These are placement/render counts, not proof of interactions or broad performance."
+  },
+  "publication_scope": "original assets and reproducible source only; no private worlds, plans or client JAR"
+}

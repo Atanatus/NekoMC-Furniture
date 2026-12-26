@@ -1,0 +1,34 @@
+{
+  "status": "PASS_OFFLINE",
+  "models_interior": 14,
+  "models_rows": 9,
+  "original_textures": 28,
+  "namespace_additions": 74,
+  "overlays": {
+    "Estadio-Butacas-Filas-Overlay.zip": {
+      "sha256": "90f230719df4539d4534409ef6e55f2655cb57ebd1435d6e55a20e2c1ba3d0da",
+      "entries": 30,
+      "exact_rebuild": true,
+      "crc": "PASS"
+    },
+    "Estadio-Interior-Overlay.zip": {
+      "sha256": "94e167db3bf762b56411facb6d38b31eb8cbe0f854f9869c8bfdd1efecca03b6",
+      "entries": 44,
+      "exact_rebuild": true,
+      "crc": "PASS"
+    }
+  },
+  "catalog_base_rows": 513,
+  "catalog_appended_rows": 14,
+  "catalog_total_rows": 527,
+  "catalog_fragment_sha256": "d0112e92f713b12ba753464a9e1e2aa1e8b6d02775c45336265ee925a06513a1",
+  "catalogue_append_only": true,
+  "catalogue_tsv_equals_r02_lab": true,
+  "previous_pack_entries_identical": true,
+  "native_state_changes": 0,
+  "overlay_references_and_cardinal_transforms": "PASS",
+  "pillow_version": "12.3.0",
+  "compiled_code_in_distribution": false,
+  "private_world_data_in_distribution": false,
+  "runtime_scope": "The integrated private test placed 651 catalogue pieces and 371 lights. A limited row display trial used 13 displays; optional row rendering is OFF. These are placement/render counts, not proof of interactions or broad performance."
+}

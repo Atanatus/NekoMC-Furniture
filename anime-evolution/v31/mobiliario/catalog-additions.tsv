@@ -1,0 +1,14 @@
+estadio_inodoro	Estadio | Inodoro ceramico	Interiores	floor	2	0	2	14	16	16	0	0
+estadio_urinarios_3	Estadio | Bateria tres urinarios 2x1	Interiores	floor	0	0	5	32	24	16	0	0
+estadio_ducha	Estadio | Ducha de panel inox	Interiores	floor	2	0	2	14	29	16	0	0
+estadio_lavabo_doble	Estadio | Lavamanos doble 2x1	Interiores	floor	0	0	1	32	29	16	0	0
+estadio_taquilla_elite	Estadio | Taquilla elite doble 2x1	Interiores	floor	0	0	0.8	32	31.5	16	0	0
+estadio_camilla_fisio	Estadio | Camilla fisioterapia 2x1	Interiores	floor	1	0	2	31	11.4	14	0	0
+estadio_crioterapia	Estadio | Vaso crioterapia 2x2	Interiores	floor	1	0	0	31	14	31	0	0
+estadio_vitrina_trofeos	Estadio | Vitrina trofeos doble 2x1	04 Arte	floor	0	0	1	32	31	15	0	0
+estadio_vitrina_camisetas	Estadio | Vitrina camisetas doble 2x1	04 Arte	floor	0	0	2	32	30	16	0	0
+estadio_banquillo_2	Estadio | Banquillo doble premium 2x1	01 Asientos	floor	0	0	2	32	22	15	0	0
+estadio_asiento_tecnico	Estadio | Butaca tecnica premium	01 Asientos	floor	0	0	2	16	22	15	0	0
+estadio_prensa_puesto	Estadio | Puesto prensa doble 2x2	Sociedad	floor	0	0	0	32	20	31	0	0
+estadio_prensa_atril	Estadio | Atril de prensa	Sociedad	floor	2	0	3	14	25	14	0	0
+estadio_uco_puesto	Estadio | Control operaciones doble 2x2	Sociedad	floor	0	0	1	32	25	32	0	0

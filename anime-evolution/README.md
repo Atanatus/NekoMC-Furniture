@@ -54,3 +54,7 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL ARCHIVE v30
 17 original stationery, books, binding and gallery item icons; [guide](v30/README.md), [art](v30/Vista-Cel-Archive-v30.png), [QA](v30/BUILD-QA.json), [Sponge circulation adapter](v30/circulacion/README.md). Full v29 fresh build confirmed. See latest release for reproducible source.
+
+
+## CEL STADIUM v31
+14 original sport furniture IDs, nine modular row models and one football; 26 particle aliases fixed, ball atlas paths corrected. [Guide](v31/README.md), [QA](v31/BUILD-QA.json), [Stadium source](v31/estadio/README.md), [Original furniture](v31/mobiliario/README.md). Full fresh v31 build confirmed, 12,574 entries. See latest release for full reproducible original source.

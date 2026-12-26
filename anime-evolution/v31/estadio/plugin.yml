@@ -1,0 +1,14 @@
+name: NekoMCEstadio
+version: '0.1.0-LAB'
+main: nekomc.stadium.StadiumPlugin
+api-version: '26.4'
+softdepend: [NekoMCCatalog, NekoMCAscensor]
+commands:
+  estadio:
+    description: Estadio propio de laboratorio
+    permission: nekomc.stadium.use
+permissions:
+  nekomc.stadium.use:
+    default: true
+  nekomc.stadium.admin:
+    default: op

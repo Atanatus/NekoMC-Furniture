@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL STADIUM v31**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v31
+- [Guide](anime-evolution/v31/README.md) | [QA](anime-evolution/v31/BUILD-QA.json) | [Stadium source](anime-evolution/v31/estadio/README.md) | [Original sport furniture](anime-evolution/v31/mobiliario/README.md): 14 original furniture IDs, nine grouped seat models, original football, 26 particle aliases and exact atlas repair. Full fresh v31 build PASS, 12,574 decoded entries identical to independently reconstructed candidate. Optional stadium source tested offline; corrected football client visual test pending.
+
 - **CEL ARCHIVE v30**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v30
 - [Guide](anime-evolution/v30/README.md) | [Original art](anime-evolution/v30/Vista-Cel-Archive-v30.png) | [QA](anime-evolution/v30/BUILD-QA.json) | [Sponge circulation adapter](anime-evolution/v30/circulacion/README.md): 17 original books, stationery, binding and gallery icons, 12,492 entries verified across independent incremental builds, 20 synthetic/integration checks on conservative schematic grid export. Full fresh v29 Linux build validated; v30 runtime pending.
 
