@@ -1,0 +1,443 @@
+{
+  "status": "PASS_SYNTHETIC_FIXTURE",
+  "version": 33,
+  "dye_icons": 16,
+  "binary_alpha": 16,
+  "distinct_nearest_16px": 16,
+  "native_generated_models_verified": 16,
+  "custom_model_texture_references": 0,
+  "native_models_changed": 0,
+  "blockstates_changed": 0,
+  "atlas_changed": 0,
+  "metadata_changed_only_pack_description": true,
+  "total_entries": 18,
+  "changed_entries": 17,
+  "other_entries_unchanged": 1,
+  "world_changes": 0,
+  "source_sha256": "7a2461e5a358b1f8c5695054d1002512b99f6dcdd91d2456f2f1b23770bbb597",
+  "pack_sha256": "99968cc4f722641e64c9b2998f75a56e7af95b483a8efb4ec44e95306940e289",
+  "pack_sha1": "ebb388b1f5a58fb58c2bca5d71412206af09270d",
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "assets/minecraft/textures/item/white_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#74848e",
+        "#b9c9cd",
+        "#eeeeea",
+        "#ffffff"
+      ],
+      "sha256": "d49196bbf2cf4b08c49225453636f8b271889f6ff7ec6dc4bec5eeb436049220"
+    },
+    {
+      "name": "assets/minecraft/textures/item/orange_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#793c25",
+        "#c76b2b",
+        "#ef9d3e",
+        "#ffe1a0"
+      ],
+      "sha256": "5e8e63e6325fdd6200f7c7e6c69a7122b56b22b64cc255f3162b1d71f4cbaf50"
+    },
+    {
+      "name": "assets/minecraft/textures/item/magenta_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#752e80",
+        "#b54ab4",
+        "#e178e0",
+        "#ffd3f3"
+      ],
+      "sha256": "de641d91b860c916d11c558e1896d012486810479b96eb757840c86e163d84fd"
+    },
+    {
+      "name": "assets/minecraft/textures/item/light_blue_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#356e94",
+        "#63a6cc",
+        "#9dd6e8",
+        "#e5faff"
+      ],
+      "sha256": "ee3a229ca28f926f426e1ce050aad76c38b5232b9eb0306a2e737dc108fa6a57"
+    },
+    {
+      "name": "assets/minecraft/textures/item/yellow_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#94701c",
+        "#dbb52c",
+        "#f4e35d",
+        "#fff8c4"
+      ],
+      "sha256": "59c289acf7a865d4e5e5106941de0e28890a72d2b949f148810720345314beb7"
+    },
+    {
+      "name": "assets/minecraft/textures/item/lime_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#4c7528",
+        "#83b83b",
+        "#bde45f",
+        "#eff8ab"
+      ],
+      "sha256": "e677c1989e203804ab6fc9b9f84afb84d39a09082b103334ae5092729b21cf63"
+    },
+    {
+      "name": "assets/minecraft/textures/item/pink_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#98506c",
+        "#d17f9d",
+        "#f3b4c5",
+        "#ffe6e4"
+      ],
+      "sha256": "6dad803ded3372783ee0bf94daf403d80369fe0de601494570ead684f9f9cdd4"
+    },
+    {
+      "name": "assets/minecraft/textures/item/gray_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#353d46",
+        "#58636b",
+        "#818a92",
+        "#b7c1c5"
+      ],
+      "sha256": "de4fba38ca74a117d3d1aecd2058e0ad59b993d967db471327c93efbfa9a4302"
+    },
+    {
+      "name": "assets/minecraft/textures/item/light_gray_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#647077",
+        "#a0a9a9",
+        "#c9cecb",
+        "#eceddf"
+      ],
+      "sha256": "f256cb168aae4b6a006473296397a92b7ea6149ef30edbce2702e7fe5162843c"
+    },
+    {
+      "name": "assets/minecraft/textures/item/cyan_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#235d6b",
+        "#348c95",
+        "#59b8c2",
+        "#b1e6e3"
+      ],
+      "sha256": "4edfcf27f2286f8149f20ddd56fe3f8ececc4616da98339a1e8defdaeec38506"
+    },
+    {
+      "name": "assets/minecraft/textures/item/purple_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#4c347e",
+        "#7956b0",
+        "#a08ad0",
+        "#dbc9f5"
+      ],
+      "sha256": "cfa9aedcb197d2b6e9e38a16311f8e44f723f801327f2fe89f7f39fe32a793ce"
+    },
+    {
+      "name": "assets/minecraft/textures/item/blue_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#2e4483",
+        "#465eb5",
+        "#7995e2",
+        "#b9ccf8"
+      ],
+      "sha256": "387749485ac76e1f2be4efe40201fcb8906a559aee79ace00f6c633b21a15b50"
+    },
+    {
+      "name": "assets/minecraft/textures/item/brown_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#543b31",
+        "#845b3c",
+        "#b28255",
+        "#e3bd89"
+      ],
+      "sha256": "317806880b8aea538c344a1945abb325a412605b7791a1b6c5711e578011f855"
+    },
+    {
+      "name": "assets/minecraft/textures/item/green_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#294b37",
+        "#48794a",
+        "#76a465",
+        "#c1dba0"
+      ],
+      "sha256": "c883fb6ba19c9395724f3cfb0dad7273ee1073a59562f877bfc8684f34adb87b"
+    },
+    {
+      "name": "assets/minecraft/textures/item/red_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#7a303a",
+        "#bc3f4b",
+        "#ed6460",
+        "#ffb9a2"
+      ],
+      "sha256": "f85f2537f1d2e4113ff80c627ce5cab59fb856dfbf2ba627ff1dedfaaed79acf"
+    },
+    {
+      "name": "assets/minecraft/textures/item/black_dye.png",
+      "size": [
+        64,
+        64
+      ],
+      "bbox": [
+        7,
+        5,
+        60,
+        62
+      ],
+      "opaque_pixels": 2205,
+      "connected_alpha": true,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "tint": false,
+      "animation": false,
+      "palette": [
+        "#171b25",
+        "#2d303d",
+        "#4b4d60",
+        "#838392"
+      ],
+      "sha256": "841dc7c11631232a75c28c91e3f8079d153672bbab57e905f6f5ae53c9ac2919"
+    }
+  ],
+  "fixture_only": true,
+  "canonical_overlay_sha256": "ae6bc58c813aa7cced4aefa340e90c2a7411483a9eb3b6c60daf47e8fd7728f0",
+  "fixture_rebuild_byte_identical": true,
+  "preview_review": "PASS synthetic 88px and nearest 16px, dark/light backgrounds"
+}

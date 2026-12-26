@@ -1,0 +1,15 @@
+{
+  "scope": "standalone commit guard; synthetic files only",
+  "unit_and_cli_tests": 16,
+  "passed": 16,
+  "platform_tested": "Linux Python",
+  "windows_runtime": "pending; hardlink compatible filesystem required",
+  "pack_and_qa_exact_bytes": true,
+  "reject_failed_atlas_and_qa": true,
+  "reject_hash_mismatch_sha256_sha1": true,
+  "reject_invalid_zip": true,
+  "preexisting_files_preserved": true,
+  "rollback_after_second_link_failure": true,
+  "simulated_collisions_preserved": true,
+  "source_server_world_changes": 0
+}

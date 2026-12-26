@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "entries_incremental": 12574,
+  "entries_fresh": 12574,
+  "entries_identical": 12574,
+  "entry_names_equal": true,
+  "entry_differences": 0,
+  "decoded_pixel_equal_png_differences": 0,
+  "other_differences": [],
+  "original_overlay_exact": true,
+  "overlay_entries": 16,
+  "incremental_sha256": "f97f4ce6f14fc0584f3d3a315683b5c32268d0d94315d1541ef8868846309015",
+  "fresh_sha256": "3b5407b557cb227df6ac0c755259adc4597b8a1eb74afb8663b7f48ae5843469",
+  "overlay_sha256": "ae6bc58c813aa7cced4aefa340e90c2a7411483a9eb3b6c60daf47e8fd7728f0",
+  "crc": "PASS"
+}

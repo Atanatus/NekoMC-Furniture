@@ -62,3 +62,6 @@ Ctrl izquierdo + W (acción de esprintar). F y E conservan sus acciones nativas.
 
 ## CEL BLOOM v32
 14 original flower cutouts, universal zero-error atlas verifier, wardrobe v02. [Guide](v32/README.md), [Original art](v32/Vista-Cel-Bloom-v32.png), [QA](v32/BUILD-QA.json), [Atlas](v32/atlas/README.md), [Wardrobe](v32/vestuario/README.md). Full fresh v32 build confirmed, 12,574 entries. See latest release for full reproducible original source.
+
+## CEL PIGMENT v33
+16 original atelier dyes, exact 12,574-entry full rebuild and zero atlas errors; protected output delivery guard with 16 tests. [Guide](v33/README.md), [Original art](v33/Vista-Cel-Pigment-v33.png), [QA](v33/BUILD-QA.json), [Delivery guard](v33/delivery/README.md). See the latest release for reproducible source.

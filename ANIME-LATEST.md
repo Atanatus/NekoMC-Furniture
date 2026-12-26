@@ -1,5 +1,8 @@
 # Ultima version publica - NekoMC anime
 
+- **CEL PIGMENT v33**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v33
+- [Guide](anime-evolution/v33/README.md) | [Original art](anime-evolution/v33/Vista-Cel-Pigment-v33.png) | [QA](anime-evolution/v33/BUILD-QA.json) | [Delivery guard](anime-evolution/v33/delivery/README.md): 16 original atelier dye icons; cumulative build 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors; 16 protected-delivery tests. Windows and client visual validation pending.
+
 - **CEL BLOOM v32**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v32
 - [Guide](anime-evolution/v32/README.md) | [Original art](anime-evolution/v32/Vista-Cel-Bloom-v32.png) | [QA](anime-evolution/v32/BUILD-QA.json) | [Universal atlas verifier](anime-evolution/v32/atlas/README.md) | [Wardrobe v02](anime-evolution/v32/vestuario/README.md): 14 original botanical cutouts, 8,316 model contexts and 4,253 item definitions with zero atlas errors; 312 wardrobe tests. Full fresh v32 reconstruction, 12,574 decoded entries identical. Client visual validation pending.
 
