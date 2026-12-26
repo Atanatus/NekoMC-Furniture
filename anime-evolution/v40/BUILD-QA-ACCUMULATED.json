@@ -1,0 +1,2736 @@
+{
+  "status": "PASS_OFFLINE",
+  "base_sha1": "3d7c9ae861ff6b971847a2c2ac1b49e21035c919",
+  "pack_sha1": "463c7aea891c95b3ce179b8f2e8db6cfd9b17f6e",
+  "pack_sha256": "0a1a266c64fa14933fe30112597d4a0cd3025831593a046e8b2e3c6c2a66c68a",
+  "jar_sha256": "d88c2201fb7d68b43786b193dd110dadedfed67c239c82a6b4e82d2079f629b4",
+  "native_block_png": 1322,
+  "block_entity_png": 137,
+  "animated_sheets": 56,
+  "animated_frames": 638,
+  "texture_metadata": 108,
+  "material_families": {
+    "oak": 192,
+    "leaves": 154,
+    "bark": 20,
+    "cedar": 4,
+    "steel": 45,
+    "ivory": 615,
+    "crystal": 51,
+    "rock": 20,
+    "slate": 17,
+    "concrete": 32,
+    "terracotta": 33,
+    "glass": 35,
+    "cloth": 76,
+    "ice": 13,
+    "brick": 4,
+    "limestone": 33,
+    "cobble": 26,
+    "quartz": 7,
+    "dirt": 14,
+    "obsidian": 2,
+    "endstone": 1,
+    "patina": 33,
+    "lava": 5,
+    "grass": 2,
+    "gravel": 5,
+    "moss": 9,
+    "netherrack": 5,
+    "snow": 2,
+    "sand": 2,
+    "water": 2
+  },
+  "native_blockstate_changes": 0,
+  "native_model_changes": 0,
+  "world_changes": 0,
+  "alpha_exceptions": [
+    "water_still",
+    "water_flow"
+  ],
+  "estimated_unpacked_rgba_mib": 37.9,
+  "zip_size": 35694865,
+  "updated_material_textures": 77,
+  "additional_custom_png": 65,
+  "custom_material_model_texture_coverage": 65,
+  "affected_models": 859,
+  "profile": "balanced",
+  "new_assets": {
+    "shader config": 1,
+    "sky/flora legacy": 13,
+    "flora": 18,
+    "native cleanup": 1124,
+    "surface": 159,
+    "ore": 16,
+    "liquid": 4,
+    "creature painted": 331,
+    "creature": 113,
+    "item/particle": 1142,
+    "native animation metadata": 1,
+    "existing block entity cleanup": 75,
+    "custom": 22,
+    "custom alias": 84,
+    "custom cleanup": 467,
+    "ivy orientation": 1,
+    "shader": 1
+  },
+  "creature_textures": 444,
+  "creature_source": "verified local anime overlay",
+  "shader_texture_reads": 6,
+  "runtime_validation": "pending Minecraft; build checked",
+  "source_pack_sha256": "366761e56dc403fb37b7c982f802f804c029eb64141d6e39ba993283ddb0f26a",
+  "tool_icons": 36,
+  "modified_assets": {
+    "assets/minecraft/textures/item/wooden_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/wooden_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/wooden_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/wooden_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/wooden_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/stone_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/stone_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/stone_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/stone_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/stone_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/copper_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/copper_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/copper_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/copper_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/copper_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/iron_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/iron_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/iron_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/iron_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/iron_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/golden_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/golden_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/golden_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/golden_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/golden_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/diamond_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/diamond_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/diamond_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/diamond_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/diamond_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/netherite_sword.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/netherite_pickaxe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/netherite_axe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/netherite_shovel.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/netherite_hoe.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/minecraft/textures/item/shears.png": {
+      "old": [
+        32,
+        32
+      ],
+      "new": [
+        64,
+        64
+      ],
+      "alpha": "original designed silhouette within prior bounding box"
+    },
+    "assets/nekomc/textures/block/urban/vending_shelves_2x2.png": {
+      "old": [
+        148,
+        112
+      ],
+      "new": [
+        160,
+        112
+      ],
+      "reason": "restore level 4 mipmap compatibility across blocks atlas"
+    }
+  },
+  "menu_routes": 45,
+  "menu_icons": 90,
+  "changed_entries": 9,
+  "total_entries": 12574,
+  "armor_icons": 24,
+  "equipment_layers": 11,
+  "trim_models_unchanged": true,
+  "exact_equipment_alpha": true,
+  "item_logical_alpha_unchanged": true,
+  "gear_icons": 12,
+  "transparent_native_overlay_preserved": [
+    "assets/minecraft/textures/item/leather_chestplate_overlay.png"
+  ],
+  "masks_exact": true,
+  "dye_neutral": true,
+  "models_unchanged": true,
+  "assets": [
+    {
+      "asset": "assets/minecraft/textures/item/leather_helmet.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_helmet_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_chestplate.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_leggings.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_leggings_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_boots.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_boots_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_horse_armor.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/leather_horse_armor_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/turtle_helmet.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/elytra.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/item/elytra_broken.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid/leather.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_baby/leather.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_baby/leather_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/horse_body/leather.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": true,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/horse_body/leather_overlay.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid/turtle_scute.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/humanoid_baby/turtle_scute.png",
+      "size": [
+        64,
+        64
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    },
+    {
+      "asset": "assets/minecraft/textures/entity/equipment/wings/elytra.png",
+      "size": [
+        64,
+        32
+      ],
+      "dye_neutral": false,
+      "mask_exact": true
+    }
+  ],
+  "food_icons": 17,
+  "original_art": true,
+  "native_ids_preserved": true,
+  "entries_changed": 29,
+  "icons": [
+    {
+      "id": "cod",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.366
+    },
+    {
+      "id": "cooked_cod",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.363
+    },
+    {
+      "id": "salmon",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.366
+    },
+    {
+      "id": "cooked_salmon",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.363
+    },
+    {
+      "id": "tropical_fish",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.366
+    },
+    {
+      "id": "pufferfish",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "chicken",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.358
+    },
+    {
+      "id": "cooked_chicken",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.358
+    },
+    {
+      "id": "rabbit",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.365
+    },
+    {
+      "id": "cooked_rabbit",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.365
+    },
+    {
+      "id": "mutton",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.397
+    },
+    {
+      "id": "cooked_mutton",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.397
+    },
+    {
+      "id": "egg",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "brown_egg",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "blue_egg",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.426
+    },
+    {
+      "id": "bowl",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "mushroom_stew",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "beetroot_soup",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "rabbit_stew",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "suspicious_stew",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.447
+    },
+    {
+      "id": "honey_bottle",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.407
+    },
+    {
+      "id": "dried_kelp",
+      "size": [
+        64,
+        64
+      ],
+      "coverage": 0.513
+    }
+  ],
+  "bistro_icons": 22,
+  "ambient_leaf_sprites": 48,
+  "particle_families": 6,
+  "native_particles_unchanged": true,
+  "biome_tint_neutral": true,
+  "sprites": [
+    {
+      "id": "leaf_0",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.7,
+        116.7,
+        116.7
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_0",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        112.8,
+        116.9,
+        109.8
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.8,
+        116.8,
+        116.8
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        113.0,
+        117.0,
+        109.9
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.7,
+        116.7,
+        116.7
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        112.8,
+        116.9,
+        109.8
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        116.8,
+        116.8,
+        116.8
+      ],
+      "native_mean_rgb": [
+        117.2,
+        117.2,
+        117.2
+      ]
+    },
+    {
+      "id": "pale_oak_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        113.0,
+        117.0,
+        109.9
+      ],
+      "native_mean_rgb": [
+        116.2,
+        120.5,
+        113.5
+      ]
+    },
+    {
+      "id": "leaf_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.5,
+        100.5,
+        100.5
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.6,
+        100.7,
+        93.6
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_5",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.6,
+        100.6,
+        100.6
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_5",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.7,
+        100.8,
+        93.7
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_6",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.5,
+        100.5,
+        100.5
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_6",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.6,
+        100.7,
+        93.6
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_7",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        100.6,
+        100.6,
+        100.6
+      ],
+      "native_mean_rgb": [
+        101.3,
+        101.3,
+        101.3
+      ]
+    },
+    {
+      "id": "pale_oak_7",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        96.7,
+        100.8,
+        93.7
+      ],
+      "native_mean_rgb": [
+        100.3,
+        104.0,
+        98.2
+      ]
+    },
+    {
+      "id": "leaf_8",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_8",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.4,
+        85.5,
+        78.4
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "leaf_9",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_9",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.5,
+        85.6,
+        78.5
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "leaf_10",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.589,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_10",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.518,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.4,
+        85.5,
+        78.4
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "leaf_11",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.588,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        85.4,
+        85.4,
+        85.4
+      ],
+      "native_mean_rgb": [
+        86.5,
+        86.5,
+        86.5
+      ]
+    },
+    {
+      "id": "pale_oak_11",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.516,
+      "native_alpha_coverage": 0.6,
+      "mean_rgb": [
+        81.5,
+        85.6,
+        78.5
+      ],
+      "native_mean_rgb": [
+        85.5,
+        88.5,
+        84.1
+      ]
+    },
+    {
+      "id": "cherry_0",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.9,
+        172.1,
+        207.7
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        225.1,
+        146.8,
+        188.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        216.0,
+        121.7,
+        173.0
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "cherry_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.3,
+        170.0,
+        206.2
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        224.6,
+        145.6,
+        187.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_5",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        214.6,
+        120.4,
+        171.5
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "cherry_6",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.9,
+        172.1,
+        207.7
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_7",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        225.1,
+        146.8,
+        188.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_8",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.517,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        216.0,
+        121.7,
+        173.0
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "cherry_9",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        236.3,
+        170.0,
+        206.2
+      ],
+      "native_mean_rgb": [
+        245.9,
+        182.4,
+        217.9
+      ]
+    },
+    {
+      "id": "cherry_10",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        224.6,
+        145.6,
+        187.3
+      ],
+      "native_mean_rgb": [
+        232.0,
+        151.0,
+        194.0
+      ]
+    },
+    {
+      "id": "cherry_11",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.513,
+      "native_alpha_coverage": 0.778,
+      "mean_rgb": [
+        214.6,
+        120.4,
+        171.5
+      ],
+      "native_mean_rgb": [
+        223.1,
+        116.4,
+        172.9
+      ]
+    },
+    {
+      "id": "red_poplar_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.9,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "red_poplar_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.8,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "red_poplar_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.9,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "red_poplar_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        176.8,
+        72.5,
+        55.3
+      ],
+      "native_mean_rgb": [
+        176.6,
+        50.3,
+        40.3
+      ]
+    },
+    {
+      "id": "orange_poplar_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.3,
+        43.9
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "orange_poplar_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.4,
+        43.8
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "orange_poplar_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.3,
+        43.9
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "orange_poplar_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        199.0,
+        102.4,
+        43.8
+      ],
+      "native_mean_rgb": [
+        211.5,
+        98.0,
+        22.5
+      ]
+    },
+    {
+      "id": "yellow_poplar_1",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.4,
+        150.8,
+        54.0
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    },
+    {
+      "id": "yellow_poplar_2",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.3,
+        150.8,
+        53.9
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    },
+    {
+      "id": "yellow_poplar_3",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.4,
+        150.8,
+        54.0
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    },
+    {
+      "id": "yellow_poplar_4",
+      "size": [
+        30,
+        30
+      ],
+      "alpha_coverage": 0.484,
+      "native_alpha_coverage": 0.56,
+      "mean_rgb": [
+        214.3,
+        150.8,
+        53.9
+      ],
+      "native_mean_rgb": [
+        235.4,
+        153.6,
+        42.4
+      ]
+    }
+  ],
+  "reviewed_tools": 36,
+  "corrected_axes": 7,
+  "corrected_hoes": 7,
+  "binary_alpha_tools": 36,
+  "native_item_definition_changes": 0,
+  "native_reference_orientation_verified": true,
+  "other_weapon_state_assets_unchanged": 21,
+  "items": [
+    {
+      "item": "wooden_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "wooden_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "wooden_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "wooden_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "wooden_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "stone_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "stone_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "stone_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "stone_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "stone_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "copper_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "copper_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "copper_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "copper_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "copper_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "iron_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "iron_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "iron_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "iron_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "iron_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "golden_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "golden_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "golden_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "golden_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "golden_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "diamond_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "diamond_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "diamond_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "diamond_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "diamond_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "netherite_axe",
+      "reflected": true,
+      "before_head_offset": 16.05,
+      "after_head_offset": -16.84,
+      "native_head_offset": -7.83,
+      "partial_alpha_removed": 565
+    },
+    {
+      "item": "netherite_hoe",
+      "reflected": true,
+      "before_head_offset": 16.03,
+      "after_head_offset": -16.55,
+      "native_head_offset": -13.8,
+      "partial_alpha_removed": 547
+    },
+    {
+      "item": "netherite_pickaxe",
+      "reflected": false,
+      "before_head_offset": 1.92,
+      "after_head_offset": 1.92,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 584
+    },
+    {
+      "item": "netherite_shovel",
+      "reflected": false,
+      "before_head_offset": 0.43,
+      "after_head_offset": 0.43,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 443
+    },
+    {
+      "item": "netherite_sword",
+      "reflected": false,
+      "before_head_offset": -1.22,
+      "after_head_offset": -1.22,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 614
+    },
+    {
+      "item": "shears",
+      "reflected": false,
+      "before_head_offset": -7.77,
+      "after_head_offset": -7.77,
+      "native_head_offset": 0.0,
+      "partial_alpha_removed": 538
+    }
+  ],
+  "carrier": "minecraft:petrified_oak_slab[type=double,waterlogged=false]",
+  "native_slab_states_checked": 6,
+  "native_slab_states_preserved": 5,
+  "asphalt_model_preserved": true,
+  "texture_alpha_opaque": true,
+  "native_textures_changed": 0,
+  "native_models_changed": 0,
+  "native_blockstate_overrides_added": 1,
+  "entries_added": 1,
+  "variants": [
+    {
+      "type": "bottom",
+      "waterlogged": false,
+      "model": "minecraft:block/petrified_oak_slab",
+      "changed": false
+    },
+    {
+      "type": "bottom",
+      "waterlogged": true,
+      "model": "minecraft:block/petrified_oak_slab",
+      "changed": false
+    },
+    {
+      "type": "top",
+      "waterlogged": false,
+      "model": "minecraft:block/petrified_oak_slab_top",
+      "changed": false
+    },
+    {
+      "type": "top",
+      "waterlogged": true,
+      "model": "minecraft:block/petrified_oak_slab_top",
+      "changed": false
+    },
+    {
+      "type": "double",
+      "waterlogged": false,
+      "model": "nekomc:block/asfalto_portuario",
+      "changed": true
+    },
+    {
+      "type": "double",
+      "waterlogged": true,
+      "model": "minecraft:block/oak_planks",
+      "changed": false
+    }
+  ],
+  "original_textures": 28,
+  "native_textures": 27,
+  "custom_textures": 9,
+  "blockstates_changed": 0,
+  "road_binding_preserved": true,
+  "glass_alpha_exact": true,
+  "grass_tint_neutral": true,
+  "checks": [
+    {
+      "name": "rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "61028a213b0361d79de3e9b36282ba555e0b95d70220ecc63bab028aa50031e5",
+      "private_rgba_sha256": "11f7edfb5f6e4d9b925275d12fd8afe99162d51c55cde67c17c10df1581145a9"
+    },
+    {
+      "name": "rail_corner",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "73f00c099ef298adc35163ad02cc0fbfc5a661fdd2301e8e8d2561a9fe541373",
+      "private_rgba_sha256": "a4205001363f7580b1d8c34ec84a5f70659d042bfdcbab8af1a2f2eaaf8fc879"
+    },
+    {
+      "name": "powered_rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "f32b915ebcbfc615f0a1997528284ea7f5aa428147f9e96a12552597c48171a1",
+      "private_rgba_sha256": "2395e8973a1c5a7358de039066575c052a01615da7d49d1b8d93421f088b2115"
+    },
+    {
+      "name": "powered_rail_on",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "6ea9d3d7397001b1e0612779fb611ee13e77e25cb07620b789e1b8930e696580",
+      "private_rgba_sha256": "e07f2d706086c493cd8a99e32a1ce2f3770ee960d2b6ab6f8595cc0ce83ceb42"
+    },
+    {
+      "name": "detector_rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "dfa8b5a44014fdc745736043f5a09248e877f18ce9cc57463d8c54437a559cdf",
+      "private_rgba_sha256": "6ecd7bfef0c02e99f313843cc6c9578d90e2e482cd37fcb8e500d577d1863c0b"
+    },
+    {
+      "name": "detector_rail_on",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "59e454377b223a43e2e214ddb4e3c8e66ad767ee6b20ac618c070ae4328a0136",
+      "private_rgba_sha256": "f928a95dac42b9a671cc687ee5be4401e62bb77d1379219bd6bb5dfb9a25d45f"
+    },
+    {
+      "name": "activator_rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "20ac53cc8a121f2d0c9a7d0fbfeaeb0c7d087346003f827cb5f18ab56709aee5",
+      "private_rgba_sha256": "bf6ed5beed7b210125a833117d486ad1b4791b44848e0a41f623ff5f1d5a36a7"
+    },
+    {
+      "name": "activator_rail_on",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "f3d9d125a9fad71a346c16f39b8d9f71ef6c40277f0498da60e9a23c755ffe7b",
+      "private_rgba_sha256": "027ea55782824b25922550263307aa9bbba9b309c7de615be87fe8e8bed9ec4e"
+    }
+  ],
+  "water_animated_frames": 64,
+  "water_frame_count_preserved": true,
+  "water_tint_neutral": true,
+  "overlay_alpha_exact": true,
+  "moon_phases": 8,
+  "corrected_phase_orientation_count": 6,
+  "particle_textures": 14,
+  "weather_textures": 2,
+  "original_additions": 200,
+  "furniture_assets": 110,
+  "wardrobe_assets": 90,
+  "previous_entries": 12238,
+  "previous_entry_changes": 1,
+  "native_changes": 0,
+  "base_sha256": "1d918690e031fa01cef1a9b667ada1a8b35a79e029c9d0613d98194e22187a12",
+  "candidate_sha256": "21e93f7d32ee3f9a8bc1a902f0927bf448255d990544b21cc4e57014e63409d9",
+  "candidate_sha1": "4f79f0fcf87938826b6393b8e9d5453f67872503",
+  "entries_before": 12438,
+  "entries_after": 12492,
+  "reference_audit_before": {
+    "admitted_existing": 3471,
+    "present_not_atlased": 143
+  },
+  "reference_audit_after": {
+    "admitted_existing": 3614,
+    "missing_or_outside_atlas": 0
+  },
+  "affected_model_ids": [
+    "cafe_barra",
+    "cafe_mesa",
+    "cafe_taza",
+    "cafe_vitrina",
+    "cine_butaca",
+    "cine_mostrador",
+    "cine_palomitas",
+    "cine_pantalla_borde",
+    "cine_pantalla_modulo",
+    "cine_proyector",
+    "cine_refresco",
+    "cine_terminal",
+    "galeria_cuadro_bosque",
+    "galeria_cuadro_ciudad",
+    "galeria_cuadro_mar",
+    "hiper_carrito",
+    "ropa_maniqui",
+    "ropa_perchero",
+    "ropa_probador",
+    "ropa_terminal",
+    "super_caja",
+    "super_estante",
+    "super_expositor",
+    "super_nevera",
+    "tec_consola",
+    "tec_tv"
+  ],
+  "models_references_only_changed": 26,
+  "pngs_copied_unchanged": 54,
+  "pngs_repainted": 0,
+  "atlas_overrides": 0,
+  "catalog_changes": 0,
+  "old_pngs_preserved": true,
+  "patch_sha256": null,
+  "native_atlas_sha256": "48d6bc61f0c777dbe1cece020c799b7d037462f61b70c4391dbb1c40eb40a340",
+  "runtime_confirmation_pending": true,
+  "metadata_changed": 1,
+  "version": 40,
+  "intermediate_atlas_sha256": "66ae2c7f7ae98c0a2529ca9a94be9db9fdc01ff45e238798e0026164f8a130f2",
+  "mineral_icons": 24,
+  "png_size": [
+    64,
+    64
+  ],
+  "original_generated_shapes": true,
+  "binary_alpha": 13,
+  "native_generated_models_verified": 13,
+  "entries_preserved": 12492,
+  "other_entries_unchanged": 12565,
+  "models_changed": 0,
+  "states_changed": 0,
+  "atlas_changed": 0,
+  "source_sha256": "d4d2363d5e9d52ad5fa971151171228653c84c54a7d9fd2998282a445f81f432",
+  "icon_stats": {
+    "coal": {
+      "bbox": [
+        6,
+        8,
+        59,
+        56
+      ],
+      "opaque_pixels": 1859,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "2dbdc99688d6afbd1bb9be756b58893fa5cb6c88a69b79fed64d8d1bfc5362c4"
+    },
+    "charcoal": {
+      "bbox": [
+        8,
+        8,
+        57,
+        58
+      ],
+      "opaque_pixels": 1873,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "a73973f7d17e90e5dcc9e33fe55e92c05b6ae4af93442c1a79d331558d4d166d"
+    },
+    "raw_iron": {
+      "bbox": [
+        5,
+        9,
+        59,
+        58
+      ],
+      "opaque_pixels": 1941,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "17bf2406ba97a4ec9b0e91fac0e5b042160524294686dba653b333409e906a2a"
+    },
+    "raw_copper": {
+      "bbox": [
+        5,
+        9,
+        59,
+        58
+      ],
+      "opaque_pixels": 1941,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "15c11c39f20638df782f9a1c0e716bc5457225a5467b16d2333d7300cba65af1"
+    },
+    "raw_gold": {
+      "bbox": [
+        5,
+        9,
+        59,
+        58
+      ],
+      "opaque_pixels": 1941,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "6ebaf3614eed641bdba1c2b4a83a7d27eb37c27a201762acfa4f3c14f825b9be"
+    },
+    "iron_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "7d64671c1ad3854839354b4dabdf82fd66ff41db8a51282ff9af81dd4a60eb52"
+    },
+    "copper_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "79d8af77d873854951e588279be7b7b5558d886f349655d40e64d1a8227840b6"
+    },
+    "gold_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "344d188c49a78b19156d40770e104d11a2438360d653af31234552e85ca20452"
+    },
+    "netherite_ingot": {
+      "bbox": [
+        6,
+        6,
+        59,
+        58
+      ],
+      "opaque_pixels": 1981,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "923084dabcb8793502b134fca58ae58b68fe731f18ccde4fd09964477054579b"
+    },
+    "iron_nugget": {
+      "bbox": [
+        8,
+        11,
+        56,
+        54
+      ],
+      "opaque_pixels": 1423,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "a429a526053589974887622e7a559ccb9cfe23cfe576533d8dafb07ab41b5b8d"
+    },
+    "gold_nugget": {
+      "bbox": [
+        8,
+        9,
+        54,
+        56
+      ],
+      "opaque_pixels": 1535,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "0c7fd197e3ebaf4dbe182100605e2e6616cbe78f942206d687025fbd492c456b"
+    },
+    "copper_nugget": {
+      "bbox": [
+        8,
+        9,
+        56,
+        55
+      ],
+      "opaque_pixels": 1563,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "55a2cffff3707420a999b7855eaa16062deb4da72bbc560d4853694d09aadd9a"
+    },
+    "diamond": {
+      "bbox": [
+        7,
+        11,
+        58,
+        58
+      ],
+      "opaque_pixels": 1439,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "e41aec7d58c2f61732aacec299d2db668313631ccbfedd34afe348a03852b6c6"
+    },
+    "emerald": {
+      "bbox": [
+        9,
+        6,
+        56,
+        58
+      ],
+      "opaque_pixels": 2193,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "0fe69cceac181d426e8665393ab10ac97a9a5c7ab5a50af688f5a216cab1f933"
+    },
+    "lapis_lazuli": {
+      "bbox": [
+        6,
+        6,
+        60,
+        56
+      ],
+      "opaque_pixels": 1918,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "5839c8f9c53ffda86d6b3d883fc5290bac3611e2234a23b74f3dfdb4b0716c6b"
+    },
+    "redstone": {
+      "bbox": [
+        6,
+        10,
+        59,
+        56
+      ],
+      "opaque_pixels": 1691,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "10a6d787cebd9e9dcb375e7b754f4e2293ac3d214df763b78d24678a560845f3"
+    },
+    "quartz": {
+      "bbox": [
+        10,
+        5,
+        55,
+        59
+      ],
+      "opaque_pixels": 1638,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "a71c62490067d879556d08cfcc6a468807077eedb01f9e30be1d30c208e4a86c"
+    },
+    "amethyst_shard": {
+      "bbox": [
+        8,
+        5,
+        57,
+        60
+      ],
+      "opaque_pixels": 1678,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "ccf49cf08e38c5ecd074056609b8fb2ec469b9547f0e778e420ab81c688983ea"
+    },
+    "netherite_scrap": {
+      "bbox": [
+        7,
+        8,
+        57,
+        55
+      ],
+      "opaque_pixels": 1665,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "46b82268f2542c4d54bfd42a59a1c3953de8dc2f2b74b667d4aee423865c9492"
+    },
+    "glowstone_dust": {
+      "bbox": [
+        6,
+        10,
+        59,
+        56
+      ],
+      "opaque_pixels": 1684,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "2660f42ba08e65bf39aef0db898927af3ca7083aa50be542b4af46db82edfde8"
+    },
+    "prismarine_shard": {
+      "bbox": [
+        7,
+        4,
+        55,
+        60
+      ],
+      "opaque_pixels": 1534,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "c15660393fd665f771a0ba8816b2c699b8f7da2be8e7c49e84fec109596e6188"
+    },
+    "prismarine_crystals": {
+      "bbox": [
+        6,
+        5,
+        59,
+        58
+      ],
+      "opaque_pixels": 1914,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "17cade3c238534c43cde4ebf0e1f1694876465f99e494a023a54448408ad44ba"
+    },
+    "flint": {
+      "bbox": [
+        7,
+        6,
+        56,
+        59
+      ],
+      "opaque_pixels": 1539,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "369d008a997e88e5ec6708b40acd3d3c44e6ef58d424894c2ab9af6d2042def9"
+    },
+    "echo_shard": {
+      "bbox": [
+        7,
+        6,
+        56,
+        58
+      ],
+      "opaque_pixels": 1404,
+      "alpha_binary": true,
+      "model": "item/generated",
+      "png_sha256": "67697e55d04fb651af64453f972017b3ae727a8b07c1517e1cc99a390682ec96"
+    }
+  },
+  "architecture_textures": 24,
+  "wood_surfaces": 11,
+  "masonry_surfaces": 11,
+  "polished_surfaces": 2,
+  "v23_targets_preserved": 27,
+  "alpha_preserved": 24,
+  "tinted_faces_found": 0,
+  "animated_textures": 0,
+  "harvest_textures": 22,
+  "item_icons": 11,
+  "crop_stages": 11,
+  "preserved_native_crop_age_map": true,
+  "preserved_native_crop_height": 11,
+  "crop_art_new_alpha_mask": true,
+  "native_uv_preserved": true,
+  "native_tint_preserved": true,
+  "archive_icons": 17,
+  "book_icons": 5,
+  "stationery_and_binding_icons": 9,
+  "gallery_icons": 3,
+  "custom_model_texture_references": 0,
+  "feather_head_transform_preserved": true,
+  "dynamic_map_renderers_changed": 0,
+  "particle_changes": 26,
+  "particle_faces_resolved": 1734,
+  "stadium_additions": 82,
+  "stadium_item_definitions": 24,
+  "stadium_models": 24,
+  "original_png_entries_including_aliases": 34,
+  "faces_resolved": 3144,
+  "distinct_atlas_textures": 29,
+  "existing_v30_unmodified_except_particle": 12466,
+  "native_entries_changed": 0,
+  "flowers": 14,
+  "legacy_v07_cutout_revisions": 11,
+  "new_original_sprites": 3,
+  "native_cross_potted_item_verified": 14,
+  "mipmap_metadata_changed": 0,
+  "dye_icons": 16,
+  "distinct_nearest_16px": 13,
+  "metadata_changed_only_pack_description": true,
+  "textures": 8,
+  "animated": 2,
+  "native_model_item_blockstate_checks": 38,
+  "physical_lighting_changes": 0,
+  "everyday_icons": 13,
+  "effective_model_references": 13,
+  "lead_head_transform_preserved": true,
+  "leaves": 14,
+  "rgb_originals": 14,
+  "neutral_tinted": 7,
+  "intrinsic_color": 7,
+  "exact_alpha": 8,
+  "native_definition_checks": 77,
+  "atlas_v36": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 14,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "95f2db3a0e699b7f0a3b7d99c8d3436c1354b00e72c49eb00887897eb0a60a83",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "f9e21421f66f9bdbff161a57d6575b4b183f82bc69e54d25bb46dcf181c23d24",
+    "status": "PASS"
+  },
+  "bark_textures": 20,
+  "species": 10,
+  "opaque_exact": 20,
+  "atlas_v37": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 20,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "0fe242831b25d9e1bd675b801d5ddb21d1dfddede454432474c1312c2a0f5e58",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "0065f01253b4032f2f2c7dd3c90f1439e594fd5e9dc637848ef0d2d9012eaebb",
+    "status": "PASS"
+  },
+  "navigation_frames": 64,
+  "families": {
+    "compass": {
+      "frames": 32,
+      "native_max_polar_measurement_error_degrees": 11.25,
+      "static_alpha": true,
+      "native_dispatch_unchanged": true
+    },
+    "recovery_compass": {
+      "frames": 32,
+      "native_max_polar_measurement_error_degrees": 11.25,
+      "static_alpha": true,
+      "native_dispatch_unchanged": true
+    }
+  },
+  "unchanged_native_definitions": 67,
+  "atlas_v38": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 64,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "5b334033a378fc7b04ac90a05f19fae0dbf3f930e1655d9f97a91c6d1f8ce77b",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "4a9c33a8ae62c7771708257e5d25699f07a223c6dced519d278c217b025c06af",
+    "status": "PASS"
+  },
+  "clock_frames": 64,
+  "native_dispatch_unchanged": true,
+  "native_definitions": 38,
+  "canonical_pngs": 64,
+  "phase_checks_64_and_16": 256,
+  "atlas_v39": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 64,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "d4d2363d5e9d52ad5fa971151171228653c84c54a7d9fd2998282a445f81f432",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "820fef7991a617d8539a294563c8e05a9efb041abb2cf50fc13ffc73cd66037b",
+    "status": "PASS"
+  },
+  "rail_textures": 8,
+  "original_rgb": 8,
+  "atlas_v40": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 8,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "0a1a266c64fa14933fe30112597d4a0cd3025831593a046e8b2e3c6c2a66c68a",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "dec2225ddfa2c06bedcc1bd6ec1b2ff431dd912e9e5adf9f825df0faab486fe9",
+    "status": "PASS"
+  },
+  "builder": "public source bundle"
+}

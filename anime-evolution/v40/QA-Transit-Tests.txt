@@ -1,0 +1,14 @@
+test_active_head_change (test_transit.TransitTests.test_active_head_change) ... ok
+test_bad_corner_join (test_transit.TransitTests.test_bad_corner_join) ... ok
+test_canonical (test_transit.TransitTests.test_canonical) ... ok
+test_inactive_detector (test_transit.TransitTests.test_inactive_detector) ... ok
+test_masks (test_transit.TransitTests.test_masks) ... /workspace/scratch/304c6424da50/nekomc-cel-navigator-v38/source/v40/build_v40.py:142: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  count=sum(x!=y and x[3]>0 for x,y in zip(A.getdata(),B.getdata()))
+ok
+test_materials (test_transit.TransitTests.test_materials) ... ok
+test_swapped_power (test_transit.TransitTests.test_swapped_power) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.802s
+
+OK

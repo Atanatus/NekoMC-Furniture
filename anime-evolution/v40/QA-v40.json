@@ -1,0 +1,67 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 40,
+  "rail_textures": 8,
+  "original_rgb": 8,
+  "exact_alpha": 8,
+  "native_definitions": 38,
+  "native_model_changes": 0,
+  "total_entries": 12574,
+  "changed_entries": 9,
+  "other_entries_unchanged": 12565,
+  "source_sha256": "4f4cf7c52c80cf53894ea15cf4b0181f07f3322f3b1fc87fe3baa7c27575763c",
+  "pack_sha256": "65c690fd749340333398b899d08215343ecc31fb113901ba5b0e6c9245796316",
+  "pack_sha1": "bf39459966a8adfa8974aa028593fec5a503f427",
+  "world_changes": 0,
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "61028a213b0361d79de3e9b36282ba555e0b95d70220ecc63bab028aa50031e5",
+      "private_rgba_sha256": "11f7edfb5f6e4d9b925275d12fd8afe99162d51c55cde67c17c10df1581145a9"
+    },
+    {
+      "name": "rail_corner",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "73f00c099ef298adc35163ad02cc0fbfc5a661fdd2301e8e8d2561a9fe541373",
+      "private_rgba_sha256": "a4205001363f7580b1d8c34ec84a5f70659d042bfdcbab8af1a2f2eaaf8fc879"
+    },
+    {
+      "name": "powered_rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "f32b915ebcbfc615f0a1997528284ea7f5aa428147f9e96a12552597c48171a1",
+      "private_rgba_sha256": "2395e8973a1c5a7358de039066575c052a01615da7d49d1b8d93421f088b2115"
+    },
+    {
+      "name": "powered_rail_on",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "6ea9d3d7397001b1e0612779fb611ee13e77e25cb07620b789e1b8930e696580",
+      "private_rgba_sha256": "e07f2d706086c493cd8a99e32a1ce2f3770ee960d2b6ab6f8595cc0ce83ceb42"
+    },
+    {
+      "name": "detector_rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "dfa8b5a44014fdc745736043f5a09248e877f18ce9cc57463d8c54437a559cdf",
+      "private_rgba_sha256": "6ecd7bfef0c02e99f313843cc6c9578d90e2e482cd37fcb8e500d577d1863c0b"
+    },
+    {
+      "name": "detector_rail_on",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "59e454377b223a43e2e214ddb4e3c8e66ad767ee6b20ac618c070ae4328a0136",
+      "private_rgba_sha256": "f928a95dac42b9a671cc687ee5be4401e62bb77d1379219bd6bb5dfb9a25d45f"
+    },
+    {
+      "name": "activator_rail",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "20ac53cc8a121f2d0c9a7d0fbfeaeb0c7d087346003f827cb5f18ab56709aee5",
+      "private_rgba_sha256": "bf6ed5beed7b210125a833117d486ad1b4791b44848e0a41f623ff5f1d5a36a7"
+    },
+    {
+      "name": "activator_rail_on",
+      "native_alpha_exact": true,
+      "public_rgb_sha256": "f3d9d125a9fad71a346c16f39b8d9f71ef6c40277f0498da60e9a23c755ffe7b",
+      "private_rgba_sha256": "027ea55782824b25922550263307aa9bbba9b309c7de615be87fe8e8bed9ec4e"
+    }
+  ]
+}

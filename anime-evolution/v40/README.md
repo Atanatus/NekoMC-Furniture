@@ -1,0 +1,8 @@
+# CEL TRANSIT v40
+Eight original 64-px rail material designs for future urban transit and native minecart infrastructure. Steel heads with timber sleepers, bronze-powered rails with amber contacts, cyan detector panels, and magenta activator signal accents. The colors distinguish the role and powered state; no extra lights or actual physics are added. Straight and curved rail-head junctions match in the original art. Four native block families, eight textures (including on/off states), not eight additional items.
+
+The legally installed local Java 26.4 client supplies only the alpha cutout at build time; all public overlay PNGs are entirely original opaque RGB. The public preview is an analytic illustration independent of native pixel masks, not a game screenshot. Native masks and compiled game assets are not distributed. The native item models, flat/sloped/curved geometry, rotations, state selectors and neighboring textures are unchanged.
+
+Run the cumulative `Construir-Anime.py` from the full source with the local client, or apply `build_v40.py` on a verified v39 pack. The offline checks compare on/off states at 64px and 16px, fixed rail-head artwork, eight exact local alpha masks, 38 effective native definitions, no changed geometry, and the global effective dependency audit. Actual in-world rails, slopes, item appearance, and game behavior are not runtime-certified.
+
+References: [Minecraft Taking Inventory: Rails](https://www.minecraft.net/en-us/article/taking-inventory--rails), [Minecraft Taking Inventory: Minecart](https://www.minecraft.net/en-us/article/taking-inventory--minecart), and the actual local Java 26.4 resource definitions. The source art is independent.
