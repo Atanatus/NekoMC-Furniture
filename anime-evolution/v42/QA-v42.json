@@ -1,0 +1,319 @@
+{
+  "candle_textures": 51,
+  "candle_families": 17,
+  "exact_block_alpha": 34,
+  "native_definitions": 243,
+  "changed_entries": 52,
+  "total_entries": 12574,
+  "pack_sha256": "51d40ac17b910289304b7fd808c284174e1c7fddba311c89385ba2bf878047fd",
+  "pack_sha1": "80cd17040c0ce478aec706400f7269211631cde6",
+  "candles": [
+    {
+      "texture": "assets/minecraft/textures/block/candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "6580a39efdd8bfb58ce6fc27d112ea882baf9f18067d09b9222be23c733fa54a"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "b4313f78e3ae02dc20b4329e7b2bf5f4c529df4d3ba9480e9ad2993289e5c813"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "b76320542516921803fce29935f7ccb78c4314dfc50abd5fe359fa6b1be90581"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/white_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "05652dc2b46f1538282355e78cf204edf5e21a5c57a9047bb53cb731a03b4df6"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/white_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "790a4474b7d1ff03f57975084289cbded14bad013cd947e3690a7c4eaa4bc95a"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/white_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "79eecf53af0c9c22a7c5c7f780a52e36bed2b9fd4b459b408e316523c9a16f2d"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/light_gray_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "be8104746cd273c809cf60f57ddf50d42c8d3e5fe21747f6dc2dc117e1e8f726"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/light_gray_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "3cb78d24ae95d14c1b762b8dacbb40f85c98a1f7568e36c335259ea424958e78"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/light_gray_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "cc4808ea393eeaa8b093d1948a515691da469edfae09a70f4ece3f6f85b1c448"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/gray_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "ff92a8f0e4c0363b726510b15e6c4b233b4f4ff16c04c8d6005c631f8d83b0cf"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/gray_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "b00453028fb506495df28a5412c8cf840c863e47feaf4dcf413be088d82cbbff"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/gray_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "08908f180177ab5cd2939552c07fb4e6bdb0cb39d72cc134334c66107c40adec"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/black_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "9314a513594b888c1a6084d627d1d903b04b5d00c856e31d917291b57024e406"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/black_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "417208e9029c4ad5a3b32d1806c358ab2f7db3402b17d3c3119552d08a40343c"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/black_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "a70535294139fe90ccfe79d8901aab1acf75b874a5ae4715303d130816a23450"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/brown_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "111add0b3261545be0355554c63cb5e7163af16fc329c283cfb6d2f61c0b8673"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/brown_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "4e8b81a158769ec2a68e9ba0340443189b27ee2bd1d54ece60b9183f2d4bf790"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/brown_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "8f75ea98d9794db9cdd0e57a5d4b44bdb224275311f2b7bc2e574466477684cb"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/red_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "65661dd38006348f16fe567417a4a61a09c1e89b0ab8c7609b120db3366b1d9c"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/red_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "86c491bff0695cd6baed79647b22d26936df55bb500b4247757d66f86018f55e"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/red_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "9b72cb789090032601466e12de157c5790987bdc8e0cb23e1f4326172ffce6b0"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/orange_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "6b14da6a6d54e34d76ca75beb5e258923079e02b038ec67e2c48301ce19a6e05"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/orange_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "7e2167f3ee97863ddf483d10fc5f7d8bfaaf14e278d811f377421c9e99357fe4"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/orange_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "c28dd05310778eb883f53469660083de6c4e8df79c122e458b848ff40ae0964a"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/yellow_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "c07bc220d167fc31a1089013a83c8c0350c574596643b6ff478fe1da34df937a"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/yellow_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "222a5225992f5b31c887abc4607f394e874d88a338468f7c4215adaeb4327738"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/yellow_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "4854729576ff8b75d56afba823727ae5e3d3f14db0bad5e89a1af7830db308de"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/lime_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "d52e446bc3ffe3f201bc538f8dbed5c1b9571b2f5f6188cd97d46bd626472311"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/lime_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "e0e6e58513eeff81cc9438f14c476446aca17b51b781d2a7c729979504beb53d"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/lime_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "204754c86c4fc8b734b5a49a9b69ed1fe6aece855f44756c5b56059c235de87f"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/green_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "76807dd2f7e20b9dff4f23349d26e0d9f579dbba00980d30852e29ce36282694"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/green_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "5846061de022ec5e35002941e8f077ac6f38be58c21bfe0a67a10d376337b27d"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/green_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "c483528db0d6c4cb5ada27a62ac4455f2064d012c45e689cce259acbf2a93c21"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/cyan_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "56de704c5e3d55828626b79b3365d40ba2e0b08965d94f3401d681402b24ba4c"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/cyan_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "d3fff9e81434d5035c67423cfb6fbea3dace127d6720ecf983a02cd880246cb3"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/cyan_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "7bdb8ecd76631a484e4d83c086878ed7e022e23b72075278f77baee9d80f886f"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/light_blue_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "cb1950247df849714fc4236f4e63e745ada203ad2ac161763416f272f478b495"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/light_blue_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "f0004df4e154119b93c24e0a2bbc2fd2752423d5f5dcef19260e2ecd44cbaf14"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/light_blue_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "81755fcbc6230580af41a27ef9754fe1cdc098f6f9a9f56e7c2506c95a737623"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/blue_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "84a3648cb68ff55b325980e2d7eb77a5fc40f04716a02008dddb09869dec29ee"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/blue_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "6fc70673512ec29f62ee5de9c380d6960c26491e32b38dd876178c23478fa736"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/blue_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "c1717819ab913b178e5feb8871fd054b7cd03fd437b22c52890d67203f90b40b"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/purple_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "e0331fd2e178f896630dadc4ab8e9ca7586c59de90df74089a63503f056252f9"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/purple_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "0a866e536539f024b68096ba883e2199b339c124d66f5c720e228135573bbba5"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/purple_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "0a94cb4ba5efea5bd839d14d7b004ee5c2a9487480ef47cd3a0ca01570ab669d"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/magenta_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "c673b9e9da961b44b4e44b62177863819ede69a29f6b1ae0df7b4bd3fcb3650f"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/magenta_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "5b03af348ae00363875dee46711ff91bf688d47b3d817096ee47943ac25a65ea"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/magenta_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "f69aa8df741efb9a83876357a3ca8ec41030aa89ec7bca22e06d19f42cbdb8a2"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/pink_candle.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "3866619e2c6d2674fe262d25a1bcfb8a45a0af244d388e5544676a7729d47f15"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/pink_candle_lit.png",
+      "size": 64,
+      "block_alpha_exact": true,
+      "sha256": "5228097236bf042cc45e908fcda1b9e7c31a079121ef3fbe8238ecbd0ddbf14f"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/pink_candle.png",
+      "size": 64,
+      "block_alpha_exact": false,
+      "sha256": "8893efa77727ccf67d0f83dfacbe1b7454aba898d2b3108f138f4d1b13d7daed"
+    }
+  ],
+  "status": "PASS_OFFLINE"
+}

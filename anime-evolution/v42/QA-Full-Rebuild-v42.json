@@ -1,0 +1,13 @@
+{
+  "status": "PASS_OFFLINE",
+  "fresh_sha256": "8511728bb46442b0f8f2509f2edd342a3b024f05e181240f605037910cd9e00d",
+  "fresh_sha1": "dda391fff709c6578b02f35e1caec22782313a8d",
+  "incremental_sha256": "51d40ac17b910289304b7fd808c284174e1c7fddba311c89385ba2bf878047fd",
+  "decoded_entries_exact": 12574,
+  "changed_vs_v41": 52,
+  "canonical_original_png_exact": 51,
+  "block_alpha_exact": 34,
+  "native_definitions_exact": 243,
+  "atlas_errors": 0,
+  "effective_custom_target_dependencies": 0
+}

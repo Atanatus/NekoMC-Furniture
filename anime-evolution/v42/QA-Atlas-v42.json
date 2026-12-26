@@ -1,0 +1,13 @@
+{
+  "model_contexts": 8316,
+  "item_definitions": 4253,
+  "error_count": 0,
+  "errors": [],
+  "target_textures": 51,
+  "effective_custom_target_dependencies": 0,
+  "target_dependencies": [],
+  "pack_sha256": "51d40ac17b910289304b7fd808c284174e1c7fddba311c89385ba2bf878047fd",
+  "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+  "overlay_sha256": "3da096a47ca3d7c443a01d4c5b13ff47b8dd753c2b50bfdaf3f354e0edda8d54",
+  "status": "PASS"
+}

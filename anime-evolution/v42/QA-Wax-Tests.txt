@@ -1,0 +1,11 @@
+test_all_pairs (__main__.Wax.test_all_pairs) ... ok
+test_canonical (__main__.Wax.test_canonical) ... ok
+test_color_identity (__main__.Wax.test_color_identity) ... ok
+test_glow_no_fake_flame (__main__.Wax.test_glow_no_fake_flame) ... ok
+test_items_visible (__main__.Wax.test_items_visible) ... ok
+test_native_rectangles (__main__.Wax.test_native_rectangles) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.342s
+
+OK

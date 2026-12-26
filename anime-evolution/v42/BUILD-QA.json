@@ -1,0 +1,24 @@
+{
+  "status": "PASS_OFFLINE",
+  "candle_textures": 51,
+  "candle_families": 17,
+  "exact_block_alpha": 34,
+  "native_definitions": 243,
+  "changed_entries": 52,
+  "total_entries": 12574,
+  "pack_sha256": "8511728bb46442b0f8f2509f2edd342a3b024f05e181240f605037910cd9e00d",
+  "pack_sha1": "dda391fff709c6578b02f35e1caec22782313a8d",
+  "atlas_v42": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 51,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "8511728bb46442b0f8f2509f2edd342a3b024f05e181240f605037910cd9e00d",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "3da096a47ca3d7c443a01d4c5b13ff47b8dd753c2b50bfdaf3f354e0edda8d54",
+    "status": "PASS"
+  }
+}
