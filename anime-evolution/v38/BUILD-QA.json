@@ -1,0 +1,1098 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 38,
+  "navigation_frames": 64,
+  "families": {
+    "compass": {
+      "frames": 32,
+      "native_max_polar_measurement_error_degrees": 11.25,
+      "static_alpha": true,
+      "native_dispatch_unchanged": true
+    },
+    "recovery_compass": {
+      "frames": 32,
+      "native_max_polar_measurement_error_degrees": 11.25,
+      "static_alpha": true,
+      "native_dispatch_unchanged": true
+    }
+  },
+  "unchanged_native_definitions": 67,
+  "total_entries": 12574,
+  "changed_entries": 65,
+  "other_entries_unchanged": 12509,
+  "source_sha256": "e9dd4324e36aeb3b5b65883cdf8dcf1504e94257573abd05788ce85c945e08b7",
+  "pack_sha256": "dea59f5719f534ac8cb6264a2f1b9ad6067f76ab257666ba70d6deedee4455bc",
+  "pack_sha1": "0c9443d7c2235fdf612b5385eddccca5ffbe1b66",
+  "world_changes": 0,
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "texture": "assets/minecraft/textures/item/compass_00.png",
+      "frame": 0,
+      "angle_degrees": 0.0,
+      "read_error_64": 3.116,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "7f3cbbb3f64fab0add2c0debf5a03fa51bae99926af409b5d2576d2005e95302"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_01.png",
+      "frame": 1,
+      "angle_degrees": 11.25,
+      "read_error_64": 2.99,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "b1f80833dc99d766a329da7d3ed29870a0c917e200f53c8147c0af85889e291c"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_02.png",
+      "frame": 2,
+      "angle_degrees": 22.5,
+      "read_error_64": 3.718,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "6eeba2ea9f24dfeff4d9013ca5abeb2276bb666015997494c9e12f752553ec69"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_03.png",
+      "frame": 3,
+      "angle_degrees": 33.75,
+      "read_error_64": 2.97,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "4303c16f6efc41dd2c831275f47dd8896f55764b4c7a151cb87a25be1d122044"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_04.png",
+      "frame": 4,
+      "angle_degrees": 45.0,
+      "read_error_64": 3.528,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "47de279aa37ad49bd367ea3e032f31932711d946a05ccfc1a389f7d2377b780a"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_05.png",
+      "frame": 5,
+      "angle_degrees": 56.25,
+      "read_error_64": 7.156,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "3c3d511be8962325fb9d8b7ce7e293003b14cedb7220c7d18cb9952e5e6726f0"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_06.png",
+      "frame": 6,
+      "angle_degrees": 67.5,
+      "read_error_64": 8.176,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "d2479004679e5c1ec943c2e405ad84cec7ff577c9c416f96baed5d4445bbfab6"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_07.png",
+      "frame": 7,
+      "angle_degrees": 78.75,
+      "read_error_64": 5.625,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "6fa4eb5827a77c7456f61a44935402d6aa06e7b273aeb4ea8b4bb41961cf4693"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_08.png",
+      "frame": 8,
+      "angle_degrees": 90.0,
+      "read_error_64": 5.91,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "1e68a461f64a7cf723e184be18158613d3f8cd8eca526af205b2c9feaa21e889"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_09.png",
+      "frame": 9,
+      "angle_degrees": 101.25,
+      "read_error_64": 5.767,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "0952ad2d40ae375e37c9a8a8088d9c2b3a18619502bcc65149b564b321822542"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_10.png",
+      "frame": 10,
+      "angle_degrees": 112.5,
+      "read_error_64": 1.839,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "f67f425c002fc7de5a126ed2c07c8cf0bba9686327b69f73e5ec61d07a2dcd04"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_11.png",
+      "frame": 11,
+      "angle_degrees": 123.75,
+      "read_error_64": 2.205,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "8f1ee11233705863dee4d00a0a7bff9d6fa9af261eba6883a956dc95a2b85caa"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_12.png",
+      "frame": 12,
+      "angle_degrees": 135.0,
+      "read_error_64": 4.317,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "7c9e91bd38687b7326e9d95a211f1990ff1ae826483e96bd5e9763f97cd40ac6"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_13.png",
+      "frame": 13,
+      "angle_degrees": 146.25,
+      "read_error_64": 3.322,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "147aa42d09db178c446b02f7ceffe1a8b45b5c42d07a29f42c990ff64b5884c4"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_14.png",
+      "frame": 14,
+      "angle_degrees": 157.5,
+      "read_error_64": 0.391,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "7a7f519a7dc879e0a9d3449017013dcb88981e815836d38167cd27ec65ad1d8f"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_15.png",
+      "frame": 15,
+      "angle_degrees": 168.75,
+      "read_error_64": 1.198,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "466822a5474b7989810e44cb528674545b06d72f2974539e222829583441da21"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_16.png",
+      "frame": 16,
+      "angle_degrees": 180.0,
+      "read_error_64": 3.763,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "f9a4b4c6589210b8eea3dc74f0923de88860ce229c78b10d4c54dde369bd7c93"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_17.png",
+      "frame": 17,
+      "angle_degrees": 191.25,
+      "read_error_64": 6.336,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "6a1cdda8f07736a4ee55d2acd7c4b95e4223d5623a518d14c0ee2efcf4ca4a5e"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_18.png",
+      "frame": 18,
+      "angle_degrees": 202.5,
+      "read_error_64": 7.391,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "ef104e9f0003dd9c0c32810bda5dbb00f66798814ee5b30749ecf21d2089e00b"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_19.png",
+      "frame": 19,
+      "angle_degrees": 213.75,
+      "read_error_64": 9.02,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "e0c6b252e9be0001cbcf75c5eacae7dfa6ef21d0f1a7f1c7f637222a46d47689"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_20.png",
+      "frame": 20,
+      "angle_degrees": 225.0,
+      "read_error_64": 8.734,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "effde53dd92030c9a16252d68e5341b17ae27b59480d324010fafdf955b67822"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_21.png",
+      "frame": 21,
+      "angle_degrees": 236.25,
+      "read_error_64": 5.851,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "1b0a82c8c8e2d80a49c99195f55cb845f843df2e2dc6c6f6be4a8a02ed95c900"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_22.png",
+      "frame": 22,
+      "angle_degrees": 247.5,
+      "read_error_64": 4.144,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "1286449a2e0788cedb83734438ecae5c71918bc99675b54ab5d943e2d958acbe"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_23.png",
+      "frame": 23,
+      "angle_degrees": 258.75,
+      "read_error_64": 6.398,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "0f2bea0d435763949611056c1cd15e8d6323a38c3b9f7cc025594ca56cfe3074"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_24.png",
+      "frame": 24,
+      "angle_degrees": 270.0,
+      "read_error_64": 5.231,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "81873baf775ee87e63a18328ba1208a5b73c793e3ccefef969f7ec99b1905981"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_25.png",
+      "frame": 25,
+      "angle_degrees": 281.25,
+      "read_error_64": 3.765,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "56a1fffe213b644287593f4c604dabbaaf5b467c7c083705cfeb14e1c725707d"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_26.png",
+      "frame": 26,
+      "angle_degrees": 292.5,
+      "read_error_64": 5.063,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "5ba4a014af1d9e807a4dd42c7a292c8019bcdd157eaa0c16bf19be8874732d44"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_27.png",
+      "frame": 27,
+      "angle_degrees": 303.75,
+      "read_error_64": 3.018,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "e943507ec5da72af1a0ec5a3be8ba6b7983ac95e82925d8d9b309e81125c1c75"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_28.png",
+      "frame": 28,
+      "angle_degrees": 315.0,
+      "read_error_64": 1.001,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "52e2c099ed82790e738c536c5d2bd1a833eb9b7a8cf064e4a1a72398f93796e8"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_29.png",
+      "frame": 29,
+      "angle_degrees": 326.25,
+      "read_error_64": 2.353,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "2324a01ba52a9b323bb5a0e33aef54580353d2f7e844a76c18fa88fd81c66edf"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_30.png",
+      "frame": 30,
+      "angle_degrees": 337.5,
+      "read_error_64": 2.343,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "0331d0a8ac97c6f8336f7176911af09c3a9b936aaddb1b2507abd4ec2a2a27e2"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/compass_31.png",
+      "frame": 31,
+      "angle_degrees": 348.75,
+      "read_error_64": 3.3,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        4,
+        8,
+        60,
+        56
+      ],
+      "sha256": "a01d0bae06a52cd9867d979301fa59d05d1e6af0d81e745ea0ca5ce1c4f71054"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_00.png",
+      "frame": 0,
+      "angle_degrees": 0.0,
+      "read_error_64": 3.116,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "57e897027f5aa5c84f6f3abe1764a0cb4a3324e04ba82ee771857dc043b42069"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_01.png",
+      "frame": 1,
+      "angle_degrees": 11.25,
+      "read_error_64": 2.99,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "213cd42d8fd9e3e0d7c2326c9e37aa780be83f24f7129b130d0eaa3916fcbec0"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_02.png",
+      "frame": 2,
+      "angle_degrees": 22.5,
+      "read_error_64": 3.718,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "ec0403ebb3d0e5d10a2a76dea58db3fe18eadfce64b083aec43fc527a0f4290e"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_03.png",
+      "frame": 3,
+      "angle_degrees": 33.75,
+      "read_error_64": 2.97,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "1adf766fcd8e9b0f882683eef0219c780dbb592298eb24d4605b89c5f2e7e80b"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_04.png",
+      "frame": 4,
+      "angle_degrees": 45.0,
+      "read_error_64": 3.528,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "4be7e0656219446457a69cb6b16523dab59a8b563b4bb3ab75fd9632fb0fb0a3"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_05.png",
+      "frame": 5,
+      "angle_degrees": 56.25,
+      "read_error_64": 7.156,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "25f1f1dded4cd17bb4bb888274f50ead854b20390018895d587f126ff491fc62"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_06.png",
+      "frame": 6,
+      "angle_degrees": 67.5,
+      "read_error_64": 8.176,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "bdd140752b377218b67bd9029539586a6eb9d96abe18ebc299711b235de26762"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_07.png",
+      "frame": 7,
+      "angle_degrees": 78.75,
+      "read_error_64": 5.625,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "aa043836d7acc07d9a90d7583cfbd8d6f3913b87d5ae52cde6fd672413ecf0b4"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_08.png",
+      "frame": 8,
+      "angle_degrees": 90.0,
+      "read_error_64": 5.91,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "efd3a4064921a85b0a9ec836b3ca0dec95be886c330e5719fe0865d92c31f1af"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_09.png",
+      "frame": 9,
+      "angle_degrees": 101.25,
+      "read_error_64": 5.767,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "692cda556bab14cd3be2883aa4b8548a286a6c2de92c2b784017a923fbe44e16"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_10.png",
+      "frame": 10,
+      "angle_degrees": 112.5,
+      "read_error_64": 1.839,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "a9d11381a8046a31292c77dd999a0d7501db223ebf8628f31aabbdeaabcb5a1f"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_11.png",
+      "frame": 11,
+      "angle_degrees": 123.75,
+      "read_error_64": 2.205,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "c883456ee85b53924e84e974d965cc09fb024b412573c3ea2207bbc035a4b148"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_12.png",
+      "frame": 12,
+      "angle_degrees": 135.0,
+      "read_error_64": 4.317,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "914c54147eed368eb5e3a77f1803eca97c3cf0c2a3f66c4c05bd803d4bd799fd"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_13.png",
+      "frame": 13,
+      "angle_degrees": 146.25,
+      "read_error_64": 3.322,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "d58f8b9449326db3c6e4f593d5bcf8152dc0346f17e19621f209aaa8c3b3217e"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_14.png",
+      "frame": 14,
+      "angle_degrees": 157.5,
+      "read_error_64": 0.391,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "f7bb19790b186a42154a3de2eb08351a0f444f3f550f68ca4154f7c3ec3be59f"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_15.png",
+      "frame": 15,
+      "angle_degrees": 168.75,
+      "read_error_64": 1.198,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "60f4391b1e3bef2148add6fff4394ff3096d207754aaefe81331652bab95cec9"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_16.png",
+      "frame": 16,
+      "angle_degrees": 180.0,
+      "read_error_64": 3.763,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "5b71243bc0415379449584433f33d411f39171f5d601a08c79b0d8f66d5f6008"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_17.png",
+      "frame": 17,
+      "angle_degrees": 191.25,
+      "read_error_64": 6.336,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "ae9bf69e4abdaf4935e1aeb65feb548944d2a82318e347ce21c21ee6adb23822"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_18.png",
+      "frame": 18,
+      "angle_degrees": 202.5,
+      "read_error_64": 7.391,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "6c024c3266a568a6b721402f00c873f4092432fd40d5c36d544267698ee52dc8"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_19.png",
+      "frame": 19,
+      "angle_degrees": 213.75,
+      "read_error_64": 9.02,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "66b05a3dcbb99655df6678373bb13b28da598ef4690224693286b6da7c5e7319"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_20.png",
+      "frame": 20,
+      "angle_degrees": 225.0,
+      "read_error_64": 8.734,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "717af5dd5e7637e906480e72f3d6fa88cc30de2eaef8a906c457bef2358db044"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_21.png",
+      "frame": 21,
+      "angle_degrees": 236.25,
+      "read_error_64": 5.851,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "0ea127863b9199545b666415d6fbc19a24fc8dfde1f77aeb355278dfdc6f79f7"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_22.png",
+      "frame": 22,
+      "angle_degrees": 247.5,
+      "read_error_64": 4.144,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "e6b16316940f22ba66a749f1e2ff9b7e8b37b59746aed8f76a0ffbe84d0f0a8d"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_23.png",
+      "frame": 23,
+      "angle_degrees": 258.75,
+      "read_error_64": 6.398,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "1e15f9779e844c12bdc80a5e7c72bef70cbe6dd7ebe2aedba34f801065af0cb3"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_24.png",
+      "frame": 24,
+      "angle_degrees": 270.0,
+      "read_error_64": 5.231,
+      "read_error_16": 0.0,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "a416532c35d133db4cb4234b9e0b7e6830fa7826124a4e730d4d9da36c419ecb"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_25.png",
+      "frame": 25,
+      "angle_degrees": 281.25,
+      "read_error_64": 3.765,
+      "read_error_16": 1.272,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "da7d405f8d3ee9d0523e2c76139b57fd90e8a06a2f4347e2022c156caad2a5f9"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_26.png",
+      "frame": 26,
+      "angle_degrees": 292.5,
+      "read_error_64": 5.063,
+      "read_error_16": 12.522,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "d1f4611583afda96e9b4ba55c5af240f0e9f1ce48f83a2ad220eb3bc412d9309"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_27.png",
+      "frame": 27,
+      "angle_degrees": 303.75,
+      "read_error_64": 3.018,
+      "read_error_16": 8.021,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "32321b5e31b4fae9f0a4fff538dbea15b63c0aab55806c76aed79699f169ec43"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_28.png",
+      "frame": 28,
+      "angle_degrees": 315.0,
+      "read_error_64": 1.001,
+      "read_error_16": 6.633,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "7497bb791a1709dcf2c4544f469b73eaba3e0238434785514a0df0dff5337f32"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_29.png",
+      "frame": 29,
+      "angle_degrees": 326.25,
+      "read_error_64": 2.353,
+      "read_error_16": 1.845,
+      "front_pixels_16": 5,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "119f65db2aa9f6fa31884f7c5fa9a9c0d2475145121a3b4dccf23a5aa3241e9d"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_30.png",
+      "frame": 30,
+      "angle_degrees": 337.5,
+      "read_error_64": 2.343,
+      "read_error_16": 5.259,
+      "front_pixels_16": 4,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "b90c072d899d2c36f542173fa15e138a6ca58654deb90eeb32e7f1c158a50d5f"
+    },
+    {
+      "texture": "assets/minecraft/textures/item/recovery_compass_31.png",
+      "frame": 31,
+      "angle_degrees": 348.75,
+      "read_error_64": 3.3,
+      "read_error_16": 2.277,
+      "front_pixels_16": 6,
+      "alpha_connected": true,
+      "bbox": [
+        0,
+        4,
+        64,
+        60
+      ],
+      "sha256": "621bf2f5f836032f199ec96cc15eff6f5839308107140c06229a9fe553e31d30"
+    }
+  ],
+  "atlas": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 64,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "dea59f5719f534ac8cb6264a2f1b9ad6067f76ab257666ba70d6deedee4455bc",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "4a9c33a8ae62c7771708257e5d25699f07a223c6dced519d278c217b025c06af",
+    "status": "PASS"
+  },
+  "prior_directed_art_overlap": 0,
+  "canonical_byte_matches": 64,
+  "synthetic_test_methods": 9,
+  "direction_error_64_max": 9.02,
+  "direction_error_16_max": 12.522,
+  "minimum_front_pixels_16": 4,
+  "fresh_rebuild": {
+    "status": "PASS",
+    "entries_compared": 12574,
+    "differing_content_entries": 0,
+    "canonical_byte_matches": 64,
+    "fresh_sha256": "69bf00978938b0fef6f2e37046179998efc50ab1ab8880a194264a8cb2f3a6ea",
+    "fresh_sha1": "f55be7fe599a037b9aeacbe5606fdf00161f36a2",
+    "incremental_sha256": "dea59f5719f534ac8cb6264a2f1b9ad6067f76ab257666ba70d6deedee4455bc",
+    "recovered_v37_base_sha256": "e9dd4324e36aeb3b5b65883cdf8dcf1504e94257573abd05788ce85c945e08b7",
+    "atlas": {
+      "model_contexts": 8316,
+      "item_definitions": 4253,
+      "error_count": 0,
+      "errors": [],
+      "target_textures": 64,
+      "effective_custom_target_dependencies": 0,
+      "target_dependencies": [],
+      "pack_sha256": "69bf00978938b0fef6f2e37046179998efc50ab1ab8880a194264a8cb2f3a6ea",
+      "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+      "overlay_sha256": "4a9c33a8ae62c7771708257e5d25699f07a223c6dced519d278c217b025c06af",
+      "status": "PASS"
+    },
+    "native_definition_checks": 67,
+    "prior_directed_art_overlap": 0
+  }
+}

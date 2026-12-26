@@ -1,0 +1,14 @@
+test_all_states_are_unique (test_navigator.NavigatorTests.test_all_states_are_unique) ... ok
+test_canonical_overlay_matches_every_frame (test_navigator.NavigatorTests.test_canonical_overlay_matches_every_frame) ... ok
+test_disconnected_and_translucent_alpha_fail (test_navigator.NavigatorTests.test_disconnected_and_translucent_alpha_fail) ... ok
+test_high_resolution_orientation (test_navigator.NavigatorTests.test_high_resolution_orientation) ... ok
+test_inventory_orientation (test_navigator.NavigatorTests.test_inventory_orientation) ... ok
+test_mirrored_east_west_fails (test_navigator.NavigatorTests.test_mirrored_east_west_fails) ... ok
+test_nested_selector_ids (test_navigator.NavigatorTests.test_nested_selector_ids) ... ok
+test_opposite_phase_fails (test_navigator.NavigatorTests.test_opposite_phase_fails) ... ok
+test_static_binary_contiguous_silhouettes (test_navigator.NavigatorTests.test_static_binary_contiguous_silhouettes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.596s
+
+OK

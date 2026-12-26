@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "entries_compared": 12574,
+  "differing_content_entries": 0,
+  "canonical_byte_matches": 64,
+  "fresh_sha256": "69bf00978938b0fef6f2e37046179998efc50ab1ab8880a194264a8cb2f3a6ea",
+  "fresh_sha1": "f55be7fe599a037b9aeacbe5606fdf00161f36a2",
+  "incremental_sha256": "dea59f5719f534ac8cb6264a2f1b9ad6067f76ab257666ba70d6deedee4455bc",
+  "recovered_v37_base_sha256": "e9dd4324e36aeb3b5b65883cdf8dcf1504e94257573abd05788ce85c945e08b7",
+  "atlas": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 64,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "69bf00978938b0fef6f2e37046179998efc50ab1ab8880a194264a8cb2f3a6ea",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "4a9c33a8ae62c7771708257e5d25699f07a223c6dced519d278c217b025c06af",
+    "status": "PASS"
+  },
+  "native_definition_checks": 67,
+  "prior_directed_art_overlap": 0
+}
