@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "entries_compared": 12574,
+  "differing_content_entries": 0,
+  "canonical_png_matches": 16,
+  "prior_v37_v38_v39_canonical_matches": 148,
+  "prior_v40_rgb_and_alpha_exact": 8,
+  "fresh_sha256": "fc4e464cbbebaf184145a51d8c44310baa7d0748b1825b05d16a622896b61598",
+  "fresh_sha1": "e52f24add036e160eb675b3b5874d3a4f7ee468f",
+  "incremental_sha256": "37f6dbe9ffa8a7beb289d8cb73b5b54a9dd67ef3ef52a3628ba9a7c9e3020066",
+  "atlas": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 16,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "fc4e464cbbebaf184145a51d8c44310baa7d0748b1825b05d16a622896b61598",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "c2274097fe70837a4b922c73e4fa98bfeb1a2edd52d7f935721a88e965f1e228",
+    "status": "PASS"
+  },
+  "native_definition_checks": 50,
+  "prior_directed_art_overlap": 0
+}

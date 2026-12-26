@@ -1,0 +1,163 @@
+{
+  "status": "PASS_OFFLINE",
+  "version": 41,
+  "glazed_textures": 16,
+  "mosaics": 15,
+  "directional_arrow": 1,
+  "native_definitions": 50,
+  "native_model_changes": 0,
+  "total_entries": 12574,
+  "changed_entries": 17,
+  "other_entries_unchanged": 12557,
+  "source_sha256": "0a1a266c64fa14933fe30112597d4a0cd3025831593a046e8b2e3c6c2a66c68a",
+  "pack_sha256": "37f6dbe9ffa8a7beb289d8cb73b5b54a9dd67ef3ef52a3628ba9a7c9e3020066",
+  "pack_sha1": "60d9e7d07fffcd6983010f7d892794ef0768c226",
+  "world_changes": 0,
+  "runtime_validation": "pending Minecraft",
+  "checks": [
+    {
+      "name": "white",
+      "pattern": "lotus",
+      "opaque": true,
+      "luma_ratio": 1.007,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "4f4d98281e629895f4b21fd28aa5b6407ce5a48404b9418c47924a5a91594422"
+    },
+    {
+      "name": "light_gray",
+      "pattern": "arch",
+      "opaque": true,
+      "luma_ratio": 1.182,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "789c0f9f38247b8613d11b6565ebf8305f05b100f05222a500ddf24780eb2cb2"
+    },
+    {
+      "name": "gray",
+      "pattern": "deco",
+      "opaque": true,
+      "luma_ratio": 1.153,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "21d7415aab535837aee39d35e16be6bf0cbfff3b46e100d6d694c456deb520eb"
+    },
+    {
+      "name": "black",
+      "pattern": "fan",
+      "opaque": true,
+      "luma_ratio": 1.092,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "7666474240823045be43dd6fd85a21d7741f8df88b78630bdff7253d2c7b8ec4"
+    },
+    {
+      "name": "brown",
+      "pattern": "star",
+      "opaque": true,
+      "luma_ratio": 1.224,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "55bca36081b0aa26a7fab95ccab7bad1a51f4bf78f0b6c2a098d80429930225f"
+    },
+    {
+      "name": "red",
+      "pattern": "petal",
+      "opaque": true,
+      "luma_ratio": 1.203,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "e2bb2049679e09b5e0a29b4e629c0f8a5e9b9784bc0bb83dee4edc8567acab37"
+    },
+    {
+      "name": "orange",
+      "pattern": "arch",
+      "opaque": true,
+      "luma_ratio": 1.107,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "81c29a45cbf9f65a0e88d75523f211745cf13bd85dfadad6f17ace803e3fb40b"
+    },
+    {
+      "name": "yellow",
+      "pattern": "sun",
+      "opaque": true,
+      "luma_ratio": 1.05,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "17eadd872bc4955dc84e45ae5777ff81e8bd3b7f2f4b7519cf428fc81f07ce0f"
+    },
+    {
+      "name": "lime",
+      "pattern": "leaf",
+      "opaque": true,
+      "luma_ratio": 1.001,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "5f65c5673386d62dc1921ac8708772515b10baf0a81d7938d8380423215fbe53"
+    },
+    {
+      "name": "green",
+      "pattern": "lotus",
+      "opaque": true,
+      "luma_ratio": 1.131,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "6e23f7824ccf429990f1d3a278cc2b276f00f98e634f4ac5d0fd978a4148ae61"
+    },
+    {
+      "name": "cyan",
+      "pattern": "diamond",
+      "opaque": true,
+      "luma_ratio": 1.198,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "9a753510a42d8917fe345af629bc0de0a909dd7bb7d8bbfe6099a1cbbdf8b146"
+    },
+    {
+      "name": "light_blue",
+      "pattern": "wave",
+      "opaque": true,
+      "luma_ratio": 1.134,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "2042d6c89b529bccf981efd13769b452dd06797942e59eae6e49e32a4cb898ac"
+    },
+    {
+      "name": "blue",
+      "pattern": "star",
+      "opaque": true,
+      "luma_ratio": 1.178,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "73c923fb401c75a09b6f9c530805362321fd26b5fd649543ab8c73ff650d05e7"
+    },
+    {
+      "name": "purple",
+      "pattern": "fan",
+      "opaque": true,
+      "luma_ratio": 1.161,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "b16b5011f59383bb95f7cd58535765d88d6e31a02bc9a794b3d62f6b083aa74c"
+    },
+    {
+      "name": "pink",
+      "pattern": "petal",
+      "opaque": true,
+      "luma_ratio": 1.019,
+      "mosaic_exact": true,
+      "up_arrow": false,
+      "sha256": "32d83f7feb5e7480e05d9a4cdf0e5ee4d5c9aa6e472aec46d63479bdb8f7cdc9"
+    },
+    {
+      "name": "magenta",
+      "pattern": "arrow",
+      "opaque": true,
+      "luma_ratio": 1.058,
+      "mosaic_exact": false,
+      "up_arrow": true,
+      "sha256": "958267964fca4b8e3b8348b480171ed702b482efb86a59affc0854ef76bf6e87"
+    }
+  ]
+}

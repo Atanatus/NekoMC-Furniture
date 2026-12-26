@@ -1,0 +1,13 @@
+test_arrow (test_faience.CeramicTests.test_arrow) ... ok
+test_broken_seam (test_faience.CeramicTests.test_broken_seam) ... ok
+test_canonical (test_faience.CeramicTests.test_canonical) ... ok
+test_distinct (test_faience.CeramicTests.test_distinct) ... ok
+test_mosaics (test_faience.CeramicTests.test_mosaics) ... ok
+test_sideways (test_faience.CeramicTests.test_sideways) ... ok
+test_symmetry_not_rotation (test_faience.CeramicTests.test_symmetry_not_rotation) ... ok
+test_upside_down (test_faience.CeramicTests.test_upside_down) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.480s
+
+OK
