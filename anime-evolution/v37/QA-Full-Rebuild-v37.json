@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "entries_compared": 12574,
+  "differing_content_entries": 0,
+  "canonical_byte_matches": 20,
+  "fresh_sha256": "5a9a8a735d420114cb1910813532c435c95f8ff83447deb6d10d32163dd7af5c",
+  "fresh_sha1": "453cba6398a7238eaebf4c6eeaa702560b2f2bc7",
+  "incremental_sha256": "49adba71dbd100e6f9ef68800b70565300454231113842e67c0f43632d6d8037",
+  "atlas": {
+    "model_contexts": 8316,
+    "item_definitions": 4253,
+    "error_count": 0,
+    "errors": [],
+    "target_textures": 20,
+    "effective_custom_target_dependencies": 0,
+    "target_dependencies": [],
+    "pack_sha256": "5a9a8a735d420114cb1910813532c435c95f8ff83447deb6d10d32163dd7af5c",
+    "client_sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+    "overlay_sha256": "0065f01253b4032f2f2c7dd3c90f1439e594fd5e9dc637848ef0d2d9012eaebb",
+    "status": "PASS"
+  },
+  "native_alpha_opaque": 20,
+  "output_label": "initial run used v36 filename; renamed after content/QA verification; source launcher names corrected",
+  "prior_directed_art_overlap": 0
+}
