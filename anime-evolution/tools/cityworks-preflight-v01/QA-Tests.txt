@@ -1,0 +1,26 @@
+test_cli_redacts_coords (__main__.TestPreflight.test_cli_redacts_coords) ... ok
+test_closed_lift_exclusion (__main__.TestPreflight.test_closed_lift_exclusion) ... ok
+test_complete_floor (__main__.TestPreflight.test_complete_floor) ... ok
+test_custom_slab_not_assumed_safe (__main__.TestPreflight.test_custom_slab_not_assumed_safe) ... ok
+test_duplicate_edit_rejected (__main__.TestPreflight.test_duplicate_edit_rejected) ... ok
+test_expected_state_mismatch (__main__.TestPreflight.test_expected_state_mismatch) ... ok
+test_fill_hole_simulation (__main__.TestPreflight.test_fill_hole_simulation) ... ok
+test_furniture_unverified (__main__.TestPreflight.test_furniture_unverified) ... ok
+test_no_targets_rejected (__main__.TestPreflight.test_no_targets_rejected) ... ok
+test_open_lift_detected (__main__.TestPreflight.test_open_lift_detected) ... ok
+test_out_of_bounds_plan (__main__.TestPreflight.test_out_of_bounds_plan) ... ok
+test_pane_default_not_safe (__main__.TestPreflight.test_pane_default_not_safe) ... ok
+test_pane_direction_into_air (__main__.TestPreflight.test_pane_direction_into_air) ... ok
+test_pane_full_cube_anchor (__main__.TestPreflight.test_pane_full_cube_anchor) ... ok
+test_pane_reciprocal_missing (__main__.TestPreflight.test_pane_reciprocal_missing) ... ok
+test_pane_reciprocal_pair (__main__.TestPreflight.test_pane_reciprocal_pair) ... ok
+test_partial_snapshot_rejected (__main__.TestPreflight.test_partial_snapshot_rejected) ... ok
+test_single_block_step_no_deep_drop (__main__.TestPreflight.test_single_block_step_no_deep_drop) ... ok
+test_single_hole_and_four_edges (__main__.TestPreflight.test_single_hole_and_four_edges) ... ok
+test_unknown_pane_neighbor_requires_review (__main__.TestPreflight.test_unknown_pane_neighbor_requires_review) ... ok
+test_walkway_obstruction (__main__.TestPreflight.test_walkway_obstruction) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.114s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "status": "PASS_OFFLINE",
+  "synthetic_tests": 21,
+  "active_cityworks_block_physics": false,
+  "before": {
+    "missing_floor_support": 366,
+    "open_drop_edges": 112,
+    "supported_floor_cells": 798
+  },
+  "after_simulation": {
+    "missing_floor_support": 0,
+    "open_drop_edges": 0,
+    "supported_floor_cells": 1164
+  },
+  "intentional_void_cells_preserved": 603,
+  "world_data": "not included",
+  "runtime_installation": "pending separate verification",
+  "planned_panes_missing_explicit_connections": 674
+}
