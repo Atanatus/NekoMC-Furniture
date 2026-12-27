@@ -1,0 +1,131 @@
+{
+  "status": "PASS_OFFLINE",
+  "copper_bulb_textures": 16,
+  "native_definitions": 32,
+  "state_dispatches": 32,
+  "exact_opaque": 16,
+  "oxidation_luminance": [
+    237.91722399999998,
+    227.11833257142854,
+    213.93619999999999,
+    203.02585257142857
+  ],
+  "changed_entries": 17,
+  "total_entries": 12574,
+  "pack_sha256": "728f032c9f44c9d7168069ff69376e392f5b82b2814704fd41da500786e54cec",
+  "pack_sha1": "6d3a332fca6215690b5f7c8386c1dce92485bc51",
+  "bulbs": [
+    {
+      "texture": "assets/minecraft/textures/block/copper_bulb.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "9bfbac3a5f7133c8cffa485bcb75860946ff4db85fb6151ed176cd197bad9170"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/copper_bulb_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "199ff4a5bd007b77d108f05672722b92677ebdf7b7fed5db16bdeb4bfbed6f0e"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/copper_bulb_lit.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "c7f482a093ef6da802f7dc5d8f536a3fc4c11e50ee95f5136d574183a1faa0b8"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/copper_bulb_lit_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "983afc59a2571a8c31ef487f6a149bdce47ab4e365d3fd9870746654cc0dcca2"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/exposed_copper_bulb.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "a395271583fafcf9645bfd07b84a546965efbc12d9cd2221d2428a1554e758ec"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/exposed_copper_bulb_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "26f80298d56fccc565a3588f57ff85cd3cea5248cf61ba222abe40605dbe3f43"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/exposed_copper_bulb_lit.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "50b822d783cd0f52a5b72d380caf8eabdf33ad9ad2e7bc2af328422d2a2eb0c3"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/exposed_copper_bulb_lit_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "8f13c28f1fd11da1af1fd6c9e66d70f7a3af11a76228f6cc0cfc12fbc8d8b4f3"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/weathered_copper_bulb.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "c8c4c4fee9888767b4c552af12879e4b4030ec73f64fb53fac02e23244999617"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/weathered_copper_bulb_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "e469cf7d325750b810a5f264b840da9de66b0d1e568f9a40a106c8ebb5483b6b"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/weathered_copper_bulb_lit.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "f931e70d362abc5c85e062148cf9de2004331c7fe702a6dfd9937cef6e7f8b1c"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/weathered_copper_bulb_lit_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "1a4d49ecf5ef651395b78b3bb40eac001e3d2f47f0fd217919568f1d7012ae16"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/oxidized_copper_bulb.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "07bc54587722de21929517ab3cc4b1e5cd9a54719c77337f3c807fef69cdab7d"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/oxidized_copper_bulb_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "ece3784f810c4f55949c35137dcaa6e95c33e4968ebb743b62efc05d91105d79"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/oxidized_copper_bulb_lit.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "119c3da087d6c6d4f3d9b6d75cd7d32f4e7b84d2a7dfa735dff55170fc94583f"
+    },
+    {
+      "texture": "assets/minecraft/textures/block/oxidized_copper_bulb_lit_powered.png",
+      "width": 64,
+      "height": 64,
+      "alpha": "opaque",
+      "sha256": "1207b3bdaec77df0b6203d09795b8923e16cbd9cadee22699889136e5886d1cb"
+    }
+  ]
+}

@@ -1,5 +1,34 @@
 # Ultima version publica - NekoMC anime
 
+## Current release
+
+- **CEL CIRCUIT v44**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v44
+- [Guide](anime-evolution/v44/README.md) | [Original art](anime-evolution/v44/Vista-Cel-Circuit-v44.png) | [QA](anime-evolution/v44/BUILD-QA.json): 16 original copper bulb states, 32 native state dispatches preserved, 7 tests, 12,574 resources, no atlas errors. Runtime pending.
+- **CityWorks architectural preflight v01**: [Release](https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-cityworks-preflight-v01) | [Guide](anime-evolution/tools/cityworks-preflight-v01/README.md): 21 read-only tests, missing floors, open drop edges and pane connectivity. No world edits or restart required.
+
+## Previous releases
+
+- **CEL AURA v43**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v43
+- [Guide](anime-evolution/v43/README.md) | [Original art](anime-evolution/v43/Vista-Cel-Aura-v43.png) | [QA](anime-evolution/v43/BUILD-QA.json): 11 original full-block lighting textures; 27 native definitions unchanged. Runtime pending.
+
+- **CEL WAX v42**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v42
+- [Guide](anime-evolution/v42/README.md) | [Original art](anime-evolution/v42/Vista-Cel-Wax-v42.png) | [QA](anime-evolution/v42/BUILD-QA.json): 51 candle textures and icons; exact native block alpha. Runtime pending.
+
+- **CEL FAIENCE v41**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v41
+- [Guide](anime-evolution/v41/README.md) | [Original art](anime-evolution/v41/Vista-Cel-Faience-v41.png) | [QA](anime-evolution/v41/BUILD-QA.json): 16 original glazed ceramic tile textures. Runtime pending.
+
+- **CEL TRANSIT v40**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v40
+- [Guide](anime-evolution/v40/README.md) | [Original art](anime-evolution/v40/Vista-Cel-Transit-v40.png) | [QA](anime-evolution/v40/BUILD-QA.json): 8 rail surfaces with exact local native alpha. Runtime pending.
+
+- **CEL HOROLOGE v39**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v39
+- [Guide](anime-evolution/v39/README.md) | [Original art](anime-evolution/v39/Vista-Cel-Horologe-v39.png) | [QA](anime-evolution/v39/BUILD-QA.json): 64 original clock frames. Runtime pending.
+
+- **CEL NAVIGATOR v38**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v38
+- [Guide](anime-evolution/v38/README.md) | [Original art](anime-evolution/v38/Vista-Cel-Navigator-v38.png) | [QA](anime-evolution/v38/BUILD-QA.json): 64 original compass frames. Runtime pending.
+
+- **CEL BARK v37**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v37
+- [Guide](anime-evolution/v37/README.md) | [Original art](anime-evolution/v37/Vista-Cel-Bark-v37.png) | [QA](anime-evolution/v37/BUILD-QA.json): 20 original bark surfaces. Runtime pending.
+
 - **CEL CANOPY v36**: https://github.com/Atanatus/NekoMC-Furniture/releases/tag/nekomc-anime-full-v36
 - [Guide](anime-evolution/v36/README.md) | [Original art](anime-evolution/v36/Vista-Cel-Canopy-v36.png) | [QA](anime-evolution/v36/BUILD-QA.json) | [Audit](anime-evolution/v36/audit/README.md) | [Dependency guard](anime-evolution/v36/dependencies/README.md): 14 original RGB foliage mosaics, exact local alpha and unchanged dark_cutout metadata, 12,574 decoded entries identical, 8,316 model contexts/4,253 item definitions with zero atlas errors or effective custom dependencies. 28 audit tests; runtime pending.
 

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_OFFLINE",
+  "fresh_sha256": "e3c5a17941daee3f59c3c565fd8e38c64b35f38427db7a8e4943a3cdd75b437a",
+  "fresh_sha1": "0c34188d009cfe9b70cb3f5dda1ea09de0dadc11",
+  "incremental_sha256": "728f032c9f44c9d7168069ff69376e392f5b82b2814704fd41da500786e54cec",
+  "decoded_entries_exact": 12574,
+  "changed_vs_v43": 17,
+  "untouched_vs_v43": 12557,
+  "canonical_original_png_exact": 16,
+  "native_definitions_exact": 32,
+  "state_dispatches_exact": 32,
+  "exact_opaque": 16,
+  "atlas_errors": 0,
+  "effective_custom_target_dependencies": 0,
+  "cityworks_preflight_preserved": true
+}

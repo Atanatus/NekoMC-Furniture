@@ -1,0 +1,16 @@
+test_16px_distinction (__main__.Circuit.test_16px_distinction) ... ok
+test_all_opaque (__main__.Circuit.test_all_opaque) ... ok
+test_canonical (__main__.Circuit.test_canonical) ... ok
+test_complete_16 (__main__.Circuit.test_complete_16) ... ok
+test_crystal_only_on_signal (__main__.Circuit.test_crystal_only_on_signal) ... ok
+test_frame_stable (__main__.Circuit.test_frame_stable) ... ok
+test_oxidation_and_independent_signal (__main__.Circuit.test_oxidation_and_independent_signal) ... /workspace/scratch/304c6424da50/nekomc-cel-navigator-v38/source/v44/build_v44.py:62: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return sum(.2126*r+.7152*g+.0722*b for r,g,b in im.getdata())/(im.width*im.height)
+/workspace/scratch/304c6424da50/nekomc-cel-navigator-v38/source/v44/build_v44.py:80: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  assert len(set(im.resize((16,16),Image.Resampling.NEAREST).getdata()))>=6
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.200s
+
+OK
